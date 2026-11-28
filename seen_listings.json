@@ -113,6 +113,18 @@
       "title": "Studio / 19m² / Villeneuve-Saint-Georges (RER D)",
       "url": "https://www.bienici.com/annonce/ag750135-562949414"
     },
+    "bienici:ag750135-563450048": {
+      "first_seen": "2026-11-28T21:45:07.256241+00:00",
+      "rent": 665.0,
+      "title": "Studio / 24m² / Villeneuve-Saint-Georges (RER D)",
+      "url": "https://www.bienici.com/annonce/ag750135-563450048"
+    },
+    "bienici:ag750135-563450054": {
+      "first_seen": "2026-11-28T21:45:10.800986+00:00",
+      "rent": 750.0,
+      "title": "Studio / 23m² / Villeneuve-Saint-Georges (RER D)",
+      "url": "https://www.bienici.com/annonce/ag750135-563450054"
+    },
     "bienici:ag750940-561575675": {
       "first_seen": "2026-11-21T00:40:45.626008+00:00",
       "rent": 650.0,
@@ -569,6 +581,12 @@
       "title": "LIVRY-GARGAN 93190 Appartement Studio F1 T1 Tramway T4  (Hen",
       "url": "https://www.bienici.com/annonce/ag933582-562967720"
     },
+    "bienici:ag941161-556761647": {
+      "first_seen": "2026-11-28T21:45:09.618753+00:00",
+      "rent": 736.0,
+      "title": "Appartement 1 pièce(s) 19 m2",
+      "url": "https://www.bienici.com/annonce/ag941161-556761647"
+    },
     "bienici:ag941672-553093277": {
       "first_seen": "2026-11-16T15:58:45.673826+00:00",
       "rent": 740.0,
@@ -863,12 +881,6 @@
       "title": "T1 25 m² — Livry-Gargan",
       "url": "https://www.bienici.com/annonce/citya-immobilier-31734074300036-GES72310004-720"
     },
-    "bienici:citya-immobilier-5051-GES52860052-220": {
-      "first_seen": "2026-11-16T15:58:45.673970+00:00",
-      "rent": 745.0,
-      "title": "T1 34.23 m² — Noisy-le-Grand",
-      "url": "https://www.bienici.com/annonce/citya-immobilier-5051-GES52860052-220"
-    },
     "bienici:citya-immobilier-749865-GES06320005-478": {
       "first_seen": "2026-11-27T23:40:46.021754+00:00",
       "rent": 678.27,
@@ -1085,6 +1097,12 @@
       "title": "Studio en location à Vitry-Sur-Seine",
       "url": "https://www.bienici.com/annonce/hektor-agenceepoque-602"
     },
+    "bienici:hektor-ciptremblay93-471": {
+      "first_seen": "2026-11-28T21:45:06.119248+00:00",
+      "rent": 650.0,
+      "title": "'TIAGO' Studio en location à Tremblay-en-France",
+      "url": "https://www.bienici.com/annonce/hektor-ciptremblay93-471"
+    },
     "bienici:hektor-cmb-1372": {
       "first_seen": "2026-11-16T15:58:45.673968+00:00",
       "rent": 699.0,
@@ -1294,6 +1312,18 @@
       "rent": 690.0,
       "title": "Appartement Courbevoie Studio meublé - 10.42 m2",
       "url": "https://www.bienici.com/annonce/ladresse-1-adresse-13264379"
+    },
+    "bienici:ladresse-1-adresse-14184276": {
+      "first_seen": "2026-11-28T21:45:08.467671+00:00",
+      "rent": 700.0,
+      "title": "Appartement Drancy 1 pièce(s) 25 m2",
+      "url": "https://www.bienici.com/annonce/ladresse-1-adresse-14184276"
+    },
+    "bienici:laforet-immo-facile-19724769": {
+      "first_seen": "2026-11-28T21:45:11.970255+00:00",
+      "rent": 774.0,
+      "title": "Appartement Boulogne Billancourt 1 pièce(s) 14.69 m2",
+      "url": "https://www.bienici.com/annonce/laforet-immo-facile-19724769"
     },
     "bienici:laforet-immo-facile-20905760": {
       "first_seen": "2026-11-23T23:46:01.530406+00:00",

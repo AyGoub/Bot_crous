@@ -605,12 +605,6 @@
       "title": "A louer un F1 à THIAIS proche Centre Ccial Thiais Village",
       "url": "https://www.bienici.com/annonce/ag941973-556108952"
     },
-    "bienici:ag942076-560698640": {
-      "first_seen": "2026-11-17T17:32:04.555958+00:00",
-      "rent": 595.0,
-      "title": "Appartement 1 pièces",
-      "url": "https://www.bienici.com/annonce/ag942076-560698640"
-    },
     "bienici:ag942076-561295862": {
       "first_seen": "2026-11-20T02:40:08.044250+00:00",
       "rent": 725.0,
@@ -772,6 +766,12 @@
       "rent": 747.0,
       "title": "T1 35.7 m² — Villiers-sur-Marne",
       "url": "https://www.bienici.com/annonce/century-21-202_2433_12032"
+    },
+    "bienici:century-21-202_2771_29877": {
+      "first_seen": "2026-11-29T02:42:00.345514+00:00",
+      "rent": 737.0,
+      "title": "Studio 27.2 m² — Arcueil",
+      "url": "https://www.bienici.com/annonce/century-21-202_2771_29877"
     },
     "bienici:century-21-202_2772_7031": {
       "first_seen": "2026-11-16T15:58:45.673855+00:00",

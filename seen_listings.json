@@ -911,6 +911,12 @@
       "title": "Appartement 1 pièce 93390",
       "url": "https://www.bienici.com/annonce/dauchez-39449"
     },
+    "bienici:era-2-36114556": {
+      "first_seen": "2026-11-29T19:15:09.943195+00:00",
+      "rent": 682.0,
+      "title": "F1 de 23 m² situé à Villiers sur marne",
+      "url": "https://www.bienici.com/annonce/era-2-36114556"
+    },
     "bienici:era-2-61715695": {
       "first_seen": "2026-11-16T15:58:45.673716+00:00",
       "rent": 680.0,
@@ -1216,12 +1222,6 @@
       "rent": 786.0,
       "title": "Location Appartement 1 pièce",
       "url": "https://www.bienici.com/annonce/iad-france-2135753"
-    },
-    "bienici:iad-france-2150019": {
-      "first_seen": "2026-11-16T15:58:45.673864+00:00",
-      "rent": 780.0,
-      "title": "Location Appartement 1 pièce",
-      "url": "https://www.bienici.com/annonce/iad-france-2150019"
     },
     "bienici:iad-france-2161763": {
       "first_seen": "2026-11-17T23:58:35.402924+00:00",

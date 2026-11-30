@@ -5,12 +5,6 @@
     "crous"
   ],
   "listings": {
-    "arpej:alpha-residence-etudiante-aubervilliers": {
-      "first_seen": "2026-11-27T15:29:18.400016+00:00",
-      "rent": 442.0,
-      "title": "Résidence étudiante Alpha — 1 logement disponible",
-      "url": "https://www.arpej.fr/fr/residence/alpha-residence-etudiante-aubervilliers/"
-    },
     "arpej:frida-kahlo-residence-etudiante-montreuil": {
       "first_seen": "2026-11-25T16:31:14.784655+00:00",
       "rent": 556.0,
@@ -353,12 +347,6 @@
       "title": "Studio",
       "url": "https://www.bienici.com/annonce/ag754025-563282555"
     },
-    "bienici:ag754125-532493651": {
-      "first_seen": "2026-11-16T15:58:45.673877+00:00",
-      "rent": 800.0,
-      "title": "Studio / 30m² / Pierrefitte-Stains (RER D)",
-      "url": "https://www.bienici.com/annonce/ag754125-532493651"
-    },
     "bienici:ag754125-561193619": {
       "first_seen": "2026-11-19T21:43:28.888404+00:00",
       "rent": 550.0,
@@ -448,6 +436,12 @@
       "rent": 600.0,
       "title": "Co-location à Sevran (93270)",
       "url": "https://www.bienici.com/annonce/ag755239-551412851"
+    },
+    "bienici:ag755239-551905676": {
+      "first_seen": "2026-11-30T10:30:17.587135+00:00",
+      "rent": 675.0,
+      "title": "Co-location à Nanterre (92000)",
+      "url": "https://www.bienici.com/annonce/ag755239-551905676"
     },
     "bienici:ag755239-554252582": {
       "first_seen": "2026-11-24T20:04:58.510360+00:00",
@@ -544,18 +538,6 @@
       "rent": 790.0,
       "title": "CHÂTILLON STUDIO 28.56m²",
       "url": "https://www.bienici.com/annonce/ag922805-562431422"
-    },
-    "bienici:ag922875-561510884": {
-      "first_seen": "2026-11-20T18:51:24.250859+00:00",
-      "rent": 790.0,
-      "title": "T1",
-      "url": "https://www.bienici.com/annonce/ag922875-561510884"
-    },
-    "bienici:ag922875-562428029": {
-      "first_seen": "2026-11-24T20:05:03.680391+00:00",
-      "rent": 750.0,
-      "title": "Studio en parfait etat",
-      "url": "https://www.bienici.com/annonce/ag922875-562428029"
     },
     "bienici:ag923443-562464344": {
       "first_seen": "2026-11-25T03:33:53.114038+00:00",
@@ -658,6 +640,12 @@
       "rent": 525.0,
       "title": "PARIS 16 EME JASMIN PARIS 16 - 1 pièce(s) - 10 m2",
       "url": "https://www.bienici.com/annonce/apimo-1019484"
+    },
+    "bienici:apimo-3623296": {
+      "first_seen": "2026-11-30T10:30:16.417590+00:00",
+      "rent": 578.0,
+      "title": "16ème Porte Auteuil, studette meublée",
+      "url": "https://www.bienici.com/annonce/apimo-3623296"
     },
     "bienici:apimo-5881547": {
       "first_seen": "2026-11-24T20:04:52.030910+00:00",
@@ -1498,12 +1486,6 @@
       "rent": 790.0,
       "title": "CRETEIL UNIVERSITE - CHAMPEVAL - 4 STUDIOS A LOUER MEUBLéS AVEC",
       "url": "https://www.bienici.com/annonce/netty-instantimmo-appt-10745"
-    },
-    "bienici:netty-rueil-appt-3021": {
-      "first_seen": "2026-11-16T15:58:45.673831+00:00",
-      "rent": 790.0,
-      "title": "STUDIO RUEIL-MALMAISON PLAINE GARE PROCHE GARES RER RUEIL ET NAN",
-      "url": "https://www.bienici.com/annonce/netty-rueil-appt-3021"
     }
   }
 }

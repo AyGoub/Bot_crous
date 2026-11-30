@@ -5,6 +5,12 @@
     "crous"
   ],
   "listings": {
+    "arpej:alpha-residence-etudiante-aubervilliers": {
+      "first_seen": "2026-11-30T23:39:52.555168+00:00",
+      "rent": 442.0,
+      "title": "Résidence étudiante Alpha — 1 logement disponible",
+      "url": "https://www.arpej.fr/fr/residence/alpha-residence-etudiante-aubervilliers/"
+    },
     "arpej:frida-kahlo-residence-etudiante-montreuil": {
       "first_seen": "2026-11-25T16:31:14.784655+00:00",
       "rent": 556.0,
@@ -17,23 +23,17 @@
       "title": "Résidence étudiante Pierre-gilles De Gennes – Villejuif — 1 logement disponible",
       "url": "https://www.arpej.fr/fr/residence/pierre-gilles-de-gennes-residence-etudiante-villejuif/"
     },
-    "arpej:val-pompadour-residence-etudiante-valenton": {
-      "first_seen": "2026-11-26T23:21:09.300227+00:00",
-      "rent": 588.0,
-      "title": "Résidence étudiante Val Pompadour — 1 logement disponible",
-      "url": "https://www.arpej.fr/fr/residence/val-pompadour-residence-etudiante-valenton/"
+    "arpej:residence-etudiante-paris-poissonnier": {
+      "first_seen": "2026-11-30T23:39:51.374486+00:00",
+      "rent": 411.0,
+      "title": "Résidence étudiante Danielle Casanova — 1 logement disponible",
+      "url": "https://www.arpej.fr/fr/residence/residence-etudiante-paris-poissonnier/"
     },
     "arpej:volti-residence-etudiante-cachan": {
       "first_seen": "2026-11-25T16:31:14.784633+00:00",
       "rent": 440.0,
       "title": "Résidence étudiante Volti — 1 logement disponible",
       "url": "https://www.arpej.fr/fr/residence/volti-residence-etudiante-cachan/"
-    },
-    "bienici:ag135790-559151636": {
-      "first_seen": "2026-11-16T15:58:45.673675+00:00",
-      "rent": 712.48,
-      "title": "A LOUER STUDIO MEUBLE ANTONY",
-      "url": "https://www.bienici.com/annonce/ag135790-559151636"
     },
     "bienici:ag210198-562189907": {
       "first_seen": "2026-11-23T23:46:06.615360+00:00",
@@ -58,6 +58,12 @@
       "rent": 708.0,
       "title": "Studio",
       "url": "https://www.bienici.com/annonce/ag313862-563278055"
+    },
+    "bienici:ag314546-563931083": {
+      "first_seen": "2026-11-30T23:39:22.236736+00:00",
+      "rent": 790.0,
+      "title": "Studio non meublé - 17.16 m² - RUE DE CLICHY - PARIS (9)",
+      "url": "https://www.bienici.com/annonce/ag314546-563931083"
     },
     "bienici:ag314948-550379408": {
       "first_seen": "2026-11-16T15:58:45.673750+00:00",
@@ -329,12 +335,6 @@
       "title": "Studio",
       "url": "https://www.bienici.com/annonce/ag753644-557405909"
     },
-    "bienici:ag753878-562116275": {
-      "first_seen": "2026-11-23T11:57:56.448003+00:00",
-      "rent": 757.0,
-      "title": "Studio meublé de 15 m2",
-      "url": "https://www.bienici.com/annonce/ag753878-562116275"
-    },
     "bienici:ag754025-558980900": {
       "first_seen": "2026-11-16T15:58:45.673692+00:00",
       "rent": 787.0,
@@ -382,6 +382,12 @@
       "rent": 686.0,
       "title": "Co-location à Neuilly-Plaisance (93360)",
       "url": "https://www.bienici.com/annonce/ag755239-389186670"
+    },
+    "bienici:ag755239-391887564": {
+      "first_seen": "2026-11-30T23:39:17.705821+00:00",
+      "rent": 740.0,
+      "title": "Co-location à Rosny-sous-Bois (93110)",
+      "url": "https://www.bienici.com/annonce/ag755239-391887564"
     },
     "bienici:ag755239-429006176": {
       "first_seen": "2026-11-16T15:58:45.673932+00:00",
@@ -485,6 +491,18 @@
       "title": "Co-location à La Courneuve (93120)",
       "url": "https://www.bienici.com/annonce/ag755239-562142084"
     },
+    "bienici:ag756444-468522896": {
+      "first_seen": "2026-11-30T23:39:14.357889+00:00",
+      "rent": 700.0,
+      "title": "Appartement À Louer",
+      "url": "https://www.bienici.com/annonce/ag756444-468522896"
+    },
+    "bienici:ag756910-563854283": {
+      "first_seen": "2026-11-30T23:39:11.839213+00:00",
+      "rent": 680.0,
+      "title": "Appartement à louer Boulogne-Billancourt",
+      "url": "https://www.bienici.com/annonce/ag756910-563854283"
+    },
     "bienici:ag771667-551364308": {
       "first_seen": "2026-11-16T15:58:45.673838+00:00",
       "rent": 800.0,
@@ -497,29 +515,11 @@
       "title": "Appartement studio \"JLN\"",
       "url": "https://www.bienici.com/annonce/ag773640-542089460"
     },
-    "bienici:ag911713-552700757": {
-      "first_seen": "2026-11-23T11:57:48.420819+00:00",
-      "rent": 527.0,
-      "title": "À LOUER - Studio meublé - 9 m² - Paris - Secteur Champs-?",
-      "url": "https://www.bienici.com/annonce/ag911713-552700757"
-    },
-    "bienici:ag912359-553790522": {
-      "first_seen": "2026-11-16T15:58:45.673816+00:00",
-      "rent": 695.0,
-      "title": "Studio",
-      "url": "https://www.bienici.com/annonce/ag912359-553790522"
-    },
-    "bienici:ag912359-560981360": {
-      "first_seen": "2026-11-18T23:03:52.230852+00:00",
-      "rent": 630.0,
-      "title": "T1",
-      "url": "https://www.bienici.com/annonce/ag912359-560981360"
-    },
-    "bienici:ag922137-557357345": {
-      "first_seen": "2026-11-16T15:58:45.673749+00:00",
-      "rent": 723.0,
+    "bienici:ag922137-563850485": {
+      "first_seen": "2026-11-30T23:39:13.235323+00:00",
+      "rent": 700.0,
       "title": "Studio - Meudon la Foret",
-      "url": "https://www.bienici.com/annonce/ag922137-557357345"
+      "url": "https://www.bienici.com/annonce/ag922137-563850485"
     },
     "bienici:ag922145-439623122": {
       "first_seen": "2026-11-16T15:58:45.673928+00:00",
@@ -539,23 +539,29 @@
       "title": "CHÂTILLON STUDIO 28.56m²",
       "url": "https://www.bienici.com/annonce/ag922805-562431422"
     },
+    "bienici:ag922805-563884916": {
+      "first_seen": "2026-11-30T23:39:09.313725+00:00",
+      "rent": 669.0,
+      "title": "Studio Malakoff",
+      "url": "https://www.bienici.com/annonce/ag922805-563884916"
+    },
+    "bienici:ag922875-561510884": {
+      "first_seen": "2026-11-30T23:39:24.538329+00:00",
+      "rent": 790.0,
+      "title": "Studio à louer face au parc de la Planchette",
+      "url": "https://www.bienici.com/annonce/ag922875-561510884"
+    },
+    "bienici:ag922875-563856065": {
+      "first_seen": "2026-11-30T23:39:18.838476+00:00",
+      "rent": 750.0,
+      "title": "Studio en parfait etat",
+      "url": "https://www.bienici.com/annonce/ag922875-563856065"
+    },
     "bienici:ag923443-562464344": {
       "first_seen": "2026-11-25T03:33:53.114038+00:00",
       "rent": 750.0,
       "title": "Studio meublé de 21 m² – Nanterre-Ville",
       "url": "https://www.bienici.com/annonce/ag923443-562464344"
-    },
-    "bienici:ag933506-554892368": {
-      "first_seen": "2026-11-25T22:48:46.337219+00:00",
-      "rent": 520.0,
-      "title": "Studio de 18,46m2 à Pavillons sous bois",
-      "url": "https://www.bienici.com/annonce/ag933506-554892368"
-    },
-    "bienici:ag933506-558974501": {
-      "first_seen": "2026-11-16T15:58:45.673695+00:00",
-      "rent": 780.0,
-      "title": "F1 meublé I Livry-Gargan",
-      "url": "https://www.bienici.com/annonce/ag933506-558974501"
     },
     "bienici:ag933582-562967720": {
       "first_seen": "2026-11-26T23:20:33.350505+00:00",
@@ -629,29 +635,23 @@
       "title": "Appartement Villiers Sur Marne 1 pièce(s) 24.61 m2",
       "url": "https://www.bienici.com/annonce/ag942551-561746732"
     },
-    "bienici:ag943167-562727636": {
-      "first_seen": "2026-11-25T22:48:54.723802+00:00",
-      "rent": 693.0,
-      "title": "PIERREFITTE-SUR-SEINE – STUDIO MEUBLÉ DE 27 M²",
-      "url": "https://www.bienici.com/annonce/ag943167-562727636"
-    },
     "bienici:apimo-1019484": {
       "first_seen": "2026-11-27T15:28:44.276586+00:00",
       "rent": 525.0,
       "title": "PARIS 16 EME JASMIN PARIS 16 - 1 pièce(s) - 10 m2",
       "url": "https://www.bienici.com/annonce/apimo-1019484"
     },
-    "bienici:apimo-3623296": {
-      "first_seen": "2026-11-30T10:30:16.417590+00:00",
-      "rent": 578.0,
-      "title": "16ème Porte Auteuil, studette meublée",
-      "url": "https://www.bienici.com/annonce/apimo-3623296"
-    },
     "bienici:apimo-5881547": {
       "first_seen": "2026-11-24T20:04:52.030910+00:00",
       "rent": 540.0,
       "title": "Appartement Choisy Le Roi 1 pièce",
       "url": "https://www.bienici.com/annonce/apimo-5881547"
+    },
+    "bienici:apimo-6218684": {
+      "first_seen": "2026-11-30T23:39:16.614646+00:00",
+      "rent": 720.0,
+      "title": "Saint Cloud - Studio Meublé 19m2",
+      "url": "https://www.bienici.com/annonce/apimo-6218684"
     },
     "bienici:apimo-6526221": {
       "first_seen": "2026-11-26T23:20:30.864125+00:00",
@@ -730,6 +730,12 @@
       "rent": 746.0,
       "title": "75019 - Appartement 1 pièce de 16.02 m²",
       "url": "https://www.bienici.com/annonce/apimo-87623727"
+    },
+    "bienici:apimo-87634916": {
+      "first_seen": "2026-11-30T23:39:08.160842+00:00",
+      "rent": 544.0,
+      "title": "KREMLIN BICETRE - A LOUER VIDE - BEAU STUDIO - 16M2 - 6EME ETAGE",
+      "url": "https://www.bienici.com/annonce/apimo-87634916"
     },
     "bienici:century-21-202_1113_27899": {
       "first_seen": "2026-11-16T15:58:45.673840+00:00",
@@ -875,6 +881,12 @@
       "title": "T1 25 m² — Livry-Gargan",
       "url": "https://www.bienici.com/annonce/citya-immobilier-31734074300036-GES72310004-720"
     },
+    "bienici:citya-immobilier-749865-GES02480113-478": {
+      "first_seen": "2026-11-30T23:39:21.070675+00:00",
+      "rent": 763.72,
+      "title": "T1 31.56 m² — Maisons-Alfort",
+      "url": "https://www.bienici.com/annonce/citya-immobilier-749865-GES02480113-478"
+    },
     "bienici:citya-immobilier-749865-GES06320005-478": {
       "first_seen": "2026-11-27T23:40:46.021754+00:00",
       "rent": 678.27,
@@ -886,12 +898,6 @@
       "rent": 692.0,
       "title": "Studio 1 pièce 93160",
       "url": "https://www.bienici.com/annonce/dauchez-23582"
-    },
-    "bienici:dauchez-31162": {
-      "first_seen": "2026-11-20T18:51:20.623012+00:00",
-      "rent": 717.0,
-      "title": "Appartement 1 pièce 92140",
-      "url": "https://www.bienici.com/annonce/dauchez-31162"
     },
     "bienici:dauchez-32750": {
       "first_seen": "2026-11-16T15:58:45.673964+00:00",
@@ -928,6 +934,12 @@
       "rent": 780.0,
       "title": "F1 meublé I Livry-Gargan",
       "url": "https://www.bienici.com/annonce/flatbay-17469"
+    },
+    "bienici:flatbay-20731": {
+      "first_seen": "2026-11-30T23:39:15.472686+00:00",
+      "rent": 712.48,
+      "title": "A LOUER STUDIO MEUBLE ANTONY",
+      "url": "https://www.bienici.com/annonce/flatbay-20731"
     },
     "bienici:gedeon-29013520": {
       "first_seen": "2026-11-16T15:58:45.673944+00:00",
@@ -1121,12 +1133,6 @@
       "title": "Studio meublé en location 796 EUR par mois à Noisy-Le-Grand",
       "url": "https://www.bienici.com/annonce/hektor-csmvaleurope-265"
     },
-    "bienici:hektor-cyrilimmo94-25458": {
-      "first_seen": "2026-11-24T20:05:02.408173+00:00",
-      "rent": 742.18,
-      "title": "Studio 27m2 Villiers sur Marne",
-      "url": "https://www.bienici.com/annonce/hektor-cyrilimmo94-25458"
-    },
     "bienici:hektor-etudegindra-1361": {
       "first_seen": "2026-11-16T15:58:45.673904+00:00",
       "rent": 750.0,
@@ -1150,12 +1156,6 @@
       "rent": 690.0,
       "title": "Appartement type T1",
       "url": "https://www.bienici.com/annonce/hektor-grolotusimmo-393"
-    },
-    "bienici:hektor-immoscope-13476": {
-      "first_seen": "2026-11-26T14:32:43.027579+00:00",
-      "rent": 675.0,
-      "title": "F1 de 23m2 à louer à Vitry-Sur-Seine",
-      "url": "https://www.bienici.com/annonce/hektor-immoscope-13476"
     },
     "bienici:hektor-immoscope-520": {
       "first_seen": "2026-11-16T15:58:45.673869+00:00",
@@ -1186,6 +1186,12 @@
       "rent": 760.0,
       "title": "STUDIO DE 27.61 m2 - BOISSY ST LEGER",
       "url": "https://www.bienici.com/annonce/hektor-sgi-g-gicquel-1161"
+    },
+    "bienici:hektor-sgi-g-gicquel-1164": {
+      "first_seen": "2026-11-30T23:39:23.384757+00:00",
+      "rent": 790.0,
+      "title": "À LOUER   STUDIO DE 33,47 m2   CRÉTEIL",
+      "url": "https://www.bienici.com/annonce/hektor-sgi-g-gicquel-1164"
     },
     "bienici:hektor-sgi-g-gicquel-1169": {
       "first_seen": "2026-11-17T00:09:17.286704+00:00",
@@ -1234,12 +1240,6 @@
       "rent": 720.0,
       "title": "Appartement Le Perreux Sur Marne 1 pièce 17 m2",
       "url": "https://www.bienici.com/annonce/ifsp6a-5465914"
-    },
-    "bienici:ifsp6a-5492290": {
-      "first_seen": "2026-11-19T21:43:37.793789+00:00",
-      "rent": 790.0,
-      "title": "Studio Duplex 26,85 m2 - La Plaine Saint Denis",
-      "url": "https://www.bienici.com/annonce/ifsp6a-5492290"
     },
     "bienici:immo-facile-14082067": {
       "first_seen": "2026-11-26T14:32:41.914355+00:00",
@@ -1294,6 +1294,12 @@
       "rent": 740.0,
       "title": "Appartement Le Perreux Sur Marne 1 pièce(s) 32.45 m2",
       "url": "https://www.bienici.com/annonce/immo-facile-61796936"
+    },
+    "bienici:immo-facile-61798423": {
+      "first_seen": "2026-11-30T23:39:10.561546+00:00",
+      "rent": 680.0,
+      "title": "Appartement Paris 1 pièce(s) 12.6 m2",
+      "url": "https://www.bienici.com/annonce/immo-facile-61798423"
     },
     "bienici:ladresse-1-adresse-12319113": {
       "first_seen": "2026-11-17T00:09:18.418852+00:00",
@@ -1397,6 +1403,12 @@
       "title": "Appartement L'Hay Les Roses Studio 22.11 m2",
       "url": "https://www.bienici.com/annonce/laforet-immo-facile-53039037"
     },
+    "bienici:mgc-ancien-SNI_0000_215524": {
+      "first_seen": "2026-11-30T23:39:07.075841+00:00",
+      "rent": 446.02,
+      "title": "Appartement T1",
+      "url": "https://www.bienici.com/annonce/mgc-ancien-SNI_0000_215524"
+    },
     "bienici:nestenn-1-99939504129": {
       "first_seen": "2026-11-16T15:58:45.673884+00:00",
       "rent": 733.0,
@@ -1468,6 +1480,12 @@
       "rent": 700.0,
       "title": "STUDIO - VITRY-SUR-SEINE - MEUBLE 31 M²",
       "url": "https://www.bienici.com/annonce/netty-company54028bva-appt-2566"
+    },
+    "bienici:netty-company57934nur-appt-6698": {
+      "first_seen": "2026-11-30T23:39:19.959432+00:00",
+      "rent": 750.0,
+      "title": "Location studio meublé à Suresnes avec ascenseur et vue Tour E",
+      "url": "https://www.bienici.com/annonce/netty-company57934nur-appt-6698"
     },
     "bienici:netty-cost92-appt-20269": {
       "first_seen": "2026-11-17T23:58:33.013319+00:00",

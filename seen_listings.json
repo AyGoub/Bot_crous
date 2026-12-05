@@ -581,12 +581,6 @@
       "title": "Studio À Louer",
       "url": "https://www.bienici.com/annonce/ag922145-563110022"
     },
-    "bienici:ag922805-563884916": {
-      "first_seen": "2026-11-30T23:39:09.313725+00:00",
-      "rent": 669.0,
-      "title": "Studio Malakoff",
-      "url": "https://www.bienici.com/annonce/ag922805-563884916"
-    },
     "bienici:ag922805-564149387": {
       "first_seen": "2026-12-02T11:06:53.958258+00:00",
       "rent": 690.0,
@@ -1043,12 +1037,6 @@
       "title": "F1 Meublé - Saint-Denis",
       "url": "https://www.bienici.com/annonce/guy-hoquet-immo-facile-5563534"
     },
-    "bienici:guy-hoquet-immo-facile-7818010": {
-      "first_seen": "2026-11-16T15:58:45.673704+00:00",
-      "rent": 650.0,
-      "title": "Studio à louer à Chaville - Rive Droite, Les Vignes, proche commodités",
-      "url": "https://www.bienici.com/annonce/guy-hoquet-immo-facile-7818010"
-    },
     "bienici:guy-hoquet-immo-facile-7838303": {
       "first_seen": "2026-11-25T22:48:49.764301+00:00",
       "rent": 680.0,
@@ -1211,12 +1199,6 @@
       "title": "Appartement Saint Denis 1 pièce 15.56 m2",
       "url": "https://www.bienici.com/annonce/ifsp6a-5505747"
     },
-    "bienici:immo-facile-14082067": {
-      "first_seen": "2026-11-26T14:32:41.914355+00:00",
-      "rent": 650.0,
-      "title": "RUE DENIS PAPIN - Studio - 19 m²",
-      "url": "https://www.bienici.com/annonce/immo-facile-14082067"
-    },
     "bienici:immo-facile-43279231": {
       "first_seen": "2026-11-16T15:58:45.673974+00:00",
       "rent": 490.0,
@@ -1228,6 +1210,12 @@
       "rent": 790.0,
       "title": "STUDIO CHATENAY MALABRY - 1 pièce(s) - 33.18 m2",
       "url": "https://www.bienici.com/annonce/immo-facile-44206008"
+    },
+    "bienici:immo-facile-49080059": {
+      "first_seen": "2026-12-05T16:53:35.113827+00:00",
+      "rent": 607.59,
+      "title": "Appartement Villeneuve Le Roi 1 pièce(s) 21.13 m2",
+      "url": "https://www.bienici.com/annonce/immo-facile-49080059"
     },
     "bienici:immo-facile-51690634": {
       "first_seen": "2026-12-02T11:06:52.754584+00:00",
@@ -1348,12 +1336,6 @@
       "rent": 780.0,
       "title": "Au coeur de la Butte aux Cailles",
       "url": "https://www.bienici.com/annonce/laforet-immo-facile-21012640"
-    },
-    "bienici:laforet-immo-facile-21153735": {
-      "first_seen": "2026-11-26T23:20:39.303166+00:00",
-      "rent": 800.0,
-      "title": "CHAMPIGNY SUR MARNE - LE PLANT - BLVD ARISITIDE BRIAND - LOUE MEUBLE",
-      "url": "https://www.bienici.com/annonce/laforet-immo-facile-21153735"
     },
     "bienici:laforet-immo-facile-21837657": {
       "first_seen": "2026-11-16T15:58:45.673952+00:00",

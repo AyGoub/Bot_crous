@@ -155,12 +155,6 @@
       "title": "Créteil - L'échat",
       "url": "https://www.bienici.com/annonce/ag752345-556282274"
     },
-    "bienici:ag752345-561265100": {
-      "first_seen": "2026-11-19T21:43:32.767792+00:00",
-      "rent": 699.0,
-      "title": "T1 meublé - 6, Rue Doudeauville, 75018, Paris, France",
-      "url": "https://www.bienici.com/annonce/ag752345-561265100"
-    },
     "bienici:ag752345-563005349": {
       "first_seen": "2026-11-26T23:20:36.841686+00:00",
       "rent": 757.28,
@@ -172,6 +166,12 @@
       "rent": 780.62,
       "title": "T1 meublé avec cave- Porte de Saint-Ouen",
       "url": "https://www.bienici.com/annonce/ag752345-564562358"
+    },
+    "bienici:ag752345-565024031": {
+      "first_seen": "2026-12-05T00:02:12.093689+00:00",
+      "rent": 618.27,
+      "title": "Gare de La Garenne-Colombes",
+      "url": "https://www.bienici.com/annonce/ag752345-565024031"
     },
     "bienici:ag752485-554905364": {
       "first_seen": "2026-11-16T15:58:45.673799+00:00",
@@ -629,12 +629,6 @@
       "title": "Studio meublé de 21 m² – Nanterre-Ville",
       "url": "https://www.bienici.com/annonce/ag923443-562464344"
     },
-    "bienici:ag933029-562964849": {
-      "first_seen": "2026-12-04T08:22:03.211963+00:00",
-      "rent": 776.0,
-      "title": "Appartement 1 pièce(s) 16 m2",
-      "url": "https://www.bienici.com/annonce/ag933029-562964849"
-    },
     "bienici:ag933582-564914591": {
       "first_seen": "2026-12-04T17:17:34.049774+00:00",
       "rent": 720.0,
@@ -670,6 +664,12 @@
       "rent": 750.0,
       "title": "Appartement À Louer",
       "url": "https://www.bienici.com/annonce/ag942110-549151046"
+    },
+    "bienici:ag942551-407538200": {
+      "first_seen": "2026-12-05T00:02:13.255881+00:00",
+      "rent": 675.0,
+      "title": "Appartement À Louer - Villiers sur Marne",
+      "url": "https://www.bienici.com/annonce/ag942551-407538200"
     },
     "bienici:apimo-5881547": {
       "first_seen": "2026-11-24T20:04:52.030910+00:00",
@@ -760,6 +760,12 @@
       "rent": 720.0,
       "title": "Studio à louer sortie de métro Les lilas",
       "url": "https://www.bienici.com/annonce/apimo-87668247"
+    },
+    "bienici:apimo-87674805": {
+      "first_seen": "2026-12-05T00:02:15.571222+00:00",
+      "rent": 787.75,
+      "title": "Appartement meublé lumineux à Richardets - Noisy-le-Grand",
+      "url": "https://www.bienici.com/annonce/apimo-87674805"
     },
     "bienici:century-21-202_1113_27899": {
       "first_seen": "2026-11-16T15:58:45.673840+00:00",
@@ -1115,12 +1121,6 @@
       "title": "'TIAGO' Studio en location à Tremblay-en-France",
       "url": "https://www.bienici.com/annonce/hektor-ciptremblay93-471"
     },
-    "bienici:hektor-cmb-1372": {
-      "first_seen": "2026-11-16T15:58:45.673968+00:00",
-      "rent": 699.0,
-      "title": "Studio loué meublé rue Truffaut PARIS 17EME",
-      "url": "https://www.bienici.com/annonce/hektor-cmb-1372"
-    },
     "bienici:hektor-csmvaleurope-265": {
       "first_seen": "2026-11-16T15:58:45.673677+00:00",
       "rent": 796.0,
@@ -1163,12 +1163,6 @@
       "title": "Le Perreux sur Marne, Studio Rue Gallieni",
       "url": "https://www.bienici.com/annonce/hektor-immospid94170-676"
     },
-    "bienici:hektor-lebihan-1812": {
-      "first_seen": "2026-12-01T12:16:44.481713+00:00",
-      "rent": 700.0,
-      "title": "Studio au calme proche gare de Bécon !",
-      "url": "https://www.bienici.com/annonce/hektor-lebihan-1812"
-    },
     "bienici:hektor-letudeducentre-455": {
       "first_seen": "2026-11-18T16:28:16.083781+00:00",
       "rent": 750.0,
@@ -1180,12 +1174,6 @@
       "rent": 705.0,
       "title": "VILLENEUVE-LE-ROI - PROCHE ORLY-VILLE",
       "url": "https://www.bienici.com/annonce/hektor-letudeducentre-466"
-    },
-    "bienici:hektor-sainteaubane75-1531": {
-      "first_seen": "2026-12-04T17:17:32.883323+00:00",
-      "rent": 717.0,
-      "title": "Studio rue Buffon",
-      "url": "https://www.bienici.com/annonce/hektor-sainteaubane75-1531"
     },
     "bienici:hektor-sgi-g-gicquel-1160": {
       "first_seen": "2026-11-16T15:58:45.673842+00:00",
@@ -1228,6 +1216,12 @@
       "rent": 790.0,
       "title": "Location Appartement 1 pièce",
       "url": "https://www.bienici.com/annonce/iad-france-2163012"
+    },
+    "bienici:iad-france-2173540": {
+      "first_seen": "2026-12-05T00:02:14.407058+00:00",
+      "rent": 780.0,
+      "title": "Location Studio 1 pièce",
+      "url": "https://www.bienici.com/annonce/iad-france-2173540"
     },
     "bienici:ifsp6a-5465914": {
       "first_seen": "2026-11-16T15:58:45.673787+00:00",
@@ -1343,12 +1337,6 @@
       "title": "RUE GABRIEL D ESTREES - STUDIO MEUBLE AU RDC VUE JARDIN 14.12M²",
       "url": "https://www.bienici.com/annonce/immo-facile-61842179"
     },
-    "bienici:immo-facile-61843876": {
-      "first_seen": "2026-12-04T17:17:21.430915+00:00",
-      "rent": 462.0,
-      "title": "STUDETTE",
-      "url": "https://www.bienici.com/annonce/immo-facile-61843876"
-    },
     "bienici:immo-facile-9228354": {
       "first_seen": "2026-12-03T13:29:14.745058+00:00",
       "rent": 780.0,
@@ -1372,12 +1360,6 @@
       "rent": 700.0,
       "title": "Appartement Drancy 1 pièce(s) 25 m2",
       "url": "https://www.bienici.com/annonce/ladresse-1-adresse-14184276"
-    },
-    "bienici:ladresse-1-adresse-9704647": {
-      "first_seen": "2026-12-04T17:17:22.559936+00:00",
-      "rent": 633.9,
-      "title": "T1 MEUBLE VINCENNES 13.69m²",
-      "url": "https://www.bienici.com/annonce/ladresse-1-adresse-9704647"
     },
     "bienici:laforet-immo-facile-19724769": {
       "first_seen": "2026-11-28T21:45:11.970255+00:00",

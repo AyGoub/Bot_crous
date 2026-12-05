@@ -299,12 +299,6 @@
       "title": "Studio",
       "url": "https://www.bienici.com/annonce/ag752861-530542784"
     },
-    "bienici:ag752861-552152123": {
-      "first_seen": "2026-12-03T13:28:53.251789+00:00",
-      "rent": 600.0,
-      "title": "Studio",
-      "url": "https://www.bienici.com/annonce/ag752861-552152123"
-    },
     "bienici:ag752861-556425476": {
       "first_seen": "2026-11-25T13:31:44.025989+00:00",
       "rent": 769.0,
@@ -322,12 +316,6 @@
       "rent": 795.0,
       "title": "Studio",
       "url": "https://www.bienici.com/annonce/ag752861-557013200"
-    },
-    "bienici:ag752861-557013227": {
-      "first_seen": "2026-12-01T12:16:46.928868+00:00",
-      "rent": 749.0,
-      "title": "Studio",
-      "url": "https://www.bienici.com/annonce/ag752861-557013227"
     },
     "bienici:ag752861-557014871": {
       "first_seen": "2026-11-16T15:58:45.673755+00:00",
@@ -388,12 +376,6 @@
       "rent": 715.0,
       "title": "Studio",
       "url": "https://www.bienici.com/annonce/ag754025-564102236"
-    },
-    "bienici:ag754025-564948776": {
-      "first_seen": "2026-12-04T17:17:35.294223+00:00",
-      "rent": 765.0,
-      "title": "Studio",
-      "url": "https://www.bienici.com/annonce/ag754025-564948776"
     },
     "bienici:ag754125-559365263": {
       "first_seen": "2026-12-04T17:17:36.399029+00:00",
@@ -719,23 +701,11 @@
       "title": "ALFORTVILLE LOCATION STUDIO MEUBLE 21.23 m²",
       "url": "https://www.bienici.com/annonce/apimo-87403346"
     },
-    "bienici:apimo-87449247": {
-      "first_seen": "2026-12-03T13:29:16.922975+00:00",
-      "rent": 790.0,
-      "title": "Neuilly - Saint James - Studio équipé",
-      "url": "https://www.bienici.com/annonce/apimo-87449247"
-    },
     "bienici:apimo-87559299": {
       "first_seen": "2026-11-16T15:58:45.673739+00:00",
       "rent": 753.0,
       "title": "Gournay sur Marne",
       "url": "https://www.bienici.com/annonce/apimo-87559299"
-    },
-    "bienici:apimo-87560080": {
-      "first_seen": "2026-11-24T20:04:56.088824+00:00",
-      "rent": 620.0,
-      "title": "STUDIO - FONTENAY AUX ROSES",
-      "url": "https://www.bienici.com/annonce/apimo-87560080"
     },
     "bienici:apimo-87567210": {
       "first_seen": "2026-11-16T15:58:45.673717+00:00",
@@ -772,6 +742,12 @@
       "rent": 740.0,
       "title": "Studio 21.47 m² — Gennevilliers",
       "url": "https://www.bienici.com/annonce/century-21-202_1113_27899"
+    },
+    "bienici:century-21-202_2281_30978": {
+      "first_seen": "2026-12-05T07:48:49.746397+00:00",
+      "rent": 690.06,
+      "title": "Studio 23.93 m² — Bagneux",
+      "url": "https://www.bienici.com/annonce/century-21-202_2281_30978"
     },
     "bienici:century-21-202_2401_15404": {
       "first_seen": "2026-11-30T01:28:08.957345+00:00",
@@ -1528,12 +1504,6 @@
       "rent": 790.0,
       "title": "CRETEIL UNIVERSITE - CHAMPEVAL - 4 STUDIOS A LOUER MEUBLéS AVEC",
       "url": "https://www.bienici.com/annonce/netty-instantimmo-appt-10745"
-    },
-    "bienici:netty-lereseauimmo-appt-3090": {
-      "first_seen": "2026-12-02T11:07:00.038198+00:00",
-      "rent": 717.0,
-      "title": "Appartement à louer Le Perreux-sur-Marne",
-      "url": "https://www.bienici.com/annonce/netty-lereseauimmo-appt-3090"
     },
     "bienici:netty-lereseauimmo-appt-3096": {
       "first_seen": "2026-12-04T17:17:29.169781+00:00",

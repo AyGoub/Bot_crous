@@ -11,12 +11,6 @@
       "title": "Résidence étudiante Alpha — 1 logement disponible",
       "url": "https://www.arpej.fr/fr/residence/alpha-residence-etudiante-aubervilliers/"
     },
-    "arpej:etudiante-pierre-vidal-naquet-saint-denis": {
-      "first_seen": "2026-12-04T17:18:06.843233+00:00",
-      "rent": 439.0,
-      "title": "Résidence étudiante Pierre Vidal-Naquet — 2 logements disponibles",
-      "url": "https://www.arpej.fr/fr/residence/etudiante-pierre-vidal-naquet-saint-denis/"
-    },
     "arpej:frida-kahlo-residence-etudiante-montreuil": {
       "first_seen": "2026-11-25T16:31:14.784655+00:00",
       "rent": 556.0,
@@ -47,12 +41,6 @@
       "title": "Résidence Julie Potier — 1 logement disponible",
       "url": "https://www.arpej.fr/fr/residence/pierrefitte-sur-seine/"
     },
-    "arpej:residence-etudiante-suresnes": {
-      "first_seen": "2026-12-04T08:22:38.402899+00:00",
-      "rent": 560.0,
-      "title": "Résidence étudiante Charles Frederick Worth — 2 logements disponibles",
-      "url": "https://www.arpej.fr/fr/residence/residence-etudiante-suresnes/"
-    },
     "arpej:saint-ouen": {
       "first_seen": "2026-12-04T08:22:39.503220+00:00",
       "rent": 610.0,
@@ -76,6 +64,12 @@
       "rent": 790.0,
       "title": "Appartement - 4ème étage - 27,40 m2 - 1 pièce - Meublé",
       "url": "https://www.bienici.com/annonce/ag210198-562885967"
+    },
+    "bienici:ag311656-564793223": {
+      "first_seen": "2026-12-07T12:09:56.136354+00:00",
+      "rent": 680.0,
+      "title": "A LOUER ET LIBRE DE SUITE STUDETTE DE 15M2 A SAINT MAUR DES FOSSES A 5 MINUTES DU RER A MEUBLE ET BALCON",
+      "url": "https://www.bienici.com/annonce/ag311656-564793223"
     },
     "bienici:ag313862-553823012": {
       "first_seen": "2026-11-24T20:05:06.111673+00:00",
@@ -142,6 +136,12 @@
       "rent": 665.0,
       "title": "Studio / 23m² / Villeneuve le Roi (RER C)",
       "url": "https://www.bienici.com/annonce/ag750135-564872840"
+    },
+    "bienici:ag750940-565499240": {
+      "first_seen": "2026-12-07T12:09:54.934411+00:00",
+      "rent": 650.0,
+      "title": "Studette FNAC des TERNES/ETOILE",
+      "url": "https://www.bienici.com/annonce/ag750940-565499240"
     },
     "bienici:ag751890-564936044": {
       "first_seen": "2026-12-04T17:17:25.062666+00:00",
@@ -334,12 +334,6 @@
       "rent": 765.0,
       "title": "T1",
       "url": "https://www.bienici.com/annonce/ag752861-559557857"
-    },
-    "bienici:ag752861-564827165": {
-      "first_seen": "2026-12-04T08:21:52.923094+00:00",
-      "rent": 650.0,
-      "title": "Studio",
-      "url": "https://www.bienici.com/annonce/ag752861-564827165"
     },
     "bienici:ag752969-559555244": {
       "first_seen": "2026-11-24T20:04:53.289257+00:00",
@@ -713,12 +707,6 @@
       "title": "T1 — Noisy-le-Grand",
       "url": "https://www.bienici.com/annonce/apimo-87603432"
     },
-    "bienici:apimo-87623727": {
-      "first_seen": "2026-11-23T23:46:02.739245+00:00",
-      "rent": 746.0,
-      "title": "75019 - Appartement 1 pièce de 16.02 m²",
-      "url": "https://www.bienici.com/annonce/apimo-87623727"
-    },
     "bienici:apimo-87668247": {
       "first_seen": "2026-12-02T11:07:01.271588+00:00",
       "rent": 720.0,
@@ -977,6 +965,12 @@
       "title": "Studio à 2 pas de la place de l'Eglise",
       "url": "https://www.bienici.com/annonce/gedeon-34041750"
     },
+    "bienici:gedeon-34142362": {
+      "first_seen": "2026-12-07T12:09:57.372337+00:00",
+      "rent": 799.0,
+      "title": "RUE CONDORCET",
+      "url": "https://www.bienici.com/annonce/gedeon-34142362"
+    },
     "bienici:gedeon-34162633": {
       "first_seen": "2026-11-16T15:58:45.673736+00:00",
       "rent": 705.0,
@@ -1096,12 +1090,6 @@
       "rent": 650.0,
       "title": "'TIAGO' Studio en location à Tremblay-en-France",
       "url": "https://www.bienici.com/annonce/hektor-ciptremblay93-471"
-    },
-    "bienici:hektor-csmvaleurope-265": {
-      "first_seen": "2026-11-16T15:58:45.673677+00:00",
-      "rent": 796.0,
-      "title": "Studio meublé en location 796 EUR par mois à Noisy-Le-Grand",
-      "url": "https://www.bienici.com/annonce/hektor-csmvaleurope-265"
     },
     "bienici:hektor-etudegindra-1361": {
       "first_seen": "2026-11-16T15:58:45.673904+00:00",

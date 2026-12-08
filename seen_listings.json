@@ -11,17 +11,11 @@
       "title": "Résidence étudiante Alpha — 1 logement disponible",
       "url": "https://www.arpej.fr/fr/residence/alpha-residence-etudiante-aubervilliers/"
     },
-    "arpej:frida-kahlo-residence-etudiante-montreuil": {
-      "first_seen": "2026-11-25T16:31:14.784655+00:00",
-      "rent": 556.0,
-      "title": "Résidence étudiante Frida Kahlo — 1 logement disponible",
-      "url": "https://www.arpej.fr/fr/residence/frida-kahlo-residence-etudiante-montreuil/"
-    },
-    "arpej:jean-francois-deniau-residence-etudiante-noisy-le-sec": {
-      "first_seen": "2026-12-04T08:22:37.278363+00:00",
-      "rent": 484.0,
-      "title": "Résidence étudiante Jean-François Deniau — 1 logement disponible",
-      "url": "https://www.arpej.fr/fr/residence/jean-francois-deniau-residence-etudiante-noisy-le-sec/"
+    "arpej:les-bords-de-seine-residence-etudiante-alfortville": {
+      "first_seen": "2026-12-08T02:02:59.728719+00:00",
+      "rent": 551.0,
+      "title": "Résidence étudiante Les Bords De Seine — 1 logement disponible",
+      "url": "https://www.arpej.fr/fr/residence/les-bords-de-seine-residence-etudiante-alfortville/"
     },
     "arpej:neuilly-roule-residence-etudiante-neuilly-sur-seine": {
       "first_seen": "2026-12-03T13:29:41.022820+00:00",
@@ -59,11 +53,11 @@
       "title": "Résidence étudiante Volti — 1 logement disponible",
       "url": "https://www.arpej.fr/fr/residence/volti-residence-etudiante-cachan/"
     },
-    "bienici:ag210198-562885967": {
-      "first_seen": "2026-11-26T14:32:47.587960+00:00",
-      "rent": 790.0,
-      "title": "Appartement - 4ème étage - 27,40 m2 - 1 pièce - Meublé",
-      "url": "https://www.bienici.com/annonce/ag210198-562885967"
+    "bienici:ag210198-544153607": {
+      "first_seen": "2026-12-08T02:02:19.173954+00:00",
+      "rent": 675.0,
+      "title": "Appartement - 2ème étage - 30,75 m2 - 1 pièce - Non meublé",
+      "url": "https://www.bienici.com/annonce/ag210198-544153607"
     },
     "bienici:ag311656-564793223": {
       "first_seen": "2026-12-07T12:09:56.136354+00:00",
@@ -131,23 +125,11 @@
       "title": "Studio / 19m² / Villeneuve-Saint-Georges (RER D)",
       "url": "https://www.bienici.com/annonce/ag750135-562949414"
     },
-    "bienici:ag750135-564872840": {
-      "first_seen": "2026-12-04T08:21:56.356783+00:00",
-      "rent": 665.0,
-      "title": "Studio / 23m² / Villeneuve le Roi (RER C)",
-      "url": "https://www.bienici.com/annonce/ag750135-564872840"
-    },
     "bienici:ag750940-565499240": {
       "first_seen": "2026-12-07T12:09:54.934411+00:00",
       "rent": 650.0,
       "title": "Studette FNAC des TERNES/ETOILE",
       "url": "https://www.bienici.com/annonce/ag750940-565499240"
-    },
-    "bienici:ag751890-564936044": {
-      "first_seen": "2026-12-04T17:17:25.062666+00:00",
-      "rent": 680.0,
-      "title": "Studette meublée au rdc rue d'Assas",
-      "url": "https://www.bienici.com/annonce/ag751890-564936044"
     },
     "bienici:ag752345-556282274": {
       "first_seen": "2026-11-16T15:58:45.673774+00:00",
@@ -340,6 +322,12 @@
       "rent": 550.0,
       "title": "Petite studette",
       "url": "https://www.bienici.com/annonce/ag752969-559555244"
+    },
+    "bienici:ag753240-562436885": {
+      "first_seen": "2026-12-08T02:02:29.506448+00:00",
+      "rent": 800.0,
+      "title": "Appartement Studio Gagny",
+      "url": "https://www.bienici.com/annonce/ag753240-562436885"
     },
     "bienici:ag753644-557405909": {
       "first_seen": "2026-11-16T15:58:45.673745+00:00",
@@ -581,12 +569,6 @@
       "title": "STUDIO Châtillon Piscine 1 pièce(s) 27.11 m²",
       "url": "https://www.bienici.com/annonce/ag922805-564149387"
     },
-    "bienici:ag922875-561510884": {
-      "first_seen": "2026-11-30T23:39:24.538329+00:00",
-      "rent": 790.0,
-      "title": "Studio à louer face au parc de la Planchette",
-      "url": "https://www.bienici.com/annonce/ag922875-561510884"
-    },
     "bienici:ag923321-564432833": {
       "first_seen": "2026-12-03T13:29:03.400971+00:00",
       "rent": 713.0,
@@ -598,6 +580,12 @@
       "rent": 750.0,
       "title": "Studio meublé de 21 m² – Nanterre-Ville",
       "url": "https://www.bienici.com/annonce/ag923443-562464344"
+    },
+    "bienici:ag933029-562964849": {
+      "first_seen": "2026-12-08T02:02:25.949039+00:00",
+      "rent": 776.0,
+      "title": "Appartement 1 pièce(s) 16 m2",
+      "url": "https://www.bienici.com/annonce/ag933029-562964849"
     },
     "bienici:ag933582-564914591": {
       "first_seen": "2026-12-04T17:17:34.049774+00:00",
@@ -635,6 +623,18 @@
       "title": "Appartement À Louer",
       "url": "https://www.bienici.com/annonce/ag942110-549151046"
     },
+    "bienici:ag942110-565561652": {
+      "first_seen": "2026-12-08T02:02:16.914691+00:00",
+      "rent": 656.0,
+      "title": "Appartement À Louer",
+      "url": "https://www.bienici.com/annonce/ag942110-565561652"
+    },
+    "bienici:ag942110-565562540": {
+      "first_seen": "2026-12-08T02:02:18.056589+00:00",
+      "rent": 669.0,
+      "title": "Appartement À Louer",
+      "url": "https://www.bienici.com/annonce/ag942110-565562540"
+    },
     "bienici:ag942551-407538200": {
       "first_seen": "2026-12-05T00:02:13.255881+00:00",
       "rent": 675.0,
@@ -646,12 +646,6 @@
       "rent": 540.0,
       "title": "Appartement Choisy Le Roi 1 pièce",
       "url": "https://www.bienici.com/annonce/apimo-5881547"
-    },
-    "bienici:apimo-6218684": {
-      "first_seen": "2026-11-30T23:39:16.614646+00:00",
-      "rent": 720.0,
-      "title": "Saint Cloud - Studio Meublé 19m2",
-      "url": "https://www.bienici.com/annonce/apimo-6218684"
     },
     "bienici:apimo-6526221": {
       "first_seen": "2026-11-26T23:20:30.864125+00:00",
@@ -724,12 +718,6 @@
       "rent": 740.0,
       "title": "Studio 21.47 m² — Gennevilliers",
       "url": "https://www.bienici.com/annonce/century-21-202_1113_27899"
-    },
-    "bienici:century-21-202_2281_30978": {
-      "first_seen": "2026-12-05T07:48:49.746397+00:00",
-      "rent": 690.06,
-      "title": "Studio 23.93 m² — Bagneux",
-      "url": "https://www.bienici.com/annonce/century-21-202_2281_30978"
     },
     "bienici:century-21-202_2401_15404": {
       "first_seen": "2026-11-30T01:28:08.957345+00:00",
@@ -827,6 +815,12 @@
       "title": "T1 9.16 m² — Alfortville",
       "url": "https://www.bienici.com/annonce/century-21-202_3219_10269"
     },
+    "bienici:century-21-202_3425_3384": {
+      "first_seen": "2026-12-08T02:02:23.698815+00:00",
+      "rent": 730.0,
+      "title": "T1 9 m² — Levallois-Perret",
+      "url": "https://www.bienici.com/annonce/century-21-202_3425_3384"
+    },
     "bienici:century-21-202_3608_2307": {
       "first_seen": "2026-11-28T04:59:05.963550+00:00",
       "rent": 690.0,
@@ -857,6 +851,12 @@
       "title": "T1 33.8 m² — Sevran",
       "url": "https://www.bienici.com/annonce/century-21-202_44_19822"
     },
+    "bienici:century-21-202_470_11409": {
+      "first_seen": "2026-12-08T02:02:21.434166+00:00",
+      "rent": 700.0,
+      "title": "T1 16.51 m² — Boulogne-Billancourt",
+      "url": "https://www.bienici.com/annonce/century-21-202_470_11409"
+    },
     "bienici:century-21-202_489_18018": {
       "first_seen": "2026-11-16T15:58:45.673721+00:00",
       "rent": 750.0,
@@ -886,6 +886,12 @@
       "rent": 800.0,
       "title": "Studio 29.38 m² — Villejuif",
       "url": "https://www.bienici.com/annonce/century-21-202_761_27869"
+    },
+    "bienici:citya-immobilier-1030-GES63250004-229": {
+      "first_seen": "2026-12-08T02:02:13.155142+00:00",
+      "rent": 558.3399999999999,
+      "title": "T1 27.06 m² — Bondy",
+      "url": "https://www.bienici.com/annonce/citya-immobilier-1030-GES63250004-229"
     },
     "bienici:citya-immobilier-31734074300036-GES72310004-720": {
       "first_seen": "2026-11-25T16:30:37.779269+00:00",
@@ -934,12 +940,6 @@
       "rent": 757.0,
       "title": "Studio meublé de 15 m2",
       "url": "https://www.bienici.com/annonce/flatbay-17307"
-    },
-    "bienici:flatbay-20731": {
-      "first_seen": "2026-11-30T23:39:15.472686+00:00",
-      "rent": 712.48,
-      "title": "A LOUER STUDIO MEUBLE ANTONY",
-      "url": "https://www.bienici.com/annonce/flatbay-20731"
     },
     "bienici:gedeon-29013520": {
       "first_seen": "2026-11-16T15:58:45.673944+00:00",
@@ -1012,6 +1012,12 @@
       "rent": 569.0,
       "title": "STUDIO",
       "url": "https://www.bienici.com/annonce/gedeon-34303336"
+    },
+    "bienici:guy-hoquet-18-GT0100-860235": {
+      "first_seen": "2026-12-08T02:02:20.289349+00:00",
+      "rent": 690.0,
+      "title": "Appartement à louer de 1 pièce de 25.4 m²",
+      "url": "https://www.bienici.com/annonce/guy-hoquet-18-GT0100-860235"
     },
     "bienici:guy-hoquet-18-GT0191-1861": {
       "first_seen": "2026-11-16T15:58:45.673707+00:00",
@@ -1091,6 +1097,12 @@
       "title": "'TIAGO' Studio en location à Tremblay-en-France",
       "url": "https://www.bienici.com/annonce/hektor-ciptremblay93-471"
     },
+    "bienici:hektor-cmb-1770": {
+      "first_seen": "2026-12-08T02:02:14.273808+00:00",
+      "rent": 631.0,
+      "title": "Studio loué vide Rue de Saint Cloud à SURESNES",
+      "url": "https://www.bienici.com/annonce/hektor-cmb-1770"
+    },
     "bienici:hektor-etudegindra-1361": {
       "first_seen": "2026-11-16T15:58:45.673904+00:00",
       "rent": 750.0,
@@ -1114,12 +1126,6 @@
       "rent": 690.0,
       "title": "Appartement type T1",
       "url": "https://www.bienici.com/annonce/hektor-grolotusimmo-393"
-    },
-    "bienici:hektor-immoscope-520": {
-      "first_seen": "2026-11-16T15:58:45.673869+00:00",
-      "rent": 720.0,
-      "title": "T1 25 m² — Villejuif",
-      "url": "https://www.bienici.com/annonce/hektor-immoscope-520"
     },
     "bienici:hektor-immospid94170-676": {
       "first_seen": "2026-11-16T15:58:45.673929+00:00",
@@ -1199,6 +1205,12 @@
       "title": "Appartement Saint Denis 1 pièce 15.56 m2",
       "url": "https://www.bienici.com/annonce/ifsp6a-5505747"
     },
+    "bienici:immo-facile-34107755": {
+      "first_seen": "2026-12-08T02:02:24.836088+00:00",
+      "rent": 755.0,
+      "title": "STUDIO VINCENNES - 1 pièce(s) - 15.80 m2",
+      "url": "https://www.bienici.com/annonce/immo-facile-34107755"
+    },
     "bienici:immo-facile-43279231": {
       "first_seen": "2026-11-16T15:58:45.673974+00:00",
       "rent": 490.0,
@@ -1241,6 +1253,12 @@
       "title": "Studio Meublé Asnières-sur-Seine -12.96 m²",
       "url": "https://www.bienici.com/annonce/immo-facile-54763190"
     },
+    "bienici:immo-facile-56088408": {
+      "first_seen": "2026-12-08T02:02:15.733468+00:00",
+      "rent": 650.0,
+      "title": "Bail Code Civil, Résidence Secondaire Appartement Paris 1 pièce(s) 10.63  m2",
+      "url": "https://www.bienici.com/annonce/immo-facile-56088408"
+    },
     "bienici:immo-facile-58157328": {
       "first_seen": "2026-11-16T15:58:45.673918+00:00",
       "rent": 694.37,
@@ -1265,6 +1283,12 @@
       "title": "Appartement Fontenay Aux Roses 1 pièce(s) 12.55 m2",
       "url": "https://www.bienici.com/annonce/immo-facile-60513821"
     },
+    "bienici:immo-facile-60520467": {
+      "first_seen": "2026-12-08T02:02:28.319616+00:00",
+      "rent": 790.0,
+      "title": "BOULOGNE-BILLANCOURT  Secteur Rhin et Danube Studio meublé",
+      "url": "https://www.bienici.com/annonce/immo-facile-60520467"
+    },
     "bienici:immo-facile-61472368": {
       "first_seen": "2026-12-03T13:29:10.196890+00:00",
       "rent": 750.0,
@@ -1282,6 +1306,18 @@
       "rent": 750.0,
       "title": "Studio à louer",
       "url": "https://www.bienici.com/annonce/immo-facile-61717115"
+    },
+    "bienici:immo-facile-61736817": {
+      "first_seen": "2026-12-08T02:02:11.928608+00:00",
+      "rent": 558.0,
+      "title": "Appartement NANTERRE 1 pièce(s) 13.27 m2+12.65 m²",
+      "url": "https://www.bienici.com/annonce/immo-facile-61736817"
+    },
+    "bienici:immo-facile-61795968": {
+      "first_seen": "2026-12-08T02:02:27.154579+00:00",
+      "rent": 778.0,
+      "title": "Appartement Nanterre 1 pièce(s) 24.02 m2",
+      "url": "https://www.bienici.com/annonce/immo-facile-61795968"
     },
     "bienici:immo-facile-61796936": {
       "first_seen": "2026-11-26T14:32:45.293487+00:00",
@@ -1325,17 +1361,17 @@
       "title": "Appartement Drancy 1 pièce(s) 25 m2",
       "url": "https://www.bienici.com/annonce/ladresse-1-adresse-14184276"
     },
+    "bienici:laforet-immo-facile-17754399": {
+      "first_seen": "2026-12-08T02:02:10.744502+00:00",
+      "rent": 509.0,
+      "title": "STUDIO MEUBLE",
+      "url": "https://www.bienici.com/annonce/laforet-immo-facile-17754399"
+    },
     "bienici:laforet-immo-facile-19724769": {
       "first_seen": "2026-11-28T21:45:11.970255+00:00",
       "rent": 774.0,
       "title": "Appartement Boulogne Billancourt 1 pièce(s) 14.69 m2",
       "url": "https://www.bienici.com/annonce/laforet-immo-facile-19724769"
-    },
-    "bienici:laforet-immo-facile-21012640": {
-      "first_seen": "2026-12-03T13:29:13.625433+00:00",
-      "rent": 780.0,
-      "title": "Au coeur de la Butte aux Cailles",
-      "url": "https://www.bienici.com/annonce/laforet-immo-facile-21012640"
     },
     "bienici:laforet-immo-facile-21837657": {
       "first_seen": "2026-11-16T15:58:45.673952+00:00",
@@ -1372,12 +1408,6 @@
       "rent": 720.0,
       "title": "Appartement Studette meublé Villejuif 1 pièce(s) 11.46 m2",
       "url": "https://www.bienici.com/annonce/laforet-immo-facile-52811526"
-    },
-    "bienici:laforet-immo-facile-52980114": {
-      "first_seen": "2026-11-21T00:40:46.852407+00:00",
-      "rent": 730.0,
-      "title": "Appartement Stains 1 pièce(s) 24.30 m2",
-      "url": "https://www.bienici.com/annonce/laforet-immo-facile-52980114"
     },
     "bienici:laforet-immo-facile-52991755": {
       "first_seen": "2026-12-03T13:29:01.459316+00:00",
@@ -1469,11 +1499,11 @@
       "title": "T1-VITRY-SUR-SEINE-23m2",
       "url": "https://www.bienici.com/annonce/netty-company54028bva-appt-16944"
     },
-    "bienici:netty-company54028bva-appt-16956": {
-      "first_seen": "2026-11-17T17:32:16.262846+00:00",
-      "rent": 800.0,
-      "title": "T1-22.16m2-VITRY-SUR-SEINE",
-      "url": "https://www.bienici.com/annonce/netty-company54028bva-appt-16956"
+    "bienici:netty-company54028bva-appt-2566": {
+      "first_seen": "2026-12-08T02:02:22.568249+00:00",
+      "rent": 700.0,
+      "title": "STUDIO - VITRY-SUR-SEINE - MEUBLE 31 M²",
+      "url": "https://www.bienici.com/annonce/netty-company54028bva-appt-2566"
     },
     "bienici:netty-company57934nur-appt-6698": {
       "first_seen": "2026-11-30T23:39:19.959432+00:00",

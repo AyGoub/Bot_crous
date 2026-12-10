@@ -137,29 +137,11 @@
       "title": "Créteil - L'échat",
       "url": "https://www.bienici.com/annonce/ag752345-556282274"
     },
-    "bienici:ag752345-563005349": {
-      "first_seen": "2026-11-26T23:20:36.841686+00:00",
-      "rent": 757.28,
-      "title": "T1 meublé - 9, Avenue Calmels, 92270, Bois-Colombes, France",
-      "url": "https://www.bienici.com/annonce/ag752345-563005349"
-    },
-    "bienici:ag752345-564562358": {
-      "first_seen": "2026-12-03T13:29:15.833770+00:00",
-      "rent": 780.62,
-      "title": "T1 meublé avec cave- Porte de Saint-Ouen",
-      "url": "https://www.bienici.com/annonce/ag752345-564562358"
-    },
     "bienici:ag752345-565857557": {
       "first_seen": "2026-12-09T00:15:07.452525+00:00",
       "rent": 596.6,
       "title": "Porte de Montreuil",
       "url": "https://www.bienici.com/annonce/ag752345-565857557"
-    },
-    "bienici:ag752345-565979813": {
-      "first_seen": "2026-12-09T11:40:57.288272+00:00",
-      "rent": 800.0,
-      "title": "Paris",
-      "url": "https://www.bienici.com/annonce/ag752345-565979813"
     },
     "bienici:ag752352-565867889": {
       "first_seen": "2026-12-09T00:15:18.692982+00:00",
@@ -346,6 +328,12 @@
       "rent": 800.0,
       "title": "Appartement Studio Gagny",
       "url": "https://www.bienici.com/annonce/ag753240-562436885"
+    },
+    "bienici:ag753240-566046836": {
+      "first_seen": "2026-12-10T01:46:19.043313+00:00",
+      "rent": 655.0,
+      "title": "Appartement Studio Vitry sur seine",
+      "url": "https://www.bienici.com/annonce/ag753240-566046836"
     },
     "bienici:ag753644-557405909": {
       "first_seen": "2026-11-16T15:58:45.673745+00:00",
@@ -539,12 +527,6 @@
       "title": "Co-location à Colombes (92700)",
       "url": "https://www.bienici.com/annonce/ag755239-564704438"
     },
-    "bienici:ag756444-468522896": {
-      "first_seen": "2026-11-30T23:39:14.357889+00:00",
-      "rent": 700.0,
-      "title": "Appartement À Louer",
-      "url": "https://www.bienici.com/annonce/ag756444-468522896"
-    },
     "bienici:ag773139-484587548": {
       "first_seen": "2026-12-02T11:06:48.964165+00:00",
       "rent": 640.0,
@@ -581,29 +563,17 @@
       "title": "Studio À Louer",
       "url": "https://www.bienici.com/annonce/ag922145-563110022"
     },
-    "bienici:ag933029-562964849": {
-      "first_seen": "2026-12-08T02:02:25.949039+00:00",
-      "rent": 776.0,
-      "title": "Appartement 1 pièce(s) 16 m2",
-      "url": "https://www.bienici.com/annonce/ag933029-562964849"
-    },
-    "bienici:ag933582-564914591": {
-      "first_seen": "2026-12-04T17:17:34.049774+00:00",
+    "bienici:ag933582-566006852": {
+      "first_seen": "2026-12-10T01:46:20.225304+00:00",
       "rent": 720.0,
       "title": "LIVRY-GARGAN 93190 Appartement Studio F1 T1 Tramway T4  (Hen",
-      "url": "https://www.bienici.com/annonce/ag933582-564914591"
+      "url": "https://www.bienici.com/annonce/ag933582-566006852"
     },
     "bienici:ag941161-556761647": {
       "first_seen": "2026-11-28T21:45:09.618753+00:00",
       "rent": 736.0,
       "title": "Appartement 1 pièce(s) 19 m2",
       "url": "https://www.bienici.com/annonce/ag941161-556761647"
-    },
-    "bienici:ag941672-553093277": {
-      "first_seen": "2026-11-16T15:58:45.673826+00:00",
-      "rent": 740.0,
-      "title": "F1 - 23m ²",
-      "url": "https://www.bienici.com/annonce/ag941672-553093277"
     },
     "bienici:ag941672-564448151": {
       "first_seen": "2026-12-03T13:29:06.795108+00:00",
@@ -713,6 +683,12 @@
       "title": "Appartement meublé lumineux à Richardets - Noisy-le-Grand",
       "url": "https://www.bienici.com/annonce/apimo-87674805"
     },
+    "bienici:apimo-87687274": {
+      "first_seen": "2026-12-10T01:46:21.502598+00:00",
+      "rent": 729.0,
+      "title": "ADAMVILLE - MARCHE",
+      "url": "https://www.bienici.com/annonce/apimo-87687274"
+    },
     "bienici:century-21-202_1113_27899": {
       "first_seen": "2026-11-16T15:58:45.673840+00:00",
       "rent": 740.0,
@@ -724,12 +700,6 @@
       "rent": 747.0,
       "title": "T1 35.7 m² — Villiers-sur-Marne",
       "url": "https://www.bienici.com/annonce/century-21-202_2433_12032"
-    },
-    "bienici:century-21-202_2433_12035": {
-      "first_seen": "2026-12-03T13:28:59.185903+00:00",
-      "rent": 660.0,
-      "title": "Studio 14.69 m² — Bourg-la-Reine",
-      "url": "https://www.bienici.com/annonce/century-21-202_2433_12035"
     },
     "bienici:century-21-202_2771_29877": {
       "first_seen": "2026-11-29T02:42:00.345514+00:00",
@@ -833,12 +803,6 @@
       "title": "T1 27.62 m² — Livry-Gargan",
       "url": "https://www.bienici.com/annonce/century-21-202_44_19793"
     },
-    "bienici:century-21-202_44_19822": {
-      "first_seen": "2026-12-06T03:46:11.956075+00:00",
-      "rent": 690.0,
-      "title": "T1 33.8 m² — Sevran",
-      "url": "https://www.bienici.com/annonce/century-21-202_44_19822"
-    },
     "bienici:century-21-202_470_11409": {
       "first_seen": "2026-12-08T02:02:21.434166+00:00",
       "rent": 700.0,
@@ -874,6 +838,18 @@
       "rent": 800.0,
       "title": "Studio 29.38 m² — Villejuif",
       "url": "https://www.bienici.com/annonce/century-21-202_761_27869"
+    },
+    "bienici:citya-immobilier-01-GES48880002-584": {
+      "first_seen": "2026-12-10T01:46:27.955323+00:00",
+      "rent": 800.0,
+      "title": "T1 19.33 m² — Antony",
+      "url": "https://www.bienici.com/annonce/citya-immobilier-01-GES48880002-584"
+    },
+    "bienici:citya-immobilier-1030-GES71560004-229": {
+      "first_seen": "2026-12-10T01:46:17.856197+00:00",
+      "rent": 568.0,
+      "title": "T1 18.09 m² — Saint-Denis",
+      "url": "https://www.bienici.com/annonce/citya-immobilier-1030-GES71560004-229"
     },
     "bienici:citya-immobilier-31734074300036-GES72310004-720": {
       "first_seen": "2026-11-25T16:30:37.779269+00:00",
@@ -941,12 +917,6 @@
       "title": "RUE CONDORCET",
       "url": "https://www.bienici.com/annonce/gedeon-34142362"
     },
-    "bienici:gedeon-34162633": {
-      "first_seen": "2026-11-16T15:58:45.673736+00:00",
-      "rent": 705.0,
-      "title": "F1 meublé de 21,85 m² au 8ᵉ et dernier étage – Neuilly-sur-Seine",
-      "url": "https://www.bienici.com/annonce/gedeon-34162633"
-    },
     "bienici:gedeon-34253960": {
       "first_seen": "2026-11-23T11:57:50.718986+00:00",
       "rent": 658.0,
@@ -983,6 +953,12 @@
       "title": "Charmant studio de 31 m² en dernier étage à Bagnolet",
       "url": "https://www.bienici.com/annonce/guy-hoquet-18-GT0191-1861"
     },
+    "bienici:guy-hoquet-18-GT0323-9318": {
+      "first_seen": "2026-12-10T01:46:16.629439+00:00",
+      "rent": 560.0,
+      "title": "Appartement à louer de 1 pièce de 15.8 m²",
+      "url": "https://www.bienici.com/annonce/guy-hoquet-18-GT0323-9318"
+    },
     "bienici:guy-hoquet-18-GT0418-MARTI1": {
       "first_seen": "2026-12-09T00:15:17.400190+00:00",
       "rent": 729.65,
@@ -1018,6 +994,12 @@
       "rent": 680.0,
       "title": "Allée de la Noiseraie (Noisy-le-Grand) - À 6 minutes du RER A Noisy-Champs",
       "url": "https://www.bienici.com/annonce/guy-hoquet-immo-facile-7838303"
+    },
+    "bienici:guy-hoquet-immo-facile-7850750": {
+      "first_seen": "2026-12-10T01:46:25.128076+00:00",
+      "rent": 756.0,
+      "title": "MAISONS ALFORT CENTRE VILLE",
+      "url": "https://www.bienici.com/annonce/guy-hoquet-immo-facile-7850750"
     },
     "bienici:hektor-1_3203-3704": {
       "first_seen": "2026-12-01T12:16:43.318671+00:00",
@@ -1085,12 +1067,6 @@
       "title": "Appartement type T1",
       "url": "https://www.bienici.com/annonce/hektor-grolotusimmo-393"
     },
-    "bienici:hektor-immospid94170-676": {
-      "first_seen": "2026-11-16T15:58:45.673929+00:00",
-      "rent": 756.0,
-      "title": "Le Perreux sur Marne, Studio Rue Gallieni",
-      "url": "https://www.bienici.com/annonce/hektor-immospid94170-676"
-    },
     "bienici:hektor-letudeducentre-455": {
       "first_seen": "2026-11-18T16:28:16.083781+00:00",
       "rent": 750.0,
@@ -1139,12 +1115,6 @@
       "title": "Location Studio 1 pièce",
       "url": "https://www.bienici.com/annonce/iad-france-2161763"
     },
-    "bienici:iad-france-2163012": {
-      "first_seen": "2026-11-21T00:40:49.215398+00:00",
-      "rent": 790.0,
-      "title": "Location Appartement 1 pièce",
-      "url": "https://www.bienici.com/annonce/iad-france-2163012"
-    },
     "bienici:iad-france-2167586": {
       "first_seen": "2026-12-09T00:15:20.053267+00:00",
       "rent": 750.0,
@@ -1156,6 +1126,12 @@
       "rent": 780.0,
       "title": "Location Studio 1 pièce",
       "url": "https://www.bienici.com/annonce/iad-france-2173540"
+    },
+    "bienici:iad-france-2177100": {
+      "first_seen": "2026-12-10T01:46:23.935981+00:00",
+      "rent": 749.21,
+      "title": "Location Appartement 1 pièce",
+      "url": "https://www.bienici.com/annonce/iad-france-2177100"
     },
     "bienici:ifsp6a-5465914": {
       "first_seen": "2026-11-16T15:58:45.673787+00:00",
@@ -1204,12 +1180,6 @@
       "rent": 602.0,
       "title": "Studio Meublé Asnières-sur-Seine -12.96 m²",
       "url": "https://www.bienici.com/annonce/immo-facile-54763190"
-    },
-    "bienici:immo-facile-56088408": {
-      "first_seen": "2026-12-08T02:02:15.733468+00:00",
-      "rent": 650.0,
-      "title": "Bail Code Civil, Résidence Secondaire Appartement Paris 1 pièce(s) 10.63  m2",
-      "url": "https://www.bienici.com/annonce/immo-facile-56088408"
     },
     "bienici:immo-facile-58157328": {
       "first_seen": "2026-11-16T15:58:45.673918+00:00",
@@ -1301,12 +1271,6 @@
       "title": "STUDIO MEUBLE",
       "url": "https://www.bienici.com/annonce/laforet-immo-facile-17754399"
     },
-    "bienici:laforet-immo-facile-19724769": {
-      "first_seen": "2026-11-28T21:45:11.970255+00:00",
-      "rent": 774.0,
-      "title": "Appartement Boulogne Billancourt 1 pièce(s) 14.69 m2",
-      "url": "https://www.bienici.com/annonce/laforet-immo-facile-19724769"
-    },
     "bienici:laforet-immo-facile-21837657": {
       "first_seen": "2026-11-16T15:58:45.673952+00:00",
       "rent": 682.93,
@@ -1367,6 +1331,12 @@
       "title": "Appartement L'Hay Les Roses Studio 22.11 m2",
       "url": "https://www.bienici.com/annonce/laforet-immo-facile-53039037"
     },
+    "bienici:laforet-immo-facile-53042559": {
+      "first_seen": "2026-12-10T01:46:26.321157+00:00",
+      "rent": 790.0,
+      "title": "Appartement Rosny Sous Bois 1 pièce(s) 22.15 m2",
+      "url": "https://www.bienici.com/annonce/laforet-immo-facile-53042559"
+    },
     "bienici:laforet-immo-facile-53047896": {
       "first_seen": "2026-12-02T11:07:03.720259+00:00",
       "rent": 730.0,
@@ -1378,12 +1348,6 @@
       "rent": 760.0,
       "title": "Appartement Villejuif 1 pièces 18.16 m2",
       "url": "https://www.bienici.com/annonce/laforet-immo-facile-53050903"
-    },
-    "bienici:mgc-ancien-603_0603_012322": {
-      "first_seen": "2026-12-09T11:40:54.637633+00:00",
-      "rent": 729.2,
-      "title": "Appartement T1",
-      "url": "https://www.bienici.com/annonce/mgc-ancien-603_0603_012322"
     },
     "bienici:nestenn-1-99939504129": {
       "first_seen": "2026-11-16T15:58:45.673884+00:00",
@@ -1408,6 +1372,12 @@
       "rent": 666.0,
       "title": "Appartement à louer Bourg-la-reine",
       "url": "https://www.bienici.com/annonce/netty-company36905zuv-appt-11313"
+    },
+    "bienici:netty-company36905zuv-appt-12791": {
+      "first_seen": "2026-12-10T01:46:22.667938+00:00",
+      "rent": 737.0,
+      "title": "Appartement à louer Sceaux",
+      "url": "https://www.bienici.com/annonce/netty-company36905zuv-appt-12791"
     },
     "bienici:netty-company36905zuv-appt-13475": {
       "first_seen": "2026-11-18T23:03:53.325672+00:00",
@@ -1474,12 +1444,6 @@
       "rent": 690.0,
       "title": "Appartement à louer Le Perreux-sur-Marne",
       "url": "https://www.bienici.com/annonce/netty-lereseauimmo-appt-3096"
-    },
-    "bienici:nockee-prop_ad_0341FCydBZvr8k8H71tYdv": {
-      "first_seen": "2026-12-02T11:07:06.071352+00:00",
-      "rent": 780.0,
-      "title": "Coup de cœur à Maisons-Alfort – Studio lumineux et optimisé dans un bel immeuble en pierre de taille",
-      "url": "https://www.bienici.com/annonce/nockee-prop_ad_0341FCydBZvr8k8H71tYdv"
     }
   }
 }

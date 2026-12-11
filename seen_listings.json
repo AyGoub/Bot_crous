@@ -11,6 +11,12 @@
       "title": "Résidence étudiante Alpha — 1 logement disponible",
       "url": "https://www.arpej.fr/fr/residence/alpha-residence-etudiante-aubervilliers/"
     },
+    "arpej:etudiante-suresnes": {
+      "first_seen": "2026-12-11T08:15:23.368989+00:00",
+      "rent": 607.0,
+      "title": "Résidence étudiante Louis Blériot — 1 logement disponible",
+      "url": "https://www.arpej.fr/fr/residence/etudiante-suresnes/"
+    },
     "arpej:neuilly-roule-residence-etudiante-neuilly-sur-seine": {
       "first_seen": "2026-12-03T13:29:41.022820+00:00",
       "rent": 521.0,
@@ -22,24 +28,6 @@
       "rent": 610.0,
       "title": "Résidence étudiante Pierre-gilles De Gennes – Villejuif — 1 logement disponible",
       "url": "https://www.arpej.fr/fr/residence/pierre-gilles-de-gennes-residence-etudiante-villejuif/"
-    },
-    "arpej:pierrefitte-sur-seine": {
-      "first_seen": "2026-12-03T13:29:39.929618+00:00",
-      "rent": 445.0,
-      "title": "Résidence Julie Potier — 1 logement disponible",
-      "url": "https://www.arpej.fr/fr/residence/pierrefitte-sur-seine/"
-    },
-    "arpej:saint-ouen": {
-      "first_seen": "2026-12-04T08:22:39.503220+00:00",
-      "rent": 610.0,
-      "title": "Résidence étudiante Liberté Saint-Ouen — 1 logement disponible",
-      "url": "https://www.arpej.fr/fr/residence/saint-ouen/"
-    },
-    "arpej:val-pompadour-residence-etudiante-valenton": {
-      "first_seen": "2026-12-04T17:18:07.959180+00:00",
-      "rent": 594.0,
-      "title": "Résidence étudiante Val Pompadour — 1 logement disponible",
-      "url": "https://www.arpej.fr/fr/residence/val-pompadour-residence-etudiante-valenton/"
     },
     "arpej:volti-residence-etudiante-cachan": {
       "first_seen": "2026-11-25T16:31:14.784633+00:00",
@@ -287,6 +275,12 @@
       "title": "Studio",
       "url": "https://www.bienici.com/annonce/ag752861-557013200"
     },
+    "bienici:ag752861-557013227": {
+      "first_seen": "2026-12-11T08:14:55.804120+00:00",
+      "rent": 749.0,
+      "title": "Studio",
+      "url": "https://www.bienici.com/annonce/ag752861-557013227"
+    },
     "bienici:ag752861-557014871": {
       "first_seen": "2026-11-16T15:58:45.673755+00:00",
       "rent": 764.0,
@@ -352,6 +346,12 @@
       "rent": 715.0,
       "title": "Studio",
       "url": "https://www.bienici.com/annonce/ag754025-564102236"
+    },
+    "bienici:ag754025-566292089": {
+      "first_seen": "2026-12-11T08:14:50.962848+00:00",
+      "rent": 572.0,
+      "title": "Studio",
+      "url": "https://www.bienici.com/annonce/ag754025-566292089"
     },
     "bienici:ag754125-559365263": {
       "first_seen": "2026-12-04T17:17:36.399029+00:00",
@@ -521,6 +521,12 @@
       "title": "Co-location à Colombes (92700)",
       "url": "https://www.bienici.com/annonce/ag755239-564704438"
     },
+    "bienici:ag756576-566357384": {
+      "first_seen": "2026-12-11T08:14:53.397621+00:00",
+      "rent": 736.0,
+      "title": "Appartement Paris 1 pièce(s) 18.85 m2",
+      "url": "https://www.bienici.com/annonce/ag756576-566357384"
+    },
     "bienici:ag773139-484587548": {
       "first_seen": "2026-12-02T11:06:48.964165+00:00",
       "rent": 640.0,
@@ -557,11 +563,23 @@
       "title": "Studio À Louer",
       "url": "https://www.bienici.com/annonce/ag922145-563110022"
     },
+    "bienici:ag923687-566283836": {
+      "first_seen": "2026-12-11T08:14:57.173546+00:00",
+      "rent": 753.0,
+      "title": "Studio Claude Lorrain",
+      "url": "https://www.bienici.com/annonce/ag923687-566283836"
+    },
     "bienici:ag933582-566006852": {
       "first_seen": "2026-12-10T01:46:20.225304+00:00",
       "rent": 720.0,
       "title": "LIVRY-GARGAN 93190 Appartement Studio F1 T1 Tramway T4  (Hen",
       "url": "https://www.bienici.com/annonce/ag933582-566006852"
+    },
+    "bienici:ag941672-553093277": {
+      "first_seen": "2026-12-11T08:14:54.556400+00:00",
+      "rent": 740.0,
+      "title": "F1 - 23m ²",
+      "url": "https://www.bienici.com/annonce/ag941672-553093277"
     },
     "bienici:ag941672-564448151": {
       "first_seen": "2026-12-03T13:29:06.795108+00:00",
@@ -694,12 +712,6 @@
       "rent": 740.0,
       "title": "Studio 21.47 m² — Gennevilliers",
       "url": "https://www.bienici.com/annonce/century-21-202_1113_27899"
-    },
-    "bienici:century-21-202_2433_12032": {
-      "first_seen": "2026-11-28T04:59:07.118325+00:00",
-      "rent": 747.0,
-      "title": "T1 35.7 m² — Villiers-sur-Marne",
-      "url": "https://www.bienici.com/annonce/century-21-202_2433_12032"
     },
     "bienici:century-21-202_2771_29877": {
       "first_seen": "2026-11-29T02:42:00.345514+00:00",
@@ -1121,12 +1133,6 @@
       "title": "Location Studio 1 pièce",
       "url": "https://www.bienici.com/annonce/iad-france-2161763"
     },
-    "bienici:iad-france-2167586": {
-      "first_seen": "2026-12-09T00:15:20.053267+00:00",
-      "rent": 750.0,
-      "title": "Location Appartement 1 pièce",
-      "url": "https://www.bienici.com/annonce/iad-france-2167586"
-    },
     "bienici:iad-france-2173540": {
       "first_seen": "2026-12-05T00:02:14.407058+00:00",
       "rent": 780.0,
@@ -1150,12 +1156,6 @@
       "rent": 755.0,
       "title": "STUDIO VINCENNES - 1 pièce(s) - 15.80 m2",
       "url": "https://www.bienici.com/annonce/immo-facile-34107755"
-    },
-    "bienici:immo-facile-43279231": {
-      "first_seen": "2026-11-16T15:58:45.673974+00:00",
-      "rent": 490.0,
-      "title": "Appartement STAINS - Studio 19.04m2",
-      "url": "https://www.bienici.com/annonce/immo-facile-43279231"
     },
     "bienici:immo-facile-49080059": {
       "first_seen": "2026-12-05T16:53:35.113827+00:00",
@@ -1186,12 +1186,6 @@
       "rent": 763.0,
       "title": "Studio - 75002",
       "url": "https://www.bienici.com/annonce/immo-facile-57631391"
-    },
-    "bienici:immo-facile-58157328": {
-      "first_seen": "2026-11-16T15:58:45.673918+00:00",
-      "rent": 694.37,
-      "title": "Appartement Le Blanc Mesnil 1 pièce 31 m2",
-      "url": "https://www.bienici.com/annonce/immo-facile-58157328"
     },
     "bienici:immo-facile-59365596": {
       "first_seen": "2026-11-24T20:05:01.202851+00:00",
@@ -1306,6 +1300,12 @@
       "rent": 790.0,
       "title": "LOCATION STUDIO 29m2 - 2 min Gare RER SUCY BONNEUIL.",
       "url": "https://www.bienici.com/annonce/laforet-immo-facile-22231000"
+    },
+    "bienici:laforet-immo-facile-4172459": {
+      "first_seen": "2026-12-11T08:14:52.132188+00:00",
+      "rent": 587.0,
+      "title": "STUDETTE PARIS 16 - 13 m2",
+      "url": "https://www.bienici.com/annonce/laforet-immo-facile-4172459"
     },
     "bienici:laforet-immo-facile-52706522": {
       "first_seen": "2026-12-04T17:17:31.714581+00:00",

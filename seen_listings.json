@@ -89,11 +89,11 @@
       "title": "Studio / 16m² / Villeneuve le Roi (RER C)",
       "url": "https://www.bienici.com/annonce/ag750135-565798145"
     },
-    "bienici:ag750940-565499240": {
-      "first_seen": "2026-12-07T12:09:54.934411+00:00",
+    "bienici:ag750940-566715677": {
+      "first_seen": "2026-12-12T16:06:36.780741+00:00",
       "rent": 650.0,
       "title": "Studette FNAC des TERNES/ETOILE",
-      "url": "https://www.bienici.com/annonce/ag750940-565499240"
+      "url": "https://www.bienici.com/annonce/ag750940-566715677"
     },
     "bienici:ag752345-556282274": {
       "first_seen": "2026-11-16T15:58:45.673774+00:00",
@@ -148,12 +148,6 @@
       "rent": 740.0,
       "title": "Studio / 13m² / Porte de Versailles (Ligne 12)",
       "url": "https://www.bienici.com/annonce/ag752485-562598738"
-    },
-    "bienici:ag752485-564052433": {
-      "first_seen": "2026-12-01T12:16:49.312873+00:00",
-      "rent": 750.0,
-      "title": "Studio / 19m² / Vitry Sur Seine (RER C)",
-      "url": "https://www.bienici.com/annonce/ag752485-564052433"
     },
     "bienici:ag752485-564312329": {
       "first_seen": "2026-12-02T11:06:47.766300+00:00",
@@ -262,12 +256,6 @@
       "rent": 759.0,
       "title": "Studio",
       "url": "https://www.bienici.com/annonce/ag752861-557013176"
-    },
-    "bienici:ag752861-557013200": {
-      "first_seen": "2026-11-25T13:31:47.671453+00:00",
-      "rent": 795.0,
-      "title": "Studio",
-      "url": "https://www.bienici.com/annonce/ag752861-557013200"
     },
     "bienici:ag752861-557013227": {
       "first_seen": "2026-12-11T08:14:55.804120+00:00",
@@ -1036,6 +1024,12 @@
       "rent": 650.0,
       "title": "Bécon-Les-Bruyères - studette meublée de 12m2",
       "url": "https://www.bienici.com/annonce/hektor-agencepreference11-4499"
+    },
+    "bienici:hektor-alvimmo_91-2211": {
+      "first_seen": "2026-12-12T16:06:37.987298+00:00",
+      "rent": 670.0,
+      "title": "F1 ANTONY",
+      "url": "https://www.bienici.com/annonce/hektor-alvimmo_91-2211"
     },
     "bienici:hektor-annecarole-JOINVILLE-LE-PONT-72554": {
       "first_seen": "2026-12-12T01:38:44.709185+00:00",

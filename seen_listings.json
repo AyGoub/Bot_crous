@@ -683,6 +683,12 @@
       "title": "Studio 21.47 m² — Gennevilliers",
       "url": "https://www.bienici.com/annonce/century-21-202_1113_27899"
     },
+    "bienici:century-21-202_2433_12032": {
+      "first_seen": "2026-12-13T06:27:02.014048+00:00",
+      "rent": 747.0,
+      "title": "T1 35.7 m² — Villiers-sur-Marne",
+      "url": "https://www.bienici.com/annonce/century-21-202_2433_12032"
+    },
     "bienici:century-21-202_2771_29877": {
       "first_seen": "2026-11-29T02:42:00.345514+00:00",
       "rent": 737.0,
@@ -856,6 +862,18 @@
       "rent": 667.0,
       "title": "T1 12.36 m² — Vaucresson",
       "url": "https://www.bienici.com/annonce/citya-immobilier-5056-GES00450124-207"
+    },
+    "bienici:citya-immobilier-5056-GES05000037-207": {
+      "first_seen": "2026-12-13T06:26:59.581052+00:00",
+      "rent": 379.87,
+      "title": "T1 9.99 m² — Paris 13e",
+      "url": "https://www.bienici.com/annonce/citya-immobilier-5056-GES05000037-207"
+    },
+    "bienici:citya-immobilier-5056-GES05000039-207": {
+      "first_seen": "2026-12-13T06:26:58.412183+00:00",
+      "rent": 379.87,
+      "title": "T1 9.84 m² — Paris 13e",
+      "url": "https://www.bienici.com/annonce/citya-immobilier-5056-GES05000039-207"
     },
     "bienici:citya-immobilier-749865-GES06320005-478": {
       "first_seen": "2026-11-27T23:40:46.021754+00:00",
@@ -1486,6 +1504,12 @@
       "rent": 690.0,
       "title": "Appartement à louer Le Perreux-sur-Marne",
       "url": "https://www.bienici.com/annonce/netty-lereseauimmo-appt-3096"
+    },
+    "bienici:netty-thiponeimmo-appt-2760": {
+      "first_seen": "2026-12-13T06:27:00.809457+00:00",
+      "rent": 630.0,
+      "title": "Studio en dernier étage avec balcon",
+      "url": "https://www.bienici.com/annonce/netty-thiponeimmo-appt-2760"
     }
   }
 }

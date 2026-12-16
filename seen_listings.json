@@ -5,6 +5,12 @@
     "crous"
   ],
   "listings": {
+    "arpej:carmen-caron-residence-etudiante-aubervilliers": {
+      "first_seen": "2026-12-16T14:34:12.263323+00:00",
+      "rent": 700.0,
+      "title": "Résidence étudiante Carmen Caron (partie Pour Etudiants) — 3 logements disponibles",
+      "url": "https://www.arpej.fr/fr/residence/carmen-caron-residence-etudiante-aubervilliers/"
+    },
     "arpej:pierre-gilles-de-gennes-residence-etudiante-villejuif": {
       "first_seen": "2026-11-25T16:31:14.784662+00:00",
       "rent": 610.0,
@@ -17,11 +23,17 @@
       "title": "Résidence étudiante Georges Méliès — 1 logement disponible",
       "url": "https://www.arpej.fr/fr/residence/residence-etudiante-georges-melies-montreuil/"
     },
-    "arpej:residence-etudiants-thais-arpej": {
-      "first_seen": "2026-12-15T07:33:59.918275+00:00",
-      "rent": 437.0,
-      "title": "Résidence étudiante La Belle Épine — 1 logement disponible",
-      "url": "https://www.arpej.fr/fr/residence/residence-etudiants-thais-arpej/"
+    "arpej:residence-etudiante-larose-gennevilliers": {
+      "first_seen": "2026-12-16T14:34:09.822589+00:00",
+      "rent": 570.0,
+      "title": "Résidence étudiante Larose — 1 logement disponible",
+      "url": "https://www.arpej.fr/fr/residence/residence-etudiante-larose-gennevilliers/"
+    },
+    "arpej:saint-ouen": {
+      "first_seen": "2026-12-16T14:34:10.950982+00:00",
+      "rent": 610.0,
+      "title": "Résidence étudiante Liberté Saint-Ouen — 1 logement disponible",
+      "url": "https://www.arpej.fr/fr/residence/saint-ouen/"
     },
     "bienici:ag210198-544153607": {
       "first_seen": "2026-12-16T03:13:37.583641+00:00",
@@ -106,6 +118,12 @@
       "rent": 723.01,
       "title": "Gare du Nord",
       "url": "https://www.bienici.com/annonce/ag752345-567152219"
+    },
+    "bienici:ag752345-567527663": {
+      "first_seen": "2026-12-16T14:33:33.864580+00:00",
+      "rent": 700.0,
+      "title": "Paris",
+      "url": "https://www.bienici.com/annonce/ag752345-567527663"
     },
     "bienici:ag752352-565867889": {
       "first_seen": "2026-12-09T00:15:18.692982+00:00",
@@ -239,11 +257,29 @@
       "title": "Studio",
       "url": "https://www.bienici.com/annonce/ag752861-530542784"
     },
+    "bienici:ag752861-556425476": {
+      "first_seen": "2026-12-16T14:33:38.502391+00:00",
+      "rent": 769.0,
+      "title": "Studio",
+      "url": "https://www.bienici.com/annonce/ag752861-556425476"
+    },
     "bienici:ag752861-557013176": {
       "first_seen": "2026-11-25T13:31:42.844021+00:00",
       "rent": 759.0,
       "title": "Studio",
       "url": "https://www.bienici.com/annonce/ag752861-557013176"
+    },
+    "bienici:ag752861-557013200": {
+      "first_seen": "2026-12-16T14:33:39.630673+00:00",
+      "rent": 795.0,
+      "title": "Studio",
+      "url": "https://www.bienici.com/annonce/ag752861-557013200"
+    },
+    "bienici:ag752861-557013227": {
+      "first_seen": "2026-12-16T14:33:36.134945+00:00",
+      "rent": 749.0,
+      "title": "Studio",
+      "url": "https://www.bienici.com/annonce/ag752861-557013227"
     },
     "bienici:ag752861-557014871": {
       "first_seen": "2026-11-16T15:58:45.673755+00:00",
@@ -419,12 +455,6 @@
       "title": "Co-location à Vitry-sur-Seine (94400)",
       "url": "https://www.bienici.com/annonce/ag755239-521259038"
     },
-    "bienici:ag755239-548207288": {
-      "first_seen": "2026-11-16T15:58:45.673854+00:00",
-      "rent": 720.0,
-      "title": "Co-location à Villiers-sur-Marne (94350)",
-      "url": "https://www.bienici.com/annonce/ag755239-548207288"
-    },
     "bienici:ag755239-549355553": {
       "first_seen": "2026-12-03T13:28:52.159284+00:00",
       "rent": 570.0,
@@ -490,12 +520,6 @@
       "rent": 640.0,
       "title": "Appartement studio 29m² à GAGNY",
       "url": "https://www.bienici.com/annonce/ag773139-484587548"
-    },
-    "bienici:ag773139-562901345": {
-      "first_seen": "2026-12-02T11:06:46.473989+00:00",
-      "rent": 608.0,
-      "title": "Appartement studio 25m² à GAGNY",
-      "url": "https://www.bienici.com/annonce/ag773139-562901345"
     },
     "bienici:ag912359-560981360": {
       "first_seen": "2026-12-03T13:28:58.065847+00:00",
@@ -826,12 +850,6 @@
       "rent": 691.84,
       "title": "T1 30.71 m² — Thiais",
       "url": "https://www.bienici.com/annonce/century-21-202_761_27887"
-    },
-    "bienici:century21-1-2433-12032": {
-      "first_seen": "2026-12-12T01:38:54.198244+00:00",
-      "rent": 747.0,
-      "title": "Appartement à louer de 1 pièce de 35.7 m²",
-      "url": "https://www.bienici.com/annonce/century21-1-2433-12032"
     },
     "bienici:century21-1-2433-12035": {
       "first_seen": "2026-12-10T16:32:24.616977+00:00",
@@ -1235,11 +1253,23 @@
       "title": "BOIS-COLOMBES",
       "url": "https://www.bienici.com/annonce/immo-facile-53383662"
     },
+    "bienici:immo-facile-55065666": {
+      "first_seen": "2026-12-16T14:33:31.506459+00:00",
+      "rent": 690.0,
+      "title": "Quartier Les Périchets. KREMLIN BICETRE. STUDIO  - LOCATION VIDE",
+      "url": "https://www.bienici.com/annonce/immo-facile-55065666"
+    },
     "bienici:immo-facile-57631391": {
       "first_seen": "2026-12-10T16:32:28.101601+00:00",
       "rent": 763.0,
       "title": "Studio - 75002",
       "url": "https://www.bienici.com/annonce/immo-facile-57631391"
+    },
+    "bienici:immo-facile-58976991": {
+      "first_seen": "2026-12-16T14:33:32.681698+00:00",
+      "rent": 691.57,
+      "title": "Appartement Chatenay Malabry 1 pièce(s) 26.96 m2",
+      "url": "https://www.bienici.com/annonce/immo-facile-58976991"
     },
     "bienici:immo-facile-59365596": {
       "first_seen": "2026-11-24T20:05:01.202851+00:00",
@@ -1252,12 +1282,6 @@
       "rent": 581.98,
       "title": "Appartement - Bourg La Reine - 1 pièce - 10m",
       "url": "https://www.bienici.com/annonce/immo-facile-59406182"
-    },
-    "bienici:immo-facile-60520467": {
-      "first_seen": "2026-12-08T02:02:28.319616+00:00",
-      "rent": 790.0,
-      "title": "BOULOGNE-BILLANCOURT  Secteur Rhin et Danube Studio meublé",
-      "url": "https://www.bienici.com/annonce/immo-facile-60520467"
     },
     "bienici:immo-facile-61472368": {
       "first_seen": "2026-12-03T13:29:10.196890+00:00",
@@ -1367,12 +1391,6 @@
       "title": "LOCATION STUDIO 29m2 - 2 min Gare RER SUCY BONNEUIL.",
       "url": "https://www.bienici.com/annonce/laforet-immo-facile-22231000"
     },
-    "bienici:laforet-immo-facile-52706522": {
-      "first_seen": "2026-12-04T17:17:31.714581+00:00",
-      "rent": 700.0,
-      "title": "Appartement Paris 1 pièce(s) 10 m2",
-      "url": "https://www.bienici.com/annonce/laforet-immo-facile-52706522"
-    },
     "bienici:laforet-immo-facile-52731049": {
       "first_seen": "2026-11-16T15:58:45.673875+00:00",
       "rent": 680.0,
@@ -1397,6 +1415,12 @@
       "title": "Studio Boulogne - Point du Jour",
       "url": "https://www.bienici.com/annonce/laforet-immo-facile-53012859"
     },
+    "bienici:laforet-immo-facile-53022837": {
+      "first_seen": "2026-12-16T14:33:35.028753+00:00",
+      "rent": 720.0,
+      "title": "Appartement Saint Denis 1 pièce(s) 22.04 m2",
+      "url": "https://www.bienici.com/annonce/laforet-immo-facile-53022837"
+    },
     "bienici:laforet-immo-facile-53039037": {
       "first_seen": "2026-11-23T23:46:03.961044+00:00",
       "rent": 750.0,
@@ -1415,17 +1439,11 @@
       "title": "Appartement Vitry Sur Seine 1 pièce 29.88 m2",
       "url": "https://www.bienici.com/annonce/laforet-immo-facile-53060158"
     },
-    "bienici:laforet-immo-facile-53060335": {
-      "first_seen": "2026-12-12T01:38:45.908386+00:00",
-      "rent": 650.0,
-      "title": "BAIL CODE CIVIL - Appartement Paris 11E - Studio MEUBLE - 10 m2",
-      "url": "https://www.bienici.com/annonce/laforet-immo-facile-53060335"
-    },
-    "bienici:laforet-immo-facile-53065821": {
-      "first_seen": "2026-12-12T01:39:00.796813+00:00",
-      "rent": 785.0,
-      "title": "STUDIO MEUBLE  - Rue Jules Ferry 92100 Boulogne-billancourt",
-      "url": "https://www.bienici.com/annonce/laforet-immo-facile-53065821"
+    "bienici:laforet-immo-facile-53070349": {
+      "first_seen": "2026-12-16T14:33:37.291196+00:00",
+      "rent": 752.0,
+      "title": "Appartement Aulnay Sous Bois 1 pièce(s) 38.56 m2",
+      "url": "https://www.bienici.com/annonce/laforet-immo-facile-53070349"
     },
     "bienici:nestenn-1-99937738282": {
       "first_seen": "2026-12-12T01:38:58.366270+00:00",

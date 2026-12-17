@@ -125,6 +125,12 @@
       "title": "Paris",
       "url": "https://www.bienici.com/annonce/ag752345-567527663"
     },
+    "bienici:ag752345-567865844": {
+      "first_seen": "2026-12-17T23:31:49.762766+00:00",
+      "rent": 655.67,
+      "title": "Studio meublé lumineux à Saint-Denis",
+      "url": "https://www.bienici.com/annonce/ag752345-567865844"
+    },
     "bienici:ag752352-565867889": {
       "first_seen": "2026-12-09T00:15:18.692982+00:00",
       "rent": 750.0,
@@ -364,12 +370,6 @@
       "rent": 780.0,
       "title": "Studio / 27m² / Sevran - Livry (RER B)",
       "url": "https://www.bienici.com/annonce/ag754125-566266133"
-    },
-    "bienici:ag755211-567288533": {
-      "first_seen": "2026-12-16T03:13:39.971039+00:00",
-      "rent": 680.0,
-      "title": "Studio",
-      "url": "https://www.bienici.com/annonce/ag755211-567288533"
     },
     "bienici:ag755211-567288536": {
       "first_seen": "2026-12-16T03:13:32.747269+00:00",
@@ -1049,12 +1049,6 @@
       "title": "STUDIO  MODERNE MEUBLÉ REFAIT A NEUF - accès sécurisé et san",
       "url": "https://www.bienici.com/annonce/hektor-IMMODEUX2020-361"
     },
-    "bienici:hektor-agbatignolles-7827": {
-      "first_seen": "2026-12-17T15:40:08.178838+00:00",
-      "rent": 466.45,
-      "title": "Studio 11m2",
-      "url": "https://www.bienici.com/annonce/hektor-agbatignolles-7827"
-    },
     "bienici:hektor-agence-centrale-de-choisy-605": {
       "first_seen": "2026-11-25T13:31:36.875595+00:00",
       "rent": 480.0,
@@ -1318,12 +1312,6 @@
       "rent": 605.0,
       "title": "Appartement Fontenay Aux Roses 1 pièce(s) 12.55 m2",
       "url": "https://www.bienici.com/annonce/immo-facile-61872046"
-    },
-    "bienici:ladresse-1-adresse-12319113": {
-      "first_seen": "2026-11-17T00:09:18.418852+00:00",
-      "rent": 731.39,
-      "title": "Appartement Aubervilliers 1 pièce(s) 21.70 m2",
-      "url": "https://www.bienici.com/annonce/ladresse-1-adresse-12319113"
     },
     "bienici:ladresse-1-adresse-12622712": {
       "first_seen": "2026-12-17T19:59:46.594791+00:00",

@@ -5,6 +5,12 @@
     "crous"
   ],
   "listings": {
+    "arpej:omega-residence-etudiante-aubervilliers": {
+      "first_seen": "2026-12-17T08:55:06.861157+00:00",
+      "rent": 438.0,
+      "title": "Résidence étudiante Oméga — 2 logements disponibles",
+      "url": "https://www.arpej.fr/fr/residence/omega-residence-etudiante-aubervilliers/"
+    },
     "arpej:pierre-gilles-de-gennes-residence-etudiante-villejuif": {
       "first_seen": "2026-11-25T16:31:14.784662+00:00",
       "rent": 610.0,
@@ -130,12 +136,6 @@
       "rent": 620.0,
       "title": "Studio / 22m² / Pont de Rungis (RER C)",
       "url": "https://www.bienici.com/annonce/ag752485-555266840"
-    },
-    "bienici:ag752485-560475362": {
-      "first_seen": "2026-11-16T15:58:45.673622+00:00",
-      "rent": 780.0,
-      "title": "Studio / 13m² / Mairie d'Issy (Ligne 12)",
-      "url": "https://www.bienici.com/annonce/ag752485-560475362"
     },
     "bienici:ag752485-562447634": {
       "first_seen": "2026-11-24T20:04:59.778004+00:00",
@@ -352,12 +352,6 @@
       "rent": 780.0,
       "title": "Studio / 18m² / Clamart (Ligne N)",
       "url": "https://www.bienici.com/annonce/ag754125-559365263"
-    },
-    "bienici:ag754125-561193619": {
-      "first_seen": "2026-11-19T21:43:28.888404+00:00",
-      "rent": 550.0,
-      "title": "Studio / 10m² / Vaucresson (Ligne L)",
-      "url": "https://www.bienici.com/annonce/ag754125-561193619"
     },
     "bienici:ag754125-566266133": {
       "first_seen": "2026-12-10T16:32:33.206681+00:00",
@@ -1168,6 +1162,12 @@
       "rent": 780.0,
       "title": "Location Studio 1 pièce",
       "url": "https://www.bienici.com/annonce/iad-france-2173540"
+    },
+    "bienici:iad-france-2180268": {
+      "first_seen": "2026-12-17T08:54:36.980952+00:00",
+      "rent": 750.0,
+      "title": "Location Appartement 1 pièce",
+      "url": "https://www.bienici.com/annonce/iad-france-2180268"
     },
     "bienici:iad-france-2180451": {
       "first_seen": "2026-12-16T03:13:52.345250+00:00",

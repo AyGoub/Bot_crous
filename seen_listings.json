@@ -17,12 +17,6 @@
       "title": "Résidence étudiante Pierre-gilles De Gennes – Villejuif — 1 logement disponible",
       "url": "https://www.arpej.fr/fr/residence/pierre-gilles-de-gennes-residence-etudiante-villejuif/"
     },
-    "arpej:residence-etudiante-baudin-gennevilliers": {
-      "first_seen": "2026-12-17T15:40:58.311821+00:00",
-      "rent": 558.0,
-      "title": "Résidence étudiante Baudin — 1 logement disponible",
-      "url": "https://www.arpej.fr/fr/residence/residence-etudiante-baudin-gennevilliers/"
-    },
     "arpej:residence-etudiante-georges-melies-montreuil": {
       "first_seen": "2026-12-15T07:34:02.252829+00:00",
       "rent": 529.0,
@@ -94,6 +88,12 @@
       "rent": 650.0,
       "title": "Studio / 16m² / Villeneuve le Roi (RER C)",
       "url": "https://www.bienici.com/annonce/ag750135-565798145"
+    },
+    "bienici:ag750135-567813815": {
+      "first_seen": "2026-12-17T19:59:45.453314+00:00",
+      "rent": 650.0,
+      "title": "Studio / 10m² / Maisons-Alfort Alfortville (RER D)",
+      "url": "https://www.bienici.com/annonce/ag750135-567813815"
     },
     "bienici:ag750940-567100244": {
       "first_seen": "2026-12-15T07:33:03.507639+00:00",
@@ -605,6 +605,12 @@
       "title": "PARIS VIII - A LOUER VIDE - RUE DE SAINT PETERSBOURG - BEAU STUDIO A LOUER - REZ DE CHAUSSEE SUR COUR",
       "url": "https://www.bienici.com/annonce/apimo-6232240"
     },
+    "bienici:apimo-7475449": {
+      "first_seen": "2026-12-17T19:59:50.275799+00:00",
+      "rent": 800.0,
+      "title": "NEUILLY SUR SEINE - STUDIO MEUBLE EN SOUPLEX DE 18M²",
+      "url": "https://www.bienici.com/annonce/apimo-7475449"
+    },
     "bienici:apimo-83479161": {
       "first_seen": "2026-12-16T03:13:46.279234+00:00",
       "rent": 733.0,
@@ -983,6 +989,12 @@
       "title": "F1 de 23,18 m² en rez-de-chaussée – Villemomble",
       "url": "https://www.bienici.com/annonce/gedeon-34369288"
     },
+    "bienici:gedeon-34373625": {
+      "first_seen": "2026-12-17T19:59:47.951334+00:00",
+      "rent": 710.0,
+      "title": "Studio 17m2",
+      "url": "https://www.bienici.com/annonce/gedeon-34373625"
+    },
     "bienici:guy-hoquet-18-GT0418-MARTI1": {
       "first_seen": "2026-12-09T00:15:17.400190+00:00",
       "rent": 729.65,
@@ -1265,6 +1277,12 @@
       "title": "Studio à louer",
       "url": "https://www.bienici.com/annonce/immo-facile-61717115"
     },
+    "bienici:immo-facile-61788848": {
+      "first_seen": "2026-12-17T19:59:49.111795+00:00",
+      "rent": 725.0,
+      "title": "RUEIL-MALMAISON",
+      "url": "https://www.bienici.com/annonce/immo-facile-61788848"
+    },
     "bienici:immo-facile-61798423": {
       "first_seen": "2026-11-30T23:39:10.561546+00:00",
       "rent": 680.0,
@@ -1306,6 +1324,12 @@
       "rent": 731.39,
       "title": "Appartement Aubervilliers 1 pièce(s) 21.70 m2",
       "url": "https://www.bienici.com/annonce/ladresse-1-adresse-12319113"
+    },
+    "bienici:ladresse-1-adresse-12622712": {
+      "first_seen": "2026-12-17T19:59:46.594791+00:00",
+      "rent": 701.13,
+      "title": "Appartement neuf 1 pièce 23.82 m2 St Maur",
+      "url": "https://www.bienici.com/annonce/ladresse-1-adresse-12622712"
     },
     "bienici:ladresse-1-adresse-13264379": {
       "first_seen": "2026-11-16T15:58:45.673925+00:00",
@@ -1414,6 +1438,12 @@
       "rent": 752.0,
       "title": "Appartement Aulnay Sous Bois 1 pièce(s) 38.56 m2",
       "url": "https://www.bienici.com/annonce/laforet-immo-facile-53070349"
+    },
+    "bienici:laforet-immo-facile-53074540": {
+      "first_seen": "2026-12-17T19:59:44.132408+00:00",
+      "rent": 550.0,
+      "title": "Appartement Courbevoie 1 pièce(s) 13.20 m2",
+      "url": "https://www.bienici.com/annonce/laforet-immo-facile-53074540"
     },
     "bienici:nestenn-1-99937738282": {
       "first_seen": "2026-12-12T01:38:58.366270+00:00",

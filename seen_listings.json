@@ -17,6 +17,12 @@
       "title": "Résidence étudiante Pierre-gilles De Gennes – Villejuif — 1 logement disponible",
       "url": "https://www.arpej.fr/fr/residence/pierre-gilles-de-gennes-residence-etudiante-villejuif/"
     },
+    "arpej:residence-etudiante-baudin-gennevilliers": {
+      "first_seen": "2026-12-17T15:40:58.311821+00:00",
+      "rent": 558.0,
+      "title": "Résidence étudiante Baudin — 1 logement disponible",
+      "url": "https://www.arpej.fr/fr/residence/residence-etudiante-baudin-gennevilliers/"
+    },
     "arpej:residence-etudiante-georges-melies-montreuil": {
       "first_seen": "2026-12-15T07:34:02.252829+00:00",
       "rent": 529.0,
@@ -29,11 +35,11 @@
       "title": "Résidence étudiante Larose — 1 logement disponible",
       "url": "https://www.arpej.fr/fr/residence/residence-etudiante-larose-gennevilliers/"
     },
-    "arpej:saint-ouen": {
-      "first_seen": "2026-12-16T14:34:10.950982+00:00",
-      "rent": 610.0,
-      "title": "Résidence étudiante Liberté Saint-Ouen — 1 logement disponible",
-      "url": "https://www.arpej.fr/fr/residence/saint-ouen/"
+    "arpej:residence-etudiante-suresnes": {
+      "first_seen": "2026-12-17T15:40:59.543706+00:00",
+      "rent": 560.0,
+      "title": "Résidence étudiante Charles Frederick Worth — 1 logement disponible",
+      "url": "https://www.arpej.fr/fr/residence/residence-etudiante-suresnes/"
     },
     "bienici:ag210198-544153607": {
       "first_seen": "2026-12-16T03:13:37.583641+00:00",
@@ -41,17 +47,17 @@
       "title": "Appartement - 2ème étage - 30,75 m2 - 1 pièce - Non meublé",
       "url": "https://www.bienici.com/annonce/ag210198-544153607"
     },
+    "bienici:ag210198-567737885": {
+      "first_seen": "2026-12-17T15:40:13.075415+00:00",
+      "rent": 697.0,
+      "title": "Appartement - RDC - 17,87 m2 - 1 pièce - Non meublé",
+      "url": "https://www.bienici.com/annonce/ag210198-567737885"
+    },
     "bienici:ag313862-553823012": {
       "first_seen": "2026-11-24T20:05:06.111673+00:00",
       "rent": 770.0,
       "title": "Studio",
       "url": "https://www.bienici.com/annonce/ag313862-553823012"
-    },
-    "bienici:ag313862-563278055": {
-      "first_seen": "2026-11-27T23:40:49.130574+00:00",
-      "rent": 708.0,
-      "title": "Studio",
-      "url": "https://www.bienici.com/annonce/ag313862-563278055"
     },
     "bienici:ag314948-550379408": {
       "first_seen": "2026-11-16T15:58:45.673750+00:00",
@@ -497,6 +503,12 @@
       "title": "Studio à louer vide 3 rue Marguerite Chapon",
       "url": "https://www.bienici.com/annonce/ag757287-566457644"
     },
+    "bienici:ag757447-564384566": {
+      "first_seen": "2026-12-17T15:40:16.898880+00:00",
+      "rent": 800.0,
+      "title": "LOCATION STUDIO MEUBLE EN RDC SUR RUE",
+      "url": "https://www.bienici.com/annonce/ag757447-564384566"
+    },
     "bienici:ag773139-484587548": {
       "first_seen": "2026-12-02T11:06:48.964165+00:00",
       "rent": 640.0,
@@ -575,12 +587,6 @@
       "title": "Appartement À Louer",
       "url": "https://www.bienici.com/annonce/ag942110-566434265"
     },
-    "bienici:ag942551-438155618": {
-      "first_seen": "2026-12-09T11:40:55.959123+00:00",
-      "rent": 780.0,
-      "title": "Studio Meublé - 33 m2 - Villiers sur Marne",
-      "url": "https://www.bienici.com/annonce/ag942551-438155618"
-    },
     "bienici:apimo-5262310": {
       "first_seen": "2026-12-09T00:15:21.333137+00:00",
       "rent": 795.0,
@@ -593,6 +599,12 @@
       "title": "Appartement Choisy Le Roi 1 pièce",
       "url": "https://www.bienici.com/annonce/apimo-5881547"
     },
+    "bienici:apimo-6232240": {
+      "first_seen": "2026-12-17T15:40:11.884092+00:00",
+      "rent": 679.61,
+      "title": "PARIS VIII - A LOUER VIDE - RUE DE SAINT PETERSBOURG - BEAU STUDIO A LOUER - REZ DE CHAUSSEE SUR COUR",
+      "url": "https://www.bienici.com/annonce/apimo-6232240"
+    },
     "bienici:apimo-83479161": {
       "first_seen": "2026-12-16T03:13:46.279234+00:00",
       "rent": 733.0,
@@ -604,6 +616,12 @@
       "rent": 595.0,
       "title": "M° PIERRE ET MARIE CURIE",
       "url": "https://www.bienici.com/annonce/apimo-84881068"
+    },
+    "bienici:apimo-84969342": {
+      "first_seen": "2026-12-17T15:40:10.647273+00:00",
+      "rent": 660.0,
+      "title": "STUDIO MEUBLE - RUE LECHAPELAIS",
+      "url": "https://www.bienici.com/annonce/apimo-84969342"
     },
     "bienici:apimo-87120215": {
       "first_seen": "2026-12-16T03:13:35.227271+00:00",
@@ -929,12 +947,6 @@
       "title": "RUE CONDORCET",
       "url": "https://www.bienici.com/annonce/gedeon-34142362"
     },
-    "bienici:gedeon-34253960": {
-      "first_seen": "2026-11-23T11:57:50.718986+00:00",
-      "rent": 658.0,
-      "title": "SEVRAN - LES TREFLES - F1 dans petit immeuble avec parking",
-      "url": "https://www.bienici.com/annonce/gedeon-34253960"
-    },
     "bienici:gedeon-34254060": {
       "first_seen": "2026-11-23T11:57:57.568098+00:00",
       "rent": 779.0,
@@ -970,12 +982,6 @@
       "rent": 616.0,
       "title": "F1 de 23,18 m² en rez-de-chaussée – Villemomble",
       "url": "https://www.bienici.com/annonce/gedeon-34369288"
-    },
-    "bienici:guy-hoquet-18-GT0323-9318": {
-      "first_seen": "2026-12-10T01:46:16.629439+00:00",
-      "rent": 560.0,
-      "title": "Appartement à louer de 1 pièce de 15.8 m²",
-      "url": "https://www.bienici.com/annonce/guy-hoquet-18-GT0323-9318"
     },
     "bienici:guy-hoquet-18-GT0418-MARTI1": {
       "first_seen": "2026-12-09T00:15:17.400190+00:00",
@@ -1013,12 +1019,6 @@
       "title": "F1 Meublé - Saint-Denis",
       "url": "https://www.bienici.com/annonce/guy-hoquet-immo-facile-5563534"
     },
-    "bienici:guy-hoquet-immo-facile-7838303": {
-      "first_seen": "2026-11-25T22:48:49.764301+00:00",
-      "rent": 680.0,
-      "title": "Allée de la Noiseraie (Noisy-le-Grand) - À 6 minutes du RER A Noisy-Champs",
-      "url": "https://www.bienici.com/annonce/guy-hoquet-immo-facile-7838303"
-    },
     "bienici:guy-hoquet-immo-facile-7850750": {
       "first_seen": "2026-12-10T01:46:25.128076+00:00",
       "rent": 756.0,
@@ -1036,6 +1036,12 @@
       "rent": 750.0,
       "title": "STUDIO  MODERNE MEUBLÉ REFAIT A NEUF - accès sécurisé et san",
       "url": "https://www.bienici.com/annonce/hektor-IMMODEUX2020-361"
+    },
+    "bienici:hektor-agbatignolles-7827": {
+      "first_seen": "2026-12-17T15:40:08.178838+00:00",
+      "rent": 466.45,
+      "title": "Studio 11m2",
+      "url": "https://www.bienici.com/annonce/hektor-agbatignolles-7827"
     },
     "bienici:hektor-agence-centrale-de-choisy-605": {
       "first_seen": "2026-11-25T13:31:36.875595+00:00",
@@ -1217,12 +1223,6 @@
       "title": "Quartier Les Périchets. KREMLIN BICETRE. STUDIO  - LOCATION VIDE",
       "url": "https://www.bienici.com/annonce/immo-facile-55065666"
     },
-    "bienici:immo-facile-57631391": {
-      "first_seen": "2026-12-10T16:32:28.101601+00:00",
-      "rent": 763.0,
-      "title": "Studio - 75002",
-      "url": "https://www.bienici.com/annonce/immo-facile-57631391"
-    },
     "bienici:immo-facile-58976991": {
       "first_seen": "2026-12-16T14:33:32.681698+00:00",
       "rent": 691.57,
@@ -1247,6 +1247,12 @@
       "title": "LOCATION - STUDIO - SAINT-CLOUD -  17.36 m2",
       "url": "https://www.bienici.com/annonce/immo-facile-61472368"
     },
+    "bienici:immo-facile-61607017": {
+      "first_seen": "2026-12-17T15:40:14.434330+00:00",
+      "rent": 750.0,
+      "title": "Appartement Asnieres Sur Seine 1 pièce(s) 20 m2",
+      "url": "https://www.bienici.com/annonce/immo-facile-61607017"
+    },
     "bienici:immo-facile-61710083": {
       "first_seen": "2026-11-17T17:32:11.626662+00:00",
       "rent": 712.2,
@@ -1264,12 +1270,6 @@
       "rent": 680.0,
       "title": "Appartement Paris 1 pièce(s) 12.6 m2",
       "url": "https://www.bienici.com/annonce/immo-facile-61798423"
-    },
-    "bienici:immo-facile-61829203": {
-      "first_seen": "2026-12-10T16:32:29.220610+00:00",
-      "rent": 764.23,
-      "title": "Appartement Paris 1 pièce(s) 19 m2",
-      "url": "https://www.bienici.com/annonce/immo-facile-61829203"
     },
     "bienici:immo-facile-61842179": {
       "first_seen": "2026-12-04T17:17:27.823406+00:00",
@@ -1289,23 +1289,17 @@
       "title": "CHAVILLE - Appartement studio",
       "url": "https://www.bienici.com/annonce/immo-facile-61866792"
     },
-    "bienici:immo-facile-61871120": {
-      "first_seen": "2026-12-15T07:33:23.500406+00:00",
-      "rent": 765.0,
-      "title": "Appartement Rueil Malmaison 1 pièce(s) 29.81 m²",
-      "url": "https://www.bienici.com/annonce/immo-facile-61871120"
+    "bienici:immo-facile-61872035": {
+      "first_seen": "2026-12-17T15:40:15.705886+00:00",
+      "rent": 755.0,
+      "title": "STUDIO VINCENNES - 1 pièce(s) - 15.80 m2",
+      "url": "https://www.bienici.com/annonce/immo-facile-61872035"
     },
     "bienici:immo-facile-61872046": {
       "first_seen": "2026-12-15T07:33:02.261137+00:00",
       "rent": 605.0,
       "title": "Appartement Fontenay Aux Roses 1 pièce(s) 12.55 m2",
       "url": "https://www.bienici.com/annonce/immo-facile-61872046"
-    },
-    "bienici:immo-facile-61877947": {
-      "first_seen": "2026-12-16T22:23:03.210578+00:00",
-      "rent": 583.0,
-      "title": "Appartement Paris 1 pièce(s) 15.02 m2",
-      "url": "https://www.bienici.com/annonce/immo-facile-61877947"
     },
     "bienici:ladresse-1-adresse-12319113": {
       "first_seen": "2026-11-17T00:09:18.418852+00:00",
@@ -1330,6 +1324,12 @@
       "rent": 770.0,
       "title": "Appartement Neuilly Sur Marne 1 pièce 27.11 m2",
       "url": "https://www.bienici.com/annonce/ladresse-1-adresse-14655059"
+    },
+    "bienici:ladresse-1-adresse-9704647": {
+      "first_seen": "2026-12-17T15:40:09.406839+00:00",
+      "rent": 633.9,
+      "title": "T1 MEUBLE VINCENNES 13.69m²",
+      "url": "https://www.bienici.com/annonce/ladresse-1-adresse-9704647"
     },
     "bienici:laforet-immo-facile-17754399": {
       "first_seen": "2026-12-08T02:02:10.744502+00:00",
@@ -1468,12 +1468,6 @@
       "rent": 777.0,
       "title": "Appartement à louer Le plessis-robinson",
       "url": "https://www.bienici.com/annonce/netty-company36905zuv-appt-6793"
-    },
-    "bienici:netty-company51181gwz-appt-3814": {
-      "first_seen": "2026-12-08T13:15:32.228376+00:00",
-      "rent": 495.0,
-      "title": "Appartement",
-      "url": "https://www.bienici.com/annonce/netty-company51181gwz-appt-3814"
     },
     "bienici:netty-company54028bva-appt-16599": {
       "first_seen": "2026-11-16T15:58:45.673863+00:00",

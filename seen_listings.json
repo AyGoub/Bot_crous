@@ -1181,6 +1181,12 @@
       "title": "Location Studio 1 pièce",
       "url": "https://www.bienici.com/annonce/iad-france-2180451"
     },
+    "bienici:iad-france-2180913": {
+      "first_seen": "2026-12-18T23:50:04.254583+00:00",
+      "rent": 660.0,
+      "title": "Location Appartement 1 pièce",
+      "url": "https://www.bienici.com/annonce/iad-france-2180913"
+    },
     "bienici:ifsp6a-5465914": {
       "first_seen": "2026-11-16T15:58:45.673787+00:00",
       "rent": 720.0,
@@ -1486,6 +1492,12 @@
       "rent": 680.0,
       "title": "Appartement à louer Sceaux",
       "url": "https://www.bienici.com/annonce/netty-company36905zuv-appt-13475"
+    },
+    "bienici:netty-company40069tmm-appt-2780": {
+      "first_seen": "2026-12-18T23:50:06.384388+00:00",
+      "rent": 800.0,
+      "title": "PARIS 18, GUY MOQUET | Studio (14m²)",
+      "url": "https://www.bienici.com/annonce/netty-company40069tmm-appt-2780"
     },
     "bienici:netty-company57934nur-appt-6698": {
       "first_seen": "2026-11-30T23:39:19.959432+00:00",

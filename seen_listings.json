@@ -5,12 +5,6 @@
     "crous"
   ],
   "listings": {
-    "arpej:carmen-caron-residence-etudiante-aubervilliers": {
-      "first_seen": "2026-12-18T15:55:32.556247+00:00",
-      "rent": 700.0,
-      "title": "Résidence étudiante Carmen Caron (partie Pour Etudiants) — 3 logements disponibles",
-      "url": "https://www.arpej.fr/fr/residence/carmen-caron-residence-etudiante-aubervilliers/"
-    },
     "arpej:pierre-gilles-de-gennes-residence-etudiante-villejuif": {
       "first_seen": "2026-11-25T16:31:14.784662+00:00",
       "rent": 610.0,
@@ -539,6 +533,12 @@
       "title": "Studio À Louer",
       "url": "https://www.bienici.com/annonce/ag922145-563110022"
     },
+    "bienici:ag922145-568045727": {
+      "first_seen": "2026-12-18T20:23:19.087896+00:00",
+      "rent": 667.28,
+      "title": "Studio À Louer",
+      "url": "https://www.bienici.com/annonce/ag922145-568045727"
+    },
     "bienici:ag923443-568004432": {
       "first_seen": "2026-12-18T15:54:49.190012+00:00",
       "rent": 635.0,
@@ -917,6 +917,12 @@
       "title": "Studio avec Parking - Saint-Maur Les Mûriers",
       "url": "https://www.bienici.com/annonce/era-2-61715695"
     },
+    "bienici:era-2-61884469": {
+      "first_seen": "2026-12-18T20:23:24.240690+00:00",
+      "rent": 730.0,
+      "title": "Appartement Nanterre 1 pièce(s) 16 m2",
+      "url": "https://www.bienici.com/annonce/era-2-61884469"
+    },
     "bienici:flatbay-17307": {
       "first_seen": "2026-11-25T13:31:41.662071+00:00",
       "rent": 757.0,
@@ -988,12 +994,6 @@
       "rent": 729.65,
       "title": "Appartement à louer de 1 pièce de 28.17 m²",
       "url": "https://www.bienici.com/annonce/guy-hoquet-18-GT0418-MARTI1"
-    },
-    "bienici:guy-hoquet-18-GT0423-2456": {
-      "first_seen": "2026-12-16T03:13:48.708828+00:00",
-      "rent": 750.0,
-      "title": "Appartement Noisy Le Grand 1 pièce(s) 27.60 m2",
-      "url": "https://www.bienici.com/annonce/guy-hoquet-18-GT0423-2456"
     },
     "bienici:guy-hoquet-18-GT0423-2723": {
       "first_seen": "2026-12-01T12:16:55.238275+00:00",
@@ -1295,6 +1295,18 @@
       "title": "Appartement Fontenay Aux Roses 1 pièce(s) 12.55 m2",
       "url": "https://www.bienici.com/annonce/immo-facile-61872046"
     },
+    "bienici:immo-facile-61881348": {
+      "first_seen": "2026-12-18T20:23:17.901000+00:00",
+      "rent": 612.0,
+      "title": "Studette meublé- 10,94 m2",
+      "url": "https://www.bienici.com/annonce/immo-facile-61881348"
+    },
+    "bienici:immo-facile-61881653": {
+      "first_seen": "2026-12-18T20:23:21.767268+00:00",
+      "rent": 695.0,
+      "title": "Studio Courbevoie 26.28m²",
+      "url": "https://www.bienici.com/annonce/immo-facile-61881653"
+    },
     "bienici:immo-facile-61887519": {
       "first_seen": "2026-12-18T15:54:51.549103+00:00",
       "rent": 710.0,
@@ -1324,6 +1336,12 @@
       "rent": 509.0,
       "title": "STUDIO MEUBLE",
       "url": "https://www.bienici.com/annonce/laforet-immo-facile-17754399"
+    },
+    "bienici:laforet-immo-facile-20800135": {
+      "first_seen": "2026-12-18T20:23:23.036748+00:00",
+      "rent": 700.0,
+      "title": "Appartement Courbevoie 1 pièce 13 m2",
+      "url": "https://www.bienici.com/annonce/laforet-immo-facile-20800135"
     },
     "bienici:laforet-immo-facile-21213325": {
       "first_seen": "2026-12-10T16:32:25.802864+00:00",
@@ -1397,6 +1415,12 @@
       "title": "Appartement Rosny Sous Bois 1 pièce(s) 22.15 m2",
       "url": "https://www.bienici.com/annonce/laforet-immo-facile-53042559"
     },
+    "bienici:laforet-immo-facile-53057126": {
+      "first_seen": "2026-12-18T20:23:25.454009+00:00",
+      "rent": 740.0,
+      "title": "Appartement Saint Denis 1 pièce(s) 26.62 m2",
+      "url": "https://www.bienici.com/annonce/laforet-immo-facile-53057126"
+    },
     "bienici:laforet-immo-facile-53060158": {
       "first_seen": "2026-12-10T16:32:32.017969+00:00",
       "rent": 775.0,
@@ -1409,11 +1433,11 @@
       "title": "Appartement Aulnay Sous Bois 1 pièce(s) 38.56 m2",
       "url": "https://www.bienici.com/annonce/laforet-immo-facile-53070349"
     },
-    "bienici:laforet-immo-facile-53074540": {
-      "first_seen": "2026-12-17T19:59:44.132408+00:00",
-      "rent": 550.0,
-      "title": "Appartement Courbevoie 1 pièce(s) 13.20 m2",
-      "url": "https://www.bienici.com/annonce/laforet-immo-facile-53074540"
+    "bienici:mgc-ancien-SNI_0000_328505": {
+      "first_seen": "2026-12-18T20:23:20.276430+00:00",
+      "rent": 680.18,
+      "title": "Appartement T1",
+      "url": "https://www.bienici.com/annonce/mgc-ancien-SNI_0000_328505"
     },
     "bienici:nestenn-1-99937738282": {
       "first_seen": "2026-12-12T01:38:58.366270+00:00",
@@ -1480,12 +1504,6 @@
       "rent": 790.0,
       "title": "CRETEIL UNIVERSITE - CHAMPEVAL - 4 STUDIOS A LOUER MEUBLéS AVEC",
       "url": "https://www.bienici.com/annonce/netty-instantimmo-appt-10745"
-    },
-    "bienici:netty-lereseauimmo-appt-3096": {
-      "first_seen": "2026-12-04T17:17:29.169781+00:00",
-      "rent": 690.0,
-      "title": "Appartement à louer Le Perreux-sur-Marne",
-      "url": "https://www.bienici.com/annonce/netty-lereseauimmo-appt-3096"
     }
   }
 }

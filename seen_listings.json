@@ -17,23 +17,11 @@
       "title": "Résidence étudiante Pierre-gilles De Gennes – Villejuif — 1 logement disponible",
       "url": "https://www.arpej.fr/fr/residence/pierre-gilles-de-gennes-residence-etudiante-villejuif/"
     },
-    "arpej:residence-etudiante-georges-melies-montreuil": {
-      "first_seen": "2026-12-15T07:34:02.252829+00:00",
-      "rent": 529.0,
-      "title": "Résidence étudiante Georges Méliès — 1 logement disponible",
-      "url": "https://www.arpej.fr/fr/residence/residence-etudiante-georges-melies-montreuil/"
-    },
     "arpej:residence-etudiante-larose-gennevilliers": {
       "first_seen": "2026-12-16T14:34:09.822589+00:00",
       "rent": 570.0,
       "title": "Résidence étudiante Larose — 1 logement disponible",
       "url": "https://www.arpej.fr/fr/residence/residence-etudiante-larose-gennevilliers/"
-    },
-    "arpej:residence-etudiante-suresnes": {
-      "first_seen": "2026-12-17T15:40:59.543706+00:00",
-      "rent": 560.0,
-      "title": "Résidence étudiante Charles Frederick Worth — 1 logement disponible",
-      "url": "https://www.arpej.fr/fr/residence/residence-etudiante-suresnes/"
     },
     "bienici:ag210198-544153607": {
       "first_seen": "2026-12-16T03:13:37.583641+00:00",
@@ -437,12 +425,6 @@
       "title": "Co-location à Rosny-sous-Bois (93110)",
       "url": "https://www.bienici.com/annonce/ag755239-505502426"
     },
-    "bienici:ag755239-521259038": {
-      "first_seen": "2026-11-17T17:32:05.777256+00:00",
-      "rent": 635.0,
-      "title": "Co-location à Vitry-sur-Seine (94400)",
-      "url": "https://www.bienici.com/annonce/ag755239-521259038"
-    },
     "bienici:ag755239-549355553": {
       "first_seen": "2026-12-03T13:28:52.159284+00:00",
       "rent": 570.0,
@@ -460,12 +442,6 @@
       "rent": 675.0,
       "title": "Co-location à Nanterre (92000)",
       "url": "https://www.bienici.com/annonce/ag755239-551905676"
-    },
-    "bienici:ag755239-554252582": {
-      "first_seen": "2026-11-24T20:04:58.510360+00:00",
-      "rent": 635.0,
-      "title": "Co-location à Paray-Vieille-Poste (91550)",
-      "url": "https://www.bienici.com/annonce/ag755239-554252582"
     },
     "bienici:ag755239-559166411": {
       "first_seen": "2026-11-16T15:58:45.673673+00:00",
@@ -1265,6 +1241,12 @@
       "title": "Studio à louer",
       "url": "https://www.bienici.com/annonce/immo-facile-61717115"
     },
+    "bienici:immo-facile-61736817": {
+      "first_seen": "2026-12-18T09:16:03.955529+00:00",
+      "rent": 558.0,
+      "title": "NANTERRE ? Studio à 2 pas du RER Nanterre Ville ? Disponible de suite",
+      "url": "https://www.bienici.com/annonce/immo-facile-61736817"
+    },
     "bienici:immo-facile-61788848": {
       "first_seen": "2026-12-17T19:59:49.111795+00:00",
       "rent": 725.0,
@@ -1480,30 +1462,6 @@
       "rent": 777.0,
       "title": "Appartement à louer Le plessis-robinson",
       "url": "https://www.bienici.com/annonce/netty-company36905zuv-appt-6793"
-    },
-    "bienici:netty-company54028bva-appt-16599": {
-      "first_seen": "2026-11-16T15:58:45.673863+00:00",
-      "rent": 800.0,
-      "title": "T1-VITRY-SUR-SEINE-23.09m2",
-      "url": "https://www.bienici.com/annonce/netty-company54028bva-appt-16599"
-    },
-    "bienici:netty-company54028bva-appt-16944": {
-      "first_seen": "2026-11-27T15:28:50.224544+00:00",
-      "rent": 710.0,
-      "title": "T1-VITRY-SUR-SEINE-23m2",
-      "url": "https://www.bienici.com/annonce/netty-company54028bva-appt-16944"
-    },
-    "bienici:netty-company54028bva-appt-16977": {
-      "first_seen": "2026-12-15T07:33:29.840984+00:00",
-      "rent": 800.0,
-      "title": "Appartement à louer Vitry-sur-Seine",
-      "url": "https://www.bienici.com/annonce/netty-company54028bva-appt-16977"
-    },
-    "bienici:netty-company54028bva-appt-2566": {
-      "first_seen": "2026-12-08T02:02:22.568249+00:00",
-      "rent": 700.0,
-      "title": "STUDIO - VITRY-SUR-SEINE - MEUBLE 31 M²",
-      "url": "https://www.bienici.com/annonce/netty-company54028bva-appt-2566"
     },
     "bienici:netty-company57934nur-appt-6698": {
       "first_seen": "2026-11-30T23:39:19.959432+00:00",

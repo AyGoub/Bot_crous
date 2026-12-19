@@ -995,12 +995,6 @@
       "title": "F1 Meublé - Saint-Denis",
       "url": "https://www.bienici.com/annonce/guy-hoquet-immo-facile-5563534"
     },
-    "bienici:guy-hoquet-immo-facile-7850750": {
-      "first_seen": "2026-12-10T01:46:25.128076+00:00",
-      "rent": 756.0,
-      "title": "MAISONS ALFORT CENTRE VILLE",
-      "url": "https://www.bienici.com/annonce/guy-hoquet-immo-facile-7850750"
-    },
     "bienici:guy-hoquet-immo-facile-7854838": {
       "first_seen": "2026-12-18T15:54:55.131012+00:00",
       "rent": 780.0,
@@ -1168,12 +1162,6 @@
       "rent": 720.0,
       "title": "Appartement Le Perreux Sur Marne 1 pièce 17 m2",
       "url": "https://www.bienici.com/annonce/ifsp6a-5465914"
-    },
-    "bienici:immo-facile-47509124": {
-      "first_seen": "2026-12-15T07:33:28.620652+00:00",
-      "rent": 798.0,
-      "title": "Appartement Le Perreux-sur-Marne - centre-ville  - 30.31 m2",
-      "url": "https://www.bienici.com/annonce/immo-facile-47509124"
     },
     "bienici:immo-facile-49080059": {
       "first_seen": "2026-12-05T16:53:35.113827+00:00",
@@ -1480,6 +1468,12 @@
       "rent": 790.0,
       "title": "CRETEIL UNIVERSITE - CHAMPEVAL - 4 STUDIOS A LOUER MEUBLéS AVEC",
       "url": "https://www.bienici.com/annonce/netty-instantimmo-appt-10745"
+    },
+    "bienici:netty-lereseauimmo-appt-3121": {
+      "first_seen": "2026-12-19T19:15:33.172718+00:00",
+      "rent": 690.0,
+      "title": "Appartement à louer Le Perreux-sur-Marne",
+      "url": "https://www.bienici.com/annonce/netty-lereseauimmo-appt-3121"
     }
   }
 }

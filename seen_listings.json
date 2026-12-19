@@ -89,12 +89,6 @@
       "title": "Studio / 10m² / Maisons-Alfort Alfortville (RER D)",
       "url": "https://www.bienici.com/annonce/ag750135-567813815"
     },
-    "bienici:ag750940-567100244": {
-      "first_seen": "2026-12-15T07:33:03.507639+00:00",
-      "rent": 650.0,
-      "title": "Studette FNAC des TERNES/ETOILE",
-      "url": "https://www.bienici.com/annonce/ag750940-567100244"
-    },
     "bienici:ag752345-556282274": {
       "first_seen": "2026-11-16T15:58:45.673774+00:00",
       "rent": 775.13,
@@ -1307,12 +1301,6 @@
       "title": "Appartement Courbevoie Studio meublé - 10.42 m2",
       "url": "https://www.bienici.com/annonce/ladresse-1-adresse-13264379"
     },
-    "bienici:ladresse-1-adresse-14184276": {
-      "first_seen": "2026-11-28T21:45:08.467671+00:00",
-      "rent": 700.0,
-      "title": "Appartement Drancy 1 pièce(s) 25 m2",
-      "url": "https://www.bienici.com/annonce/ladresse-1-adresse-14184276"
-    },
     "bienici:ladresse-1-adresse-14655059": {
       "first_seen": "2026-12-12T01:38:59.593382+00:00",
       "rent": 770.0,
@@ -1421,12 +1409,6 @@
       "title": "Appartement Aulnay Sous Bois 1 pièce(s) 38.56 m2",
       "url": "https://www.bienici.com/annonce/laforet-immo-facile-53070349"
     },
-    "bienici:mgc-ancien-SNI_0000_328505": {
-      "first_seen": "2026-12-18T20:23:20.276430+00:00",
-      "rent": 680.18,
-      "title": "Appartement T1",
-      "url": "https://www.bienici.com/annonce/mgc-ancien-SNI_0000_328505"
-    },
     "bienici:nestenn-1-99937738282": {
       "first_seen": "2026-12-12T01:38:58.366270+00:00",
       "rent": 767.98,
@@ -1498,12 +1480,6 @@
       "rent": 790.0,
       "title": "CRETEIL UNIVERSITE - CHAMPEVAL - 4 STUDIOS A LOUER MEUBLéS AVEC",
       "url": "https://www.bienici.com/annonce/netty-instantimmo-appt-10745"
-    },
-    "bienici:netty-lereseauimmo-appt-3121": {
-      "first_seen": "2026-12-19T04:23:30.639426+00:00",
-      "rent": 690.0,
-      "title": "Appartement à louer Le Perreux-sur-Marne",
-      "url": "https://www.bienici.com/annonce/netty-lereseauimmo-appt-3121"
     }
   }
 }

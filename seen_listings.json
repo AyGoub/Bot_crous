@@ -1115,6 +1115,12 @@
       "title": "VILLENEUVE-LE-ROI - PROCHE ORLY-VILLE",
       "url": "https://www.bienici.com/annonce/hektor-letudeducentre-466"
     },
+    "bienici:hektor-parsimmo-941": {
+      "first_seen": "2026-12-20T06:55:29.296195+00:00",
+      "rent": 800.0,
+      "title": "À LOUER   BEAU STUDIO MEUBLÉ AVEC BALCON   PUTEAUX CENTRE",
+      "url": "https://www.bienici.com/annonce/hektor-parsimmo-941"
+    },
     "bienici:hektor-sgi-g-gicquel-1160": {
       "first_seen": "2026-11-16T15:58:45.673842+00:00",
       "rent": 680.0,
@@ -1492,6 +1498,12 @@
       "rent": 690.0,
       "title": "Appartement à louer Le Perreux-sur-Marne",
       "url": "https://www.bienici.com/annonce/netty-lereseauimmo-appt-3121"
+    },
+    "bienici:netty-thiponeimmo-appt-2766": {
+      "first_seen": "2026-12-20T06:55:28.137615+00:00",
+      "rent": 738.0,
+      "title": "Studio meublé de 22 m² au sol en dernier étage avec ascenseur",
+      "url": "https://www.bienici.com/annonce/netty-thiponeimmo-appt-2766"
     }
   }
 }

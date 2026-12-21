@@ -5,23 +5,17 @@
     "crous"
   ],
   "listings": {
+    "arpej:du-parc-residence-etudiante-charenton-le-pont": {
+      "first_seen": "2026-12-21T15:28:54.032477+00:00",
+      "rent": 600.0,
+      "title": "Résidence étudiante Du Parc — 1 logement disponible",
+      "url": "https://www.arpej.fr/fr/residence/du-parc-residence-etudiante-charenton-le-pont/"
+    },
     "arpej:pierre-gilles-de-gennes-residence-etudiante-villejuif": {
       "first_seen": "2026-11-25T16:31:14.784662+00:00",
       "rent": 610.0,
       "title": "Résidence étudiante Pierre-gilles De Gennes – Villejuif — 1 logement disponible",
       "url": "https://www.arpej.fr/fr/residence/pierre-gilles-de-gennes-residence-etudiante-villejuif/"
-    },
-    "arpej:pierrefitte-sur-seine": {
-      "first_seen": "2026-12-18T15:55:30.112989+00:00",
-      "rent": 445.0,
-      "title": "Résidence Julie Potier — 1 logement disponible",
-      "url": "https://www.arpej.fr/fr/residence/pierrefitte-sur-seine/"
-    },
-    "arpej:residence-etudiante-george-sand-saint-denis": {
-      "first_seen": "2026-12-18T15:55:31.297846+00:00",
-      "rent": 531.0,
-      "title": "Résidence étudiante George Sand — 1 logement disponible",
-      "url": "https://www.arpej.fr/fr/residence/residence-etudiante-george-sand-saint-denis/"
     },
     "arpej:residence-etudiante-larose-gennevilliers": {
       "first_seen": "2026-12-16T14:34:09.822589+00:00",
@@ -395,12 +389,6 @@
       "title": "Co-location à Villepinte (93420)",
       "url": "https://www.bienici.com/annonce/ag755239-469755377"
     },
-    "bienici:ag755239-471811730": {
-      "first_seen": "2026-11-24T20:04:57.304238+00:00",
-      "rent": 620.0,
-      "title": "Co-location à Chevilly-Larue (94550)",
-      "url": "https://www.bienici.com/annonce/ag755239-471811730"
-    },
     "bienici:ag755239-505460249": {
       "first_seen": "2026-11-26T14:32:38.339646+00:00",
       "rent": 597.0,
@@ -472,12 +460,6 @@
       "rent": 630.0,
       "title": "T1",
       "url": "https://www.bienici.com/annonce/ag912359-560981360"
-    },
-    "bienici:ag922137-565983008": {
-      "first_seen": "2026-12-09T11:40:53.494142+00:00",
-      "rent": 580.0,
-      "title": "Studette - Meudon la Foret",
-      "url": "https://www.bienici.com/annonce/ag922137-565983008"
     },
     "bienici:ag922137-567105947": {
       "first_seen": "2026-12-15T07:33:13.563209+00:00",
@@ -581,17 +563,17 @@
       "title": "M° PIERRE ET MARIE CURIE",
       "url": "https://www.bienici.com/annonce/apimo-84881068"
     },
-    "bienici:apimo-84969342": {
-      "first_seen": "2026-12-17T15:40:10.647273+00:00",
-      "rent": 660.0,
-      "title": "STUDIO MEUBLE - RUE LECHAPELAIS",
-      "url": "https://www.bienici.com/annonce/apimo-84969342"
-    },
     "bienici:apimo-85796549": {
       "first_seen": "2026-12-18T15:54:53.928177+00:00",
       "rent": 750.0,
       "title": "STUDIO VIDE -  LE PRE SAINT GERVAIS",
       "url": "https://www.bienici.com/annonce/apimo-85796549"
+    },
+    "bienici:apimo-86005468": {
+      "first_seen": "2026-12-21T15:28:10.084043+00:00",
+      "rent": 620.0,
+      "title": "ASNIERES-SUR-SEINE - STUDIO 15 M²",
+      "url": "https://www.bienici.com/annonce/apimo-86005468"
     },
     "bienici:apimo-87120215": {
       "first_seen": "2026-12-16T03:13:35.227271+00:00",
@@ -899,12 +881,6 @@
       "title": "Appartement Nanterre 1 pièce(s) 16 m2",
       "url": "https://www.bienici.com/annonce/era-2-61884469"
     },
-    "bienici:flatbay-17307": {
-      "first_seen": "2026-11-25T13:31:41.662071+00:00",
-      "rent": 757.0,
-      "title": "Studio meublé de 15 m2",
-      "url": "https://www.bienici.com/annonce/flatbay-17307"
-    },
     "bienici:gedeon-31526555": {
       "first_seen": "2026-11-20T10:33:21.979409+00:00",
       "rent": 774.0,
@@ -1054,6 +1030,12 @@
       "rent": 670.0,
       "title": "F1 ANTONY",
       "url": "https://www.bienici.com/annonce/hektor-alvimmo_91-2211"
+    },
+    "bienici:hektor-creteilvajou-2089": {
+      "first_seen": "2026-12-21T15:28:14.087788+00:00",
+      "rent": 680.0,
+      "title": "JOLI STUDIO MEUBLÉ AU PIED DU MÉTRO LIGNE 8 CRÉTEIL-ÉCHAT",
+      "url": "https://www.bienici.com/annonce/hektor-creteilvajou-2089"
     },
     "bienici:hektor-etudegindra-1361": {
       "first_seen": "2026-11-16T15:58:45.673904+00:00",
@@ -1295,6 +1277,12 @@
       "title": "Appartement Neuilly Sur Marne 1 pièce 27.11 m2",
       "url": "https://www.bienici.com/annonce/ladresse-1-adresse-14655059"
     },
+    "bienici:ladresse-1-adresse-14737179": {
+      "first_seen": "2026-12-21T15:28:15.363599+00:00",
+      "rent": 700.0,
+      "title": "Appartement Le Blanc Mesnil 1 pièce(s) 20.99 m2",
+      "url": "https://www.bienici.com/annonce/ladresse-1-adresse-14737179"
+    },
     "bienici:laforet-immo-facile-17754399": {
       "first_seen": "2026-12-08T02:02:10.744502+00:00",
       "rent": 509.0,
@@ -1336,6 +1324,12 @@
       "rent": 680.0,
       "title": "Studette meublée avec sdd/sanitaires commun- Fontenay Aux Roses 14.64 m2",
       "url": "https://www.bienici.com/annonce/laforet-immo-facile-52731049"
+    },
+    "bienici:laforet-immo-facile-52795597": {
+      "first_seen": "2026-12-21T15:28:11.651856+00:00",
+      "rent": 630.0,
+      "title": "Appartement Paris 1 pièce(s) 15.29 m2",
+      "url": "https://www.bienici.com/annonce/laforet-immo-facile-52795597"
     },
     "bienici:laforet-immo-facile-52811526": {
       "first_seen": "2026-11-16T15:58:45.673870+00:00",
@@ -1391,11 +1385,23 @@
       "title": "Appartement Vitry Sur Seine 1 pièce 29.88 m2",
       "url": "https://www.bienici.com/annonce/laforet-immo-facile-53060158"
     },
+    "bienici:laforet-immo-facile-53065974": {
+      "first_seen": "2026-12-21T15:28:12.854815+00:00",
+      "rent": 670.0,
+      "title": "MEUDON 8 RUE DES BIGOTS",
+      "url": "https://www.bienici.com/annonce/laforet-immo-facile-53065974"
+    },
     "bienici:laforet-immo-facile-53070349": {
       "first_seen": "2026-12-16T14:33:37.291196+00:00",
       "rent": 752.0,
       "title": "Appartement Aulnay Sous Bois 1 pièce(s) 38.56 m2",
       "url": "https://www.bienici.com/annonce/laforet-immo-facile-53070349"
+    },
+    "bienici:laforet-immo-facile-53076994": {
+      "first_seen": "2026-12-21T15:28:19.413621+00:00",
+      "rent": 780.0,
+      "title": "Au coeur de la Butte aux Cailles",
+      "url": "https://www.bienici.com/annonce/laforet-immo-facile-53076994"
     },
     "bienici:nestenn-1-99937738282": {
       "first_seen": "2026-12-12T01:38:58.366270+00:00",
@@ -1408,12 +1414,6 @@
       "rent": 733.0,
       "title": "Appartement à Neuilly Plaisance",
       "url": "https://www.bienici.com/annonce/nestenn-1-99939504129"
-    },
-    "bienici:netty-ansel-appt-2191": {
-      "first_seen": "2026-12-09T00:15:08.654418+00:00",
-      "rent": 600.0,
-      "title": "Appartement à louer Saint-Cloud",
-      "url": "https://www.bienici.com/annonce/netty-ansel-appt-2191"
     },
     "bienici:netty-company35363kzj-appt-2591": {
       "first_seen": "2026-11-16T15:58:45.673798+00:00",
@@ -1445,11 +1445,17 @@
       "title": "Appartement à louer Sceaux",
       "url": "https://www.bienici.com/annonce/netty-company36905zuv-appt-13475"
     },
-    "bienici:netty-company40069tmm-appt-2780": {
-      "first_seen": "2026-12-18T23:50:06.384388+00:00",
-      "rent": 800.0,
-      "title": "PARIS 18, GUY MOQUET | Studio (14m²)",
-      "url": "https://www.bienici.com/annonce/netty-company40069tmm-appt-2780"
+    "bienici:netty-company36905zuv-appt-7909": {
+      "first_seen": "2026-12-21T15:28:16.551818+00:00",
+      "rent": 743.0,
+      "title": "Appartement à louer Fontenay-aux-roses",
+      "url": "https://www.bienici.com/annonce/netty-company36905zuv-appt-7909"
+    },
+    "bienici:netty-company52446dok-appt-5496": {
+      "first_seen": "2026-12-21T15:28:17.762352+00:00",
+      "rent": 745.0,
+      "title": "Studio meublé à louer - Montreuil",
+      "url": "https://www.bienici.com/annonce/netty-company52446dok-appt-5496"
     },
     "bienici:netty-company57934nur-appt-6698": {
       "first_seen": "2026-11-30T23:39:19.959432+00:00",

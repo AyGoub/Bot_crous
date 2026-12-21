@@ -59,12 +59,6 @@
       "title": "Studio / 15m² / Bobigny Pablo Picasso (Ligne 5)",
       "url": "https://www.bienici.com/annonce/ag750135-554400452"
     },
-    "bienici:ag750135-561501896": {
-      "first_seen": "2026-11-20T18:51:25.443938+00:00",
-      "rent": 800.0,
-      "title": "Studio / 25m² / Champigny (RER A)",
-      "url": "https://www.bienici.com/annonce/ag750135-561501896"
-    },
     "bienici:ag750135-562198499": {
       "first_seen": "2026-11-23T23:46:07.888076+00:00",
       "rent": 785.0,
@@ -112,6 +106,12 @@
       "rent": 655.67,
       "title": "Studio meublé lumineux à Saint-Denis",
       "url": "https://www.bienici.com/annonce/ag752345-567865844"
+    },
+    "bienici:ag752345-568690007": {
+      "first_seen": "2026-12-21T22:43:49.761724+00:00",
+      "rent": 631.24,
+      "title": "Rue de la Pompe",
+      "url": "https://www.bienici.com/annonce/ag752345-568690007"
     },
     "bienici:ag752352-565867889": {
       "first_seen": "2026-12-09T00:15:18.692982+00:00",
@@ -347,6 +347,12 @@
       "title": "Studio / 27m² / Sevran - Livry (RER B)",
       "url": "https://www.bienici.com/annonce/ag754125-566266133"
     },
+    "bienici:ag754125-568641773": {
+      "first_seen": "2026-12-21T22:43:55.939341+00:00",
+      "rent": 800.0,
+      "title": "Studio / 19m² / Rosny-sous-Bois (RER E)",
+      "url": "https://www.bienici.com/annonce/ag754125-568641773"
+    },
     "bienici:ag755211-567288536": {
       "first_seen": "2026-12-16T03:13:32.747269+00:00",
       "rent": 575.0,
@@ -430,6 +436,12 @@
       "rent": 650.0,
       "title": "Co-location à Colombes (92700)",
       "url": "https://www.bienici.com/annonce/ag755239-564704438"
+    },
+    "bienici:ag757139-568655360": {
+      "first_seen": "2026-12-21T22:43:53.496908+00:00",
+      "rent": 789.0,
+      "title": "AVENUE DE LA RÉPUBLIQUE PARIS 11ème",
+      "url": "https://www.bienici.com/annonce/ag757139-568655360"
     },
     "bienici:ag757287-566457644": {
       "first_seen": "2026-12-12T01:39:01.990889+00:00",
@@ -815,12 +827,6 @@
       "title": "T1 25 m² — Livry-Gargan",
       "url": "https://www.bienici.com/annonce/citya-immobilier-31734074300036-GES72310004-720"
     },
-    "bienici:citya-immobilier-34745045400017-GES33063060-597": {
-      "first_seen": "2026-12-12T01:38:55.368088+00:00",
-      "rent": 758.0,
-      "title": "T1 27.52 m² — Créteil",
-      "url": "https://www.bienici.com/annonce/citya-immobilier-34745045400017-GES33063060-597"
-    },
     "bienici:citya-immobilier-5054-GES10140033-208": {
       "first_seen": "2026-12-16T03:13:47.498956+00:00",
       "rent": 747.86,
@@ -869,6 +875,12 @@
       "title": "Studio 1 pièce 93160",
       "url": "https://www.bienici.com/annonce/dauchez-23582"
     },
+    "bienici:dauchez-33200": {
+      "first_seen": "2026-12-21T22:43:57.118097+00:00",
+      "rent": 800.0,
+      "title": "Studio 1 pièce 92130",
+      "url": "https://www.bienici.com/annonce/dauchez-33200"
+    },
     "bienici:era-2-61715695": {
       "first_seen": "2026-11-16T15:58:45.673716+00:00",
       "rent": 680.0,
@@ -880,6 +892,18 @@
       "rent": 730.0,
       "title": "Appartement Nanterre 1 pièce(s) 16 m2",
       "url": "https://www.bienici.com/annonce/era-2-61884469"
+    },
+    "bienici:flatbay-113466": {
+      "first_seen": "2026-12-21T22:43:54.753072+00:00",
+      "rent": 800.0,
+      "title": "Studio dans résidence neuve avec parking",
+      "url": "https://www.bienici.com/annonce/flatbay-113466"
+    },
+    "bienici:flatbay-113550": {
+      "first_seen": "2026-12-21T22:43:50.947359+00:00",
+      "rent": 664.0,
+      "title": "Studio 27,28 m² – Proximité Plessis Robinson",
+      "url": "https://www.bienici.com/annonce/flatbay-113550"
     },
     "bienici:gedeon-31526555": {
       "first_seen": "2026-11-20T10:33:21.979409+00:00",
@@ -1133,12 +1157,6 @@
       "title": "Location Appartement 1 pièce",
       "url": "https://www.bienici.com/annonce/iad-france-2180268"
     },
-    "bienici:iad-france-2180451": {
-      "first_seen": "2026-12-16T03:13:52.345250+00:00",
-      "rent": 760.0,
-      "title": "Location Studio 1 pièce",
-      "url": "https://www.bienici.com/annonce/iad-france-2180451"
-    },
     "bienici:iad-france-2180913": {
       "first_seen": "2026-12-18T23:50:04.254583+00:00",
       "rent": 660.0,
@@ -1211,23 +1229,17 @@
       "title": "STUDIO NEUF DE 33,46 m²",
       "url": "https://www.bienici.com/annonce/immo-facile-61710083"
     },
-    "bienici:immo-facile-61736817": {
-      "first_seen": "2026-12-18T09:16:03.955529+00:00",
-      "rent": 558.0,
-      "title": "NANTERRE ? Studio à 2 pas du RER Nanterre Ville ? Disponible de suite",
-      "url": "https://www.bienici.com/annonce/immo-facile-61736817"
-    },
     "bienici:immo-facile-61788848": {
       "first_seen": "2026-12-17T19:59:49.111795+00:00",
       "rent": 725.0,
       "title": "RUEIL-MALMAISON",
       "url": "https://www.bienici.com/annonce/immo-facile-61788848"
     },
-    "bienici:immo-facile-61798423": {
-      "first_seen": "2026-11-30T23:39:10.561546+00:00",
-      "rent": 680.0,
-      "title": "Appartement Paris 1 pièce(s) 12.6 m2",
-      "url": "https://www.bienici.com/annonce/immo-facile-61798423"
+    "bienici:immo-facile-61829203": {
+      "first_seen": "2026-12-21T22:43:52.154166+00:00",
+      "rent": 764.23,
+      "title": "Appartement Paris 1 pièce(s) 19 m2",
+      "url": "https://www.bienici.com/annonce/immo-facile-61829203"
     },
     "bienici:immo-facile-61853737": {
       "first_seen": "2026-12-09T00:15:16.190825+00:00",
@@ -1252,12 +1264,6 @@
       "rent": 605.0,
       "title": "Appartement Fontenay Aux Roses 1 pièce(s) 12.55 m2",
       "url": "https://www.bienici.com/annonce/immo-facile-61872046"
-    },
-    "bienici:immo-facile-61881653": {
-      "first_seen": "2026-12-18T20:23:21.767268+00:00",
-      "rent": 695.0,
-      "title": "Studio Courbevoie 26.28m²",
-      "url": "https://www.bienici.com/annonce/immo-facile-61881653"
     },
     "bienici:immo-facile-61887519": {
       "first_seen": "2026-12-18T15:54:51.549103+00:00",
@@ -1355,12 +1361,6 @@
       "title": "Studio Boulogne - Point du Jour",
       "url": "https://www.bienici.com/annonce/laforet-immo-facile-53012859"
     },
-    "bienici:laforet-immo-facile-53022837": {
-      "first_seen": "2026-12-16T14:33:35.028753+00:00",
-      "rent": 720.0,
-      "title": "Appartement Saint Denis 1 pièce(s) 22.04 m2",
-      "url": "https://www.bienici.com/annonce/laforet-immo-facile-53022837"
-    },
     "bienici:laforet-immo-facile-53039037": {
       "first_seen": "2026-11-23T23:46:03.961044+00:00",
       "rent": 750.0,
@@ -1372,12 +1372,6 @@
       "rent": 790.0,
       "title": "Appartement Rosny Sous Bois 1 pièce(s) 22.15 m2",
       "url": "https://www.bienici.com/annonce/laforet-immo-facile-53042559"
-    },
-    "bienici:laforet-immo-facile-53057126": {
-      "first_seen": "2026-12-18T20:23:25.454009+00:00",
-      "rent": 740.0,
-      "title": "Appartement Saint Denis 1 pièce(s) 26.62 m2",
-      "url": "https://www.bienici.com/annonce/laforet-immo-facile-53057126"
     },
     "bienici:laforet-immo-facile-53060158": {
       "first_seen": "2026-12-10T16:32:32.017969+00:00",

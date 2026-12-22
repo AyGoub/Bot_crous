@@ -5,12 +5,6 @@
     "crous"
   ],
   "listings": {
-    "arpej:du-parc-residence-etudiante-charenton-le-pont": {
-      "first_seen": "2026-12-21T15:28:54.032477+00:00",
-      "rent": 600.0,
-      "title": "Résidence étudiante Du Parc — 1 logement disponible",
-      "url": "https://www.arpej.fr/fr/residence/du-parc-residence-etudiante-charenton-le-pont/"
-    },
     "arpej:pierre-gilles-de-gennes-residence-etudiante-villejuif": {
       "first_seen": "2026-11-25T16:31:14.784662+00:00",
       "rent": 610.0,
@@ -76,6 +70,12 @@
       "rent": 650.0,
       "title": "Studio / 10m² / Maisons-Alfort Alfortville (RER D)",
       "url": "https://www.bienici.com/annonce/ag750135-567813815"
+    },
+    "bienici:ag750135-568779641": {
+      "first_seen": "2026-12-22T10:50:15.270780+00:00",
+      "rent": 800.0,
+      "title": "Studio / 22m² / Champigny (RER A)",
+      "url": "https://www.bienici.com/annonce/ag750135-568779641"
     },
     "bienici:ag752345-556282274": {
       "first_seen": "2026-11-16T15:58:45.673774+00:00",
@@ -431,17 +431,29 @@
       "title": "Co-location à Vitry-sur-Seine (94400)",
       "url": "https://www.bienici.com/annonce/ag755239-559166411"
     },
+    "bienici:ag755239-562142054": {
+      "first_seen": "2026-12-22T10:50:12.434733+00:00",
+      "rent": 690.0,
+      "title": "Co-location à La Courneuve (93120)",
+      "url": "https://www.bienici.com/annonce/ag755239-562142054"
+    },
     "bienici:ag755239-564704438": {
       "first_seen": "2026-12-04T08:21:54.015008+00:00",
       "rent": 650.0,
       "title": "Co-location à Colombes (92700)",
       "url": "https://www.bienici.com/annonce/ag755239-564704438"
     },
-    "bienici:ag757139-568655360": {
-      "first_seen": "2026-12-21T22:43:53.496908+00:00",
-      "rent": 789.0,
-      "title": "AVENUE DE LA RÉPUBLIQUE PARIS 11ème",
-      "url": "https://www.bienici.com/annonce/ag757139-568655360"
+    "bienici:ag756444-465371867": {
+      "first_seen": "2026-12-22T10:50:14.072119+00:00",
+      "rent": 790.0,
+      "title": "Appartement À Louer",
+      "url": "https://www.bienici.com/annonce/ag756444-465371867"
+    },
+    "bienici:ag756444-568603025": {
+      "first_seen": "2026-12-22T10:50:11.223289+00:00",
+      "rent": 690.0,
+      "title": "Appartement À Louer",
+      "url": "https://www.bienici.com/annonce/ag756444-568603025"
     },
     "bienici:ag757287-566457644": {
       "first_seen": "2026-12-12T01:39:01.990889+00:00",
@@ -881,12 +893,6 @@
       "title": "F1 LIVRY GARGAN - PROCHE STADE",
       "url": "https://www.bienici.com/annonce/gedeon-31526555"
     },
-    "bienici:gedeon-34041750": {
-      "first_seen": "2026-11-27T15:28:53.571975+00:00",
-      "rent": 720.0,
-      "title": "Studio à 2 pas de la place de l'Eglise",
-      "url": "https://www.bienici.com/annonce/gedeon-34041750"
-    },
     "bienici:gedeon-34142362": {
       "first_seen": "2026-12-07T12:09:57.372337+00:00",
       "rent": 799.0,
@@ -1109,12 +1115,6 @@
       "title": "Location Studio 1 pièce",
       "url": "https://www.bienici.com/annonce/iad-france-2161763"
     },
-    "bienici:iad-france-2173540": {
-      "first_seen": "2026-12-05T00:02:14.407058+00:00",
-      "rent": 780.0,
-      "title": "Location Studio 1 pièce",
-      "url": "https://www.bienici.com/annonce/iad-france-2173540"
-    },
     "bienici:iad-france-2180268": {
       "first_seen": "2026-12-17T08:54:36.980952+00:00",
       "rent": 750.0,
@@ -1162,12 +1162,6 @@
       "rent": 691.57,
       "title": "Appartement Chatenay Malabry 1 pièce(s) 26.96 m2",
       "url": "https://www.bienici.com/annonce/immo-facile-58976991"
-    },
-    "bienici:immo-facile-59365596": {
-      "first_seen": "2026-11-24T20:05:01.202851+00:00",
-      "rent": 735.81,
-      "title": "Appartement Gennevilliers 1 pièce(s) 23.36 m2",
-      "url": "https://www.bienici.com/annonce/immo-facile-59365596"
     },
     "bienici:immo-facile-59406182": {
       "first_seen": "2026-12-15T07:33:01.090480+00:00",
@@ -1438,12 +1432,6 @@
       "rent": 690.0,
       "title": "Appartement à louer Le Perreux-sur-Marne",
       "url": "https://www.bienici.com/annonce/netty-lereseauimmo-appt-3128"
-    },
-    "bienici:netty-thiponeimmo-appt-2766": {
-      "first_seen": "2026-12-20T06:55:28.137615+00:00",
-      "rent": 738.0,
-      "title": "Studio meublé de 22 m² au sol en dernier étage avec ascenseur",
-      "url": "https://www.bienici.com/annonce/netty-thiponeimmo-appt-2766"
     }
   }
 }

@@ -515,12 +515,6 @@
       "title": "LIVRY-GARGAN 93190 Appartement Studio F1 T1 Tramway T4  (Hen",
       "url": "https://www.bienici.com/annonce/ag933582-567081458"
     },
-    "bienici:ag941161-567300035": {
-      "first_seen": "2026-12-20T01:21:49.558994+00:00",
-      "rent": 689.0,
-      "title": "Appartement 1 pièce(s) 16 m2",
-      "url": "https://www.bienici.com/annonce/ag941161-567300035"
-    },
     "bienici:ag941672-553093277": {
       "first_seen": "2026-12-11T08:14:54.556400+00:00",
       "rent": 740.0,
@@ -653,12 +647,6 @@
       "title": "T1 18.94 m² — Paris 13e",
       "url": "https://www.bienici.com/annonce/century-21-202_2257_9457"
     },
-    "bienici:century-21-202_2399_12719": {
-      "first_seen": "2026-12-18T02:45:32.733086+00:00",
-      "rent": 750.0,
-      "title": "Studio 20.55 m² — Ivry-sur-Seine",
-      "url": "https://www.bienici.com/annonce/century-21-202_2399_12719"
-    },
     "bienici:century-21-202_2668_33727": {
       "first_seen": "2026-12-17T02:41:08.867049+00:00",
       "rent": 740.0,
@@ -712,24 +700,6 @@
       "rent": 615.0,
       "title": "Studio 18 m² — Noisy-le-Grand",
       "url": "https://www.bienici.com/annonce/century-21-202_3040_15251"
-    },
-    "bienici:century-21-202_3095_10821": {
-      "first_seen": "2026-11-16T15:58:45.673893+00:00",
-      "rent": 695.0,
-      "title": "T1 11.45 m² — Créteil",
-      "url": "https://www.bienici.com/annonce/century-21-202_3095_10821"
-    },
-    "bienici:century-21-202_3095_10823": {
-      "first_seen": "2026-11-16T15:58:45.673891+00:00",
-      "rent": 695.0,
-      "title": "T1 22.19 m² — Créteil",
-      "url": "https://www.bienici.com/annonce/century-21-202_3095_10823"
-    },
-    "bienici:century-21-202_3095_11090": {
-      "first_seen": "2026-12-01T12:16:56.413860+00:00",
-      "rent": 800.0,
-      "title": "T1 24.55 m² — Créteil",
-      "url": "https://www.bienici.com/annonce/century-21-202_3095_11090"
     },
     "bienici:century-21-202_3095_11102": {
       "first_seen": "2026-12-18T02:45:33.920276+00:00",
@@ -1120,12 +1090,6 @@
       "rent": 760.0,
       "title": "STUDIO DE 27.61 m2 - BOISSY ST LEGER",
       "url": "https://www.bienici.com/annonce/hektor-sgi-g-gicquel-1161"
-    },
-    "bienici:hektor-sgi-g-gicquel-1169": {
-      "first_seen": "2026-11-17T00:09:17.286704+00:00",
-      "rent": 675.0,
-      "title": "À LOUER   STUDIO DE 20 m2   SAINT-MAUR-DES-FOSSÉS",
-      "url": "https://www.bienici.com/annonce/hektor-sgi-g-gicquel-1169"
     },
     "bienici:hektor-sgi-g-gicquel-153": {
       "first_seen": "2026-11-16T15:58:45.673824+00:00",

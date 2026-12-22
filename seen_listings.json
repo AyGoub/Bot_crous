@@ -449,6 +449,12 @@
       "title": "Studio à louer vide 3 rue Marguerite Chapon",
       "url": "https://www.bienici.com/annonce/ag757287-566457644"
     },
+    "bienici:ag757288-563830538": {
+      "first_seen": "2026-12-22T22:50:37.921720+00:00",
+      "rent": 799.0,
+      "title": "Studio - 36 boulevard Maxime Gorki",
+      "url": "https://www.bienici.com/annonce/ag757288-563830538"
+    },
     "bienici:ag757447-564384566": {
       "first_seen": "2026-12-17T15:40:16.898880+00:00",
       "rent": 800.0,
@@ -502,6 +508,12 @@
       "rent": 705.0,
       "title": "STUDIO DE 28 m² – CENTRE-VILLE- NANTERRE",
       "url": "https://www.bienici.com/annonce/ag923443-568856270"
+    },
+    "bienici:ag923682-568938233": {
+      "first_seen": "2026-12-22T22:50:35.241894+00:00",
+      "rent": 725.0,
+      "title": "Studio refait à neuf à la croisée de Neuilly, Levallois et Paris 17 – Location vide",
+      "url": "https://www.bienici.com/annonce/ag923682-568938233"
     },
     "bienici:ag933029-562964849": {
       "first_seen": "2026-12-15T07:33:26.299888+00:00",
@@ -1103,6 +1115,12 @@
       "title": "Location Studio 1 pièce",
       "url": "https://www.bienici.com/annonce/iad-france-2161763"
     },
+    "bienici:iad-france-2167586": {
+      "first_seen": "2026-12-22T22:50:36.485509+00:00",
+      "rent": 750.0,
+      "title": "Location Appartement 1 pièce",
+      "url": "https://www.bienici.com/annonce/iad-france-2167586"
+    },
     "bienici:iad-france-2180268": {
       "first_seen": "2026-12-17T08:54:36.980952+00:00",
       "rent": 750.0,
@@ -1156,12 +1174,6 @@
       "rent": 581.98,
       "title": "Appartement - Bourg La Reine - 1 pièce - 10m",
       "url": "https://www.bienici.com/annonce/immo-facile-59406182"
-    },
-    "bienici:immo-facile-61472368": {
-      "first_seen": "2026-12-03T13:29:10.196890+00:00",
-      "rent": 750.0,
-      "title": "LOCATION - STUDIO - SAINT-CLOUD -  17.36 m2",
-      "url": "https://www.bienici.com/annonce/immo-facile-61472368"
     },
     "bienici:immo-facile-61607017": {
       "first_seen": "2026-12-17T15:40:14.434330+00:00",
@@ -1270,6 +1282,12 @@
       "rent": 790.0,
       "title": "LOCATION STUDIO 29m2 - 2 min Gare RER SUCY BONNEUIL.",
       "url": "https://www.bienici.com/annonce/laforet-immo-facile-22231000"
+    },
+    "bienici:laforet-immo-facile-4172459": {
+      "first_seen": "2026-12-22T22:50:32.727474+00:00",
+      "rent": 612.0,
+      "title": "STUDETTE PARIS 16 - 13.03 m2",
+      "url": "https://www.bienici.com/annonce/laforet-immo-facile-4172459"
     },
     "bienici:laforet-immo-facile-52731049": {
       "first_seen": "2026-11-16T15:58:45.673875+00:00",

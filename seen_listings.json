@@ -23,12 +23,6 @@
       "title": "Appartement - 2ème étage - 30,75 m2 - 1 pièce - Non meublé",
       "url": "https://www.bienici.com/annonce/ag210198-544153607"
     },
-    "bienici:ag210198-567737885": {
-      "first_seen": "2026-12-17T15:40:13.075415+00:00",
-      "rent": 697.0,
-      "title": "Appartement - RDC - 17,87 m2 - 1 pièce - Non meublé",
-      "url": "https://www.bienici.com/annonce/ag210198-567737885"
-    },
     "bienici:ag313862-553823012": {
       "first_seen": "2026-11-24T20:05:06.111673+00:00",
       "rent": 770.0,
@@ -142,12 +136,6 @@
       "rent": 740.0,
       "title": "Studio / 13m² / Porte de Versailles (Ligne 12)",
       "url": "https://www.bienici.com/annonce/ag752485-562598738"
-    },
-    "bienici:ag752485-564312329": {
-      "first_seen": "2026-12-02T11:06:47.766300+00:00",
-      "rent": 639.0,
-      "title": "Studio / 14m² / Félix Faure (Ligne 8)",
-      "url": "https://www.bienici.com/annonce/ag752485-564312329"
     },
     "bienici:ag752485-565798016": {
       "first_seen": "2026-12-09T00:15:13.746303+00:00",
@@ -329,11 +317,11 @@
       "title": "Studio",
       "url": "https://www.bienici.com/annonce/ag754025-566482217"
     },
-    "bienici:ag754025-567095567": {
-      "first_seen": "2026-12-15T07:33:22.333772+00:00",
-      "rent": 765.0,
+    "bienici:ag754025-568865741": {
+      "first_seen": "2026-12-22T17:52:54.073689+00:00",
+      "rent": 784.0,
       "title": "Studio",
-      "url": "https://www.bienici.com/annonce/ag754025-567095567"
+      "url": "https://www.bienici.com/annonce/ag754025-568865741"
     },
     "bienici:ag754125-559365263": {
       "first_seen": "2026-12-04T17:17:36.399029+00:00",
@@ -425,6 +413,12 @@
       "title": "Co-location à Nanterre (92000)",
       "url": "https://www.bienici.com/annonce/ag755239-551905676"
     },
+    "bienici:ag755239-554252582": {
+      "first_seen": "2026-12-22T17:52:47.778017+00:00",
+      "rent": 635.0,
+      "title": "Co-location à Paray-Vieille-Poste (91550)",
+      "url": "https://www.bienici.com/annonce/ag755239-554252582"
+    },
     "bienici:ag755239-559166411": {
       "first_seen": "2026-11-16T15:58:45.673673+00:00",
       "rent": 610.0,
@@ -448,12 +442,6 @@
       "rent": 790.0,
       "title": "Appartement À Louer",
       "url": "https://www.bienici.com/annonce/ag756444-465371867"
-    },
-    "bienici:ag756444-568603025": {
-      "first_seen": "2026-12-22T10:50:11.223289+00:00",
-      "rent": 690.0,
-      "title": "Appartement À Louer",
-      "url": "https://www.bienici.com/annonce/ag756444-568603025"
     },
     "bienici:ag757287-566457644": {
       "first_seen": "2026-12-12T01:39:01.990889+00:00",
@@ -509,11 +497,11 @@
       "title": "Studio À Louer",
       "url": "https://www.bienici.com/annonce/ag922145-568045727"
     },
-    "bienici:ag923443-568004432": {
-      "first_seen": "2026-12-18T15:54:49.190012+00:00",
-      "rent": 635.0,
-      "title": "Studio centre ville de Nanterre",
-      "url": "https://www.bienici.com/annonce/ag923443-568004432"
+    "bienici:ag923443-568856270": {
+      "first_seen": "2026-12-22T17:52:50.255186+00:00",
+      "rent": 705.0,
+      "title": "STUDIO DE 28 m² – CENTRE-VILLE- NANTERRE",
+      "url": "https://www.bienici.com/annonce/ag923443-568856270"
     },
     "bienici:ag933029-562964849": {
       "first_seen": "2026-12-15T07:33:26.299888+00:00",
@@ -634,12 +622,6 @@
       "rent": 769.28,
       "title": "Appartement Le Plessis Trévise studio",
       "url": "https://www.bienici.com/annonce/apimo-87692384"
-    },
-    "bienici:apimo-87716882": {
-      "first_seen": "2026-12-15T07:33:17.310680+00:00",
-      "rent": 750.0,
-      "title": "75011 - Rue Jean Pierre Timbaud - Métro Couronnes",
-      "url": "https://www.bienici.com/annonce/apimo-87716882"
     },
     "bienici:century-21-202_1113_27899": {
       "first_seen": "2026-11-16T15:58:45.673840+00:00",
@@ -886,6 +868,12 @@
       "rent": 664.0,
       "title": "Studio 27,28 m² – Proximité Plessis Robinson",
       "url": "https://www.bienici.com/annonce/flatbay-113550"
+    },
+    "bienici:gedeon-31526535": {
+      "first_seen": "2026-12-22T17:52:51.677600+00:00",
+      "rent": 735.0,
+      "title": "LIVRY GARGAN - PETITE RESIDENCE - STUDIO AVEC BALCON ET PARKING",
+      "url": "https://www.bienici.com/annonce/gedeon-31526535"
     },
     "bienici:gedeon-31526555": {
       "first_seen": "2026-11-20T10:33:21.979409+00:00",
@@ -1229,6 +1217,12 @@
       "title": "Appartement Neuilly Plaisance 1 pièce(s) 17.06 m2",
       "url": "https://www.bienici.com/annonce/immo-facile-61887519"
     },
+    "bienici:immo-facile-61894444": {
+      "first_seen": "2026-12-22T17:52:46.647974+00:00",
+      "rent": 584.0,
+      "title": "Appartement Clichy 1 pièce(s) 15.69 m2",
+      "url": "https://www.bienici.com/annonce/immo-facile-61894444"
+    },
     "bienici:ladresse-1-adresse-13264379": {
       "first_seen": "2026-11-16T15:58:45.673925+00:00",
       "rent": 690.0,
@@ -1277,23 +1271,11 @@
       "title": "LOCATION STUDIO 29m2 - 2 min Gare RER SUCY BONNEUIL.",
       "url": "https://www.bienici.com/annonce/laforet-immo-facile-22231000"
     },
-    "bienici:laforet-immo-facile-22679960": {
-      "first_seen": "2026-12-16T22:23:08.364857+00:00",
-      "rent": 707.53,
-      "title": "Studio centre ville Antony de 21 m2",
-      "url": "https://www.bienici.com/annonce/laforet-immo-facile-22679960"
-    },
     "bienici:laforet-immo-facile-52731049": {
       "first_seen": "2026-11-16T15:58:45.673875+00:00",
       "rent": 680.0,
       "title": "Studette meublée avec sdd/sanitaires commun- Fontenay Aux Roses 14.64 m2",
       "url": "https://www.bienici.com/annonce/laforet-immo-facile-52731049"
-    },
-    "bienici:laforet-immo-facile-52795597": {
-      "first_seen": "2026-12-21T15:28:11.651856+00:00",
-      "rent": 630.0,
-      "title": "Appartement Paris 1 pièce(s) 15.29 m2",
-      "url": "https://www.bienici.com/annonce/laforet-immo-facile-52795597"
     },
     "bienici:laforet-immo-facile-52811526": {
       "first_seen": "2026-11-16T15:58:45.673870+00:00",
@@ -1355,6 +1337,12 @@
       "title": "Au coeur de la Butte aux Cailles",
       "url": "https://www.bienici.com/annonce/laforet-immo-facile-53076994"
     },
+    "bienici:mgc-ancien-648C121-8371-37126": {
+      "first_seen": "2026-12-22T17:52:52.831874+00:00",
+      "rent": 769.33,
+      "title": "T1 18.99 m² — Ville-d'Avray",
+      "url": "https://www.bienici.com/annonce/mgc-ancien-648C121-8371-37126"
+    },
     "bienici:nestenn-1-99937738282": {
       "first_seen": "2026-12-12T01:38:58.366270+00:00",
       "rent": 767.98,
@@ -1403,6 +1391,12 @@
       "title": "Appartement à louer Fontenay-aux-roses",
       "url": "https://www.bienici.com/annonce/netty-company36905zuv-appt-7909"
     },
+    "bienici:netty-company40069tmm-appt-2780": {
+      "first_seen": "2026-12-22T17:52:56.350832+00:00",
+      "rent": 800.0,
+      "title": "PARIS 18, GUY MOQUET | Studio (14m²)",
+      "url": "https://www.bienici.com/annonce/netty-company40069tmm-appt-2780"
+    },
     "bienici:netty-company52446dok-appt-5496": {
       "first_seen": "2026-12-21T15:28:17.762352+00:00",
       "rent": 745.0,
@@ -1427,11 +1421,17 @@
       "title": "CRETEIL UNIVERSITE - CHAMPEVAL - 4 STUDIOS A LOUER MEUBLéS AVEC",
       "url": "https://www.bienici.com/annonce/netty-instantimmo-appt-10745"
     },
-    "bienici:netty-lereseauimmo-appt-3128": {
-      "first_seen": "2026-12-20T13:06:38.056396+00:00",
-      "rent": 690.0,
-      "title": "Appartement à louer Le Perreux-sur-Marne",
-      "url": "https://www.bienici.com/annonce/netty-lereseauimmo-appt-3128"
+    "bienici:netty-sofia-appt-50626": {
+      "first_seen": "2026-12-22T17:52:55.200476+00:00",
+      "rent": 797.0,
+      "title": "BOULEVARD GAMBETTA",
+      "url": "https://www.bienici.com/annonce/netty-sofia-appt-50626"
+    },
+    "bienici:netty-sthimmo-appt-2488": {
+      "first_seen": "2026-12-22T17:52:48.910451+00:00",
+      "rent": 701.0,
+      "title": "Studio avec vue dégagée",
+      "url": "https://www.bienici.com/annonce/netty-sthimmo-appt-2488"
     }
   }
 }

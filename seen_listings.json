@@ -239,12 +239,6 @@
       "title": "Studio",
       "url": "https://www.bienici.com/annonce/ag752861-557013176"
     },
-    "bienici:ag752861-557013200": {
-      "first_seen": "2026-12-16T14:33:39.630673+00:00",
-      "rent": 795.0,
-      "title": "Studio",
-      "url": "https://www.bienici.com/annonce/ag752861-557013200"
-    },
     "bienici:ag752861-557014871": {
       "first_seen": "2026-11-16T15:58:45.673755+00:00",
       "rent": 764.0,
@@ -556,6 +550,18 @@
       "rent": 760.0,
       "title": "Appartement À Louer",
       "url": "https://www.bienici.com/annonce/ag942110-566434265"
+    },
+    "bienici:ag943069-564390815": {
+      "first_seen": "2026-12-23T10:03:31.963473+00:00",
+      "rent": 800.0,
+      "title": "T1-22.16m2-VITRY-SUR-SEINE",
+      "url": "https://www.bienici.com/annonce/ag943069-564390815"
+    },
+    "bienici:ag943069-567573203": {
+      "first_seen": "2026-12-23T10:03:30.686482+00:00",
+      "rent": 672.87,
+      "title": "Appartement - 1 pièce - 29.27 m² THIAIS",
+      "url": "https://www.bienici.com/annonce/ag943069-567573203"
     },
     "bienici:apimo-5262310": {
       "first_seen": "2026-12-09T00:15:21.333137+00:00",
@@ -1270,12 +1276,6 @@
       "rent": 790.0,
       "title": "LOCATION STUDIO 29m2 - 2 min Gare RER SUCY BONNEUIL.",
       "url": "https://www.bienici.com/annonce/laforet-immo-facile-22231000"
-    },
-    "bienici:laforet-immo-facile-4172459": {
-      "first_seen": "2026-12-22T22:50:32.727474+00:00",
-      "rent": 612.0,
-      "title": "STUDETTE PARIS 16 - 13.03 m2",
-      "url": "https://www.bienici.com/annonce/laforet-immo-facile-4172459"
     },
     "bienici:laforet-immo-facile-52731049": {
       "first_seen": "2026-11-16T15:58:45.673875+00:00",

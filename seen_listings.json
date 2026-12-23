@@ -101,6 +101,12 @@
       "title": "Rue de la Pompe",
       "url": "https://www.bienici.com/annonce/ag752345-568690007"
     },
+    "bienici:ag752345-569179433": {
+      "first_seen": "2026-12-23T22:03:52.375577+00:00",
+      "rent": 695.0,
+      "title": "Champigny-sur-Marne",
+      "url": "https://www.bienici.com/annonce/ag752345-569179433"
+    },
     "bienici:ag752352-565867889": {
       "first_seen": "2026-12-09T00:15:18.692982+00:00",
       "rent": 750.0,
@@ -478,12 +484,6 @@
       "rent": 630.0,
       "title": "T1",
       "url": "https://www.bienici.com/annonce/ag912359-560981360"
-    },
-    "bienici:ag922137-567105947": {
-      "first_seen": "2026-12-15T07:33:13.563209+00:00",
-      "rent": 740.0,
-      "title": "Studio - Meudon la Foret",
-      "url": "https://www.bienici.com/annonce/ag922137-567105947"
     },
     "bienici:ag922145-439623122": {
       "first_seen": "2026-11-16T15:58:45.673928+00:00",
@@ -1151,6 +1151,12 @@
       "title": "Appartement Villeneuve Le Roi 1 pièce(s) 21.13 m2",
       "url": "https://www.bienici.com/annonce/immo-facile-49080059"
     },
+    "bienici:immo-facile-50526100": {
+      "first_seen": "2026-12-23T22:03:53.515511+00:00",
+      "rent": 720.0,
+      "title": "LIVRY GARGAN - STUDIO - 19.16 m2",
+      "url": "https://www.bienici.com/annonce/immo-facile-50526100"
+    },
     "bienici:immo-facile-51703533": {
       "first_seen": "2026-12-04T08:22:04.368412+00:00",
       "rent": 780.0,
@@ -1270,12 +1276,6 @@
       "rent": 682.93,
       "title": "Appartement Fontenay Aux Roses 1 pièce(s) 18.60 m²",
       "url": "https://www.bienici.com/annonce/laforet-immo-facile-21837657"
-    },
-    "bienici:laforet-immo-facile-4172459": {
-      "first_seen": "2026-12-23T17:19:51.400024+00:00",
-      "rent": 612.0,
-      "title": "STUDETTE PARIS 16 - 13.03 m2",
-      "url": "https://www.bienici.com/annonce/laforet-immo-facile-4172459"
     },
     "bienici:laforet-immo-facile-52731049": {
       "first_seen": "2026-11-16T15:58:45.673875+00:00",

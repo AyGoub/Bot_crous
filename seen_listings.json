@@ -317,11 +317,11 @@
       "title": "Studio",
       "url": "https://www.bienici.com/annonce/ag754025-566482217"
     },
-    "bienici:ag754025-568865741": {
-      "first_seen": "2026-12-22T17:52:54.073689+00:00",
-      "rent": 784.0,
+    "bienici:ag754025-567095567": {
+      "first_seen": "2026-12-23T03:09:40.274837+00:00",
+      "rent": 765.0,
       "title": "Studio",
-      "url": "https://www.bienici.com/annonce/ag754025-568865741"
+      "url": "https://www.bienici.com/annonce/ag754025-567095567"
     },
     "bienici:ag754125-559365263": {
       "first_seen": "2026-12-04T17:17:36.399029+00:00",
@@ -563,12 +563,6 @@
       "title": "STUDIO PARIS 14",
       "url": "https://www.bienici.com/annonce/apimo-5262310"
     },
-    "bienici:apimo-7475449": {
-      "first_seen": "2026-12-17T19:59:50.275799+00:00",
-      "rent": 800.0,
-      "title": "NEUILLY SUR SEINE - STUDIO MEUBLE EN SOUPLEX DE 18M²",
-      "url": "https://www.bienici.com/annonce/apimo-7475449"
-    },
     "bienici:apimo-83479161": {
       "first_seen": "2026-12-16T03:13:46.279234+00:00",
       "rent": 733.0,
@@ -617,12 +611,6 @@
       "title": "Studio à louer sortie de métro Les lilas",
       "url": "https://www.bienici.com/annonce/apimo-87668247"
     },
-    "bienici:apimo-87674805": {
-      "first_seen": "2026-12-05T00:02:15.571222+00:00",
-      "rent": 787.75,
-      "title": "Appartement meublé lumineux à Richardets - Noisy-le-Grand",
-      "url": "https://www.bienici.com/annonce/apimo-87674805"
-    },
     "bienici:apimo-87687274": {
       "first_seen": "2026-12-10T01:46:21.502598+00:00",
       "rent": 729.0,
@@ -658,6 +646,12 @@
       "rent": 740.0,
       "title": "T1 35.95 m² — Drancy",
       "url": "https://www.bienici.com/annonce/century-21-202_2668_33727"
+    },
+    "bienici:century-21-202_2668_34697": {
+      "first_seen": "2026-12-23T03:09:39.073952+00:00",
+      "rent": 640.0,
+      "title": "T1 19.31 m² — Bagnolet",
+      "url": "https://www.bienici.com/annonce/century-21-202_2668_34697"
     },
     "bienici:century-21-202_2668_34698": {
       "first_seen": "2026-12-16T03:13:44.941282+00:00",
@@ -748,12 +742,6 @@
       "rent": 690.0,
       "title": "T1 33.8 m² — Sevran",
       "url": "https://www.bienici.com/annonce/century-21-202_44_19822"
-    },
-    "bienici:century-21-202_452_23539": {
-      "first_seen": "2026-12-20T01:21:50.726318+00:00",
-      "rent": 690.0,
-      "title": "Studio 18.27 m² — Paris 15e",
-      "url": "https://www.bienici.com/annonce/century-21-202_452_23539"
     },
     "bienici:century-21-202_489_18018": {
       "first_seen": "2026-11-16T15:58:45.673721+00:00",

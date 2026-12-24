@@ -65,6 +65,12 @@
       "title": "Studio / 22m² / Champigny (RER A)",
       "url": "https://www.bienici.com/annonce/ag750135-568779641"
     },
+    "bienici:ag750135-569267918": {
+      "first_seen": "2026-12-24T09:26:20.721160+00:00",
+      "rent": 800.0,
+      "title": "Studio / 35m² / La Courneuve - Aubervilliers (RER B)",
+      "url": "https://www.bienici.com/annonce/ag750135-569267918"
+    },
     "bienici:ag752345-556282274": {
       "first_seen": "2026-11-16T15:58:45.673774+00:00",
       "rent": 775.13,
@@ -383,12 +389,6 @@
       "title": "Co-location à Saint-Denis (93380)",
       "url": "https://www.bienici.com/annonce/ag755239-505460249"
     },
-    "bienici:ag755239-505502426": {
-      "first_seen": "2026-11-16T15:58:45.673901+00:00",
-      "rent": 680.0,
-      "title": "Co-location à Rosny-sous-Bois (93110)",
-      "url": "https://www.bienici.com/annonce/ag755239-505502426"
-    },
     "bienici:ag755239-549355553": {
       "first_seen": "2026-12-03T13:28:52.159284+00:00",
       "rent": 570.0,
@@ -508,12 +508,6 @@
       "rent": 725.0,
       "title": "Studio refait à neuf à la croisée de Neuilly, Levallois et Paris 17 – Location vide",
       "url": "https://www.bienici.com/annonce/ag923682-568938233"
-    },
-    "bienici:ag933029-562964849": {
-      "first_seen": "2026-12-15T07:33:26.299888+00:00",
-      "rent": 776.0,
-      "title": "Appartement 1 pièce(s) 16 m2",
-      "url": "https://www.bienici.com/annonce/ag933029-562964849"
     },
     "bienici:ag933582-567081458": {
       "first_seen": "2026-12-15T07:33:08.282095+00:00",

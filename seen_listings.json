@@ -59,18 +59,6 @@
       "title": "Studio / 10m² / Maisons-Alfort Alfortville (RER D)",
       "url": "https://www.bienici.com/annonce/ag750135-567813815"
     },
-    "bienici:ag750135-568779641": {
-      "first_seen": "2026-12-22T10:50:15.270780+00:00",
-      "rent": 800.0,
-      "title": "Studio / 22m² / Champigny (RER A)",
-      "url": "https://www.bienici.com/annonce/ag750135-568779641"
-    },
-    "bienici:ag750135-569267918": {
-      "first_seen": "2026-12-24T09:26:20.721160+00:00",
-      "rent": 800.0,
-      "title": "Studio / 35m² / La Courneuve - Aubervilliers (RER B)",
-      "url": "https://www.bienici.com/annonce/ag750135-569267918"
-    },
     "bienici:ag752345-556282274": {
       "first_seen": "2026-11-16T15:58:45.673774+00:00",
       "rent": 775.13,
@@ -341,6 +329,12 @@
       "title": "STUDIO",
       "url": "https://www.bienici.com/annonce/ag755211-567288536"
     },
+    "bienici:ag755239-352352181": {
+      "first_seen": "2026-12-24T16:45:34.006958+00:00",
+      "rent": 790.0,
+      "title": "Co-location à Aubervilliers (93300)",
+      "url": "https://www.bienici.com/annonce/ag755239-352352181"
+    },
     "bienici:ag755239-370092678": {
       "first_seen": "2026-11-16T15:58:45.673957+00:00",
       "rent": 660.0,
@@ -424,6 +418,12 @@
       "rent": 690.0,
       "title": "Co-location à La Courneuve (93120)",
       "url": "https://www.bienici.com/annonce/ag755239-562142054"
+    },
+    "bienici:ag755239-562142084": {
+      "first_seen": "2026-12-24T16:45:31.630443+00:00",
+      "rent": 690.0,
+      "title": "Co-location à La Courneuve (93120)",
+      "url": "https://www.bienici.com/annonce/ag755239-562142084"
     },
     "bienici:ag755239-564704438": {
       "first_seen": "2026-12-04T08:21:54.015008+00:00",
@@ -1085,12 +1085,6 @@
       "title": "Studio rénové de 19.70 M2   Ormesson-sur-Marne",
       "url": "https://www.bienici.com/annonce/hektor-sgi-g-gicquel-1160"
     },
-    "bienici:hektor-sgi-g-gicquel-1161": {
-      "first_seen": "2026-11-19T13:20:54.694426+00:00",
-      "rent": 760.0,
-      "title": "STUDIO DE 27.61 m2 - BOISSY ST LEGER",
-      "url": "https://www.bienici.com/annonce/hektor-sgi-g-gicquel-1161"
-    },
     "bienici:hektor-sgi-g-gicquel-153": {
       "first_seen": "2026-11-16T15:58:45.673824+00:00",
       "rent": 670.0,
@@ -1229,11 +1223,11 @@
       "title": "Appartement Fontenay Aux Roses 1 pièce(s) 12.55 m2",
       "url": "https://www.bienici.com/annonce/immo-facile-61900262"
     },
-    "bienici:immo-facile-61900265": {
-      "first_seen": "2026-12-23T17:20:00.072269+00:00",
-      "rent": 755.0,
-      "title": "STUDIO VINCENNES - 1 pièce(s) - 15.80 m2",
-      "url": "https://www.bienici.com/annonce/immo-facile-61900265"
+    "bienici:immo-facile-61902012": {
+      "first_seen": "2026-12-24T16:45:35.195257+00:00",
+      "rent": 800.0,
+      "title": "Alfortville Nord - Appartement studio meublé 18.46m2 - 27m2 au sol",
+      "url": "https://www.bienici.com/annonce/immo-facile-61902012"
     },
     "bienici:ladresse-1-adresse-13264379": {
       "first_seen": "2026-11-16T15:58:45.673925+00:00",
@@ -1343,12 +1337,6 @@
       "title": "Appartement à Neuilly Plaisance",
       "url": "https://www.bienici.com/annonce/nestenn-1-99939504129"
     },
-    "bienici:netty-company35043xif-appt-2136": {
-      "first_seen": "2026-12-23T17:19:56.219228+00:00",
-      "rent": 675.0,
-      "title": "LOCATION VIDE - STUDIO - Quartier MAISON BLANCHE",
-      "url": "https://www.bienici.com/annonce/netty-company35043xif-appt-2136"
-    },
     "bienici:netty-company35363kzj-appt-2591": {
       "first_seen": "2026-11-16T15:58:45.673798+00:00",
       "rent": 800.0,
@@ -1409,11 +1397,23 @@
       "title": "Appartement à louer Arcueil",
       "url": "https://www.bienici.com/annonce/netty-estate-appt-2990"
     },
+    "bienici:netty-haas-appt-2805": {
+      "first_seen": "2026-12-24T16:45:32.833768+00:00",
+      "rent": 745.0,
+      "title": "STUDIO",
+      "url": "https://www.bienici.com/annonce/netty-haas-appt-2805"
+    },
     "bienici:netty-instantimmo-appt-10745": {
       "first_seen": "2026-11-16T15:58:45.673638+00:00",
       "rent": 790.0,
       "title": "CRETEIL UNIVERSITE - CHAMPEVAL - 4 STUDIOS A LOUER MEUBLéS AVEC",
       "url": "https://www.bienici.com/annonce/netty-instantimmo-appt-10745"
+    },
+    "bienici:netty-lereseauimmo-appt-3137": {
+      "first_seen": "2026-12-24T16:45:30.437694+00:00",
+      "rent": 690.0,
+      "title": "Appartement à louer Le Perreux-sur-Marne",
+      "url": "https://www.bienici.com/annonce/netty-lereseauimmo-appt-3137"
     },
     "bienici:netty-sofia-appt-50626": {
       "first_seen": "2026-12-22T17:52:55.200476+00:00",

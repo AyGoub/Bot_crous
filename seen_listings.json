@@ -377,12 +377,6 @@
       "title": "Co-location à Chevilly-Larue (94550)",
       "url": "https://www.bienici.com/annonce/ag755239-471811730"
     },
-    "bienici:ag755239-505460249": {
-      "first_seen": "2026-11-26T14:32:38.339646+00:00",
-      "rent": 597.0,
-      "title": "Co-location à Saint-Denis (93380)",
-      "url": "https://www.bienici.com/annonce/ag755239-505460249"
-    },
     "bienici:ag755239-549355553": {
       "first_seen": "2026-12-03T13:28:52.159284+00:00",
       "rent": 570.0,
@@ -622,6 +616,12 @@
       "rent": 769.28,
       "title": "Appartement Le Plessis Trévise studio",
       "url": "https://www.bienici.com/annonce/apimo-87692384"
+    },
+    "bienici:apimo-87749491": {
+      "first_seen": "2026-12-26T14:44:46.821509+00:00",
+      "rent": 700.0,
+      "title": "T1 16.01 m² — Châtenay-Malabry",
+      "url": "https://www.bienici.com/annonce/apimo-87749491"
     },
     "bienici:apimo-87751407": {
       "first_seen": "2026-12-23T17:20:02.475906+00:00",
@@ -988,12 +988,6 @@
       "rent": 685.0,
       "title": "LE RAINCY F1 MEUBLE AVEC GOUT",
       "url": "https://www.bienici.com/annonce/hektor-agenceepoque-596"
-    },
-    "bienici:hektor-agenceepoque-602": {
-      "first_seen": "2026-11-19T13:20:50.092399+00:00",
-      "rent": 634.0,
-      "title": "Studio en location à Vitry-Sur-Seine",
-      "url": "https://www.bienici.com/annonce/hektor-agenceepoque-602"
     },
     "bienici:hektor-agenceepoque-710": {
       "first_seen": "2026-12-15T07:33:04.701500+00:00",

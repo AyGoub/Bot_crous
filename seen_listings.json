@@ -77,12 +77,6 @@
       "title": "Gare du Nord",
       "url": "https://www.bienici.com/annonce/ag752345-567152219"
     },
-    "bienici:ag752345-567527663": {
-      "first_seen": "2026-12-16T14:33:33.864580+00:00",
-      "rent": 700.0,
-      "title": "Paris",
-      "url": "https://www.bienici.com/annonce/ag752345-567527663"
-    },
     "bienici:ag752345-567865844": {
       "first_seen": "2026-12-17T23:31:49.762766+00:00",
       "rent": 655.67,
@@ -100,6 +94,12 @@
       "rent": 600.0,
       "title": "Créteil",
       "url": "https://www.bienici.com/annonce/ag752345-570043016"
+    },
+    "bienici:ag752345-570223616": {
+      "first_seen": "2026-12-29T22:51:50.447982+00:00",
+      "rent": 700.0,
+      "title": "Paris",
+      "url": "https://www.bienici.com/annonce/ag752345-570223616"
     },
     "bienici:ag752352-565867889": {
       "first_seen": "2026-12-09T00:15:18.692982+00:00",
@@ -815,12 +815,6 @@
       "title": "T1 12.36 m² — Vaucresson",
       "url": "https://www.bienici.com/annonce/citya-immobilier-5056-GES00450124-207"
     },
-    "bienici:citya-immobilier-5056-GES05000037-207": {
-      "first_seen": "2026-12-13T06:26:59.581052+00:00",
-      "rent": 379.87,
-      "title": "T1 9.99 m² — Paris 13e",
-      "url": "https://www.bienici.com/annonce/citya-immobilier-5056-GES05000037-207"
-    },
     "bienici:citya-immobilier-5056-GES66290001-207": {
       "first_seen": "2026-12-16T03:13:36.414238+00:00",
       "rent": 596.28,
@@ -1211,12 +1205,6 @@
       "title": "Appartement Le Blanc Mesnil 1 pièce(s) 20.99 m2",
       "url": "https://www.bienici.com/annonce/ladresse-1-adresse-14737179"
     },
-    "bienici:ladresse-1-adresse-9704647": {
-      "first_seen": "2026-12-28T18:44:06.515671+00:00",
-      "rent": 633.9,
-      "title": "T1 MEUBLE VINCENNES 13.69m²",
-      "url": "https://www.bienici.com/annonce/ladresse-1-adresse-9704647"
-    },
     "bienici:laforet-immo-facile-20800135": {
       "first_seen": "2026-12-18T20:23:23.036748+00:00",
       "rent": 700.0,
@@ -1354,6 +1342,12 @@
       "rent": 756.0,
       "title": "STUDETTE MEUBLÉE RAFRAICHI – PARIS 16e (BOULEVARD MURAT / MÉ",
       "url": "https://www.bienici.com/annonce/netty-company37845uhu-appt-2760"
+    },
+    "bienici:netty-company55484kyn-appt-25730": {
+      "first_seen": "2026-12-29T22:51:51.573198+00:00",
+      "rent": 750.0,
+      "title": "CITE NOUVELLE 92110 CLICHY",
+      "url": "https://www.bienici.com/annonce/netty-company55484kyn-appt-25730"
     },
     "bienici:netty-company57934nur-appt-6698": {
       "first_seen": "2026-11-30T23:39:19.959432+00:00",

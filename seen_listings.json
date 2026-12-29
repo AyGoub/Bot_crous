@@ -77,12 +77,6 @@
       "title": "Créteil - L'échat",
       "url": "https://www.bienici.com/annonce/ag752345-556282274"
     },
-    "bienici:ag752345-566549597": {
-      "first_seen": "2026-12-12T01:38:42.902303+00:00",
-      "rent": 554.53,
-      "title": "VILLENEUVE-LE-ROI – JOLI STUDIO MEUBLÉ FONCTIONNEL PLACE DE LA GRANDE FONTAINE (17 m²)",
-      "url": "https://www.bienici.com/annonce/ag752345-566549597"
-    },
     "bienici:ag752345-567152219": {
       "first_seen": "2026-12-15T07:33:09.922801+00:00",
       "rent": 723.01,
@@ -107,17 +101,29 @@
       "title": "Rue de la Pompe",
       "url": "https://www.bienici.com/annonce/ag752345-568690007"
     },
-    "bienici:ag752345-569179433": {
-      "first_seen": "2026-12-23T22:03:52.375577+00:00",
-      "rent": 695.0,
-      "title": "Champigny-sur-Marne",
-      "url": "https://www.bienici.com/annonce/ag752345-569179433"
+    "bienici:ag752345-570043016": {
+      "first_seen": "2026-12-29T02:06:06.713944+00:00",
+      "rent": 600.0,
+      "title": "Créteil",
+      "url": "https://www.bienici.com/annonce/ag752345-570043016"
     },
     "bienici:ag752352-565867889": {
       "first_seen": "2026-12-09T00:15:18.692982+00:00",
       "rent": 750.0,
       "title": "Appartement studio à PARIS 17ème",
       "url": "https://www.bienici.com/annonce/ag752352-565867889"
+    },
+    "bienici:ag752352-570050531": {
+      "first_seen": "2026-12-29T02:06:04.384025+00:00",
+      "rent": 522.0,
+      "title": "Appartement studio à ROSNY SOUS BOIS",
+      "url": "https://www.bienici.com/annonce/ag752352-570050531"
+    },
+    "bienici:ag752352-570050537": {
+      "first_seen": "2026-12-29T02:06:08.003285+00:00",
+      "rent": 650.0,
+      "title": "Appartement studio à PARIS 19ème",
+      "url": "https://www.bienici.com/annonce/ag752352-570050537"
     },
     "bienici:ag752485-554905364": {
       "first_seen": "2026-11-16T15:58:45.673799+00:00",
@@ -653,6 +659,18 @@
       "title": "T1 18.94 m² — Paris 13e",
       "url": "https://www.bienici.com/annonce/century-21-202_2257_9457"
     },
+    "bienici:century-21-202_2399_12733": {
+      "first_seen": "2026-12-29T02:06:10.290707+00:00",
+      "rent": 705.36,
+      "title": "T1 19.3 m² — Ivry-sur-Seine",
+      "url": "https://www.bienici.com/annonce/century-21-202_2399_12733"
+    },
+    "bienici:century-21-202_2399_12734": {
+      "first_seen": "2026-12-29T02:06:11.457185+00:00",
+      "rent": 779.66,
+      "title": "Studio 25.47 m² — Ivry-sur-Seine",
+      "url": "https://www.bienici.com/annonce/century-21-202_2399_12734"
+    },
     "bienici:century-21-202_2668_33727": {
       "first_seen": "2026-12-17T02:41:08.867049+00:00",
       "rent": 740.0,
@@ -730,12 +748,6 @@
       "rent": 690.0,
       "title": "T1 31.61 m² — Tremblay-en-France",
       "url": "https://www.bienici.com/annonce/century-21-202_3608_2307"
-    },
-    "bienici:century-21-202_3647_1139": {
-      "first_seen": "2026-12-04T08:22:02.027965+00:00",
-      "rent": 775.43,
-      "title": "T1 23.5 m² — Créteil",
-      "url": "https://www.bienici.com/annonce/century-21-202_3647_1139"
     },
     "bienici:century-21-202_44_19554": {
       "first_seen": "2026-11-16T15:58:45.673841+00:00",
@@ -1013,12 +1025,6 @@
       "title": "F1 ANTONY",
       "url": "https://www.bienici.com/annonce/hektor-alvimmo_91-2211"
     },
-    "bienici:hektor-bkimmobilier11-975": {
-      "first_seen": "2026-12-23T17:19:57.723390+00:00",
-      "rent": 697.0,
-      "title": "Studio meublé Romainville + Balcon",
-      "url": "https://www.bienici.com/annonce/hektor-bkimmobilier11-975"
-    },
     "bienici:hektor-creteilvajou-2089": {
       "first_seen": "2026-12-21T15:28:14.087788+00:00",
       "rent": 680.0,
@@ -1108,6 +1114,12 @@
       "rent": 660.0,
       "title": "Location Appartement 1 pièce",
       "url": "https://www.bienici.com/annonce/iad-france-2180913"
+    },
+    "bienici:ics-age_AGESTIS_loc-GES11521031-92": {
+      "first_seen": "2026-12-29T02:06:05.602688+00:00",
+      "rent": 545.1800000000001,
+      "title": "T1 28.18 m² — Le Blanc-Mesnil",
+      "url": "https://www.bienici.com/annonce/ics-age_AGESTIS_loc-GES11521031-92"
     },
     "bienici:ifsp6a-5465914": {
       "first_seen": "2026-11-16T15:58:45.673787+00:00",
@@ -1228,12 +1240,6 @@
       "rent": 633.9,
       "title": "T1 MEUBLE VINCENNES 13.69m²",
       "url": "https://www.bienici.com/annonce/ladresse-1-adresse-9704647"
-    },
-    "bienici:laforet-immo-facile-17128194": {
-      "first_seen": "2026-12-28T18:44:09.137926+00:00",
-      "rent": 719.0,
-      "title": "Studio 27m² BOIS COLOMBES",
-      "url": "https://www.bienici.com/annonce/laforet-immo-facile-17128194"
     },
     "bienici:laforet-immo-facile-20800135": {
       "first_seen": "2026-12-18T20:23:23.036748+00:00",
@@ -1396,6 +1402,12 @@
       "rent": 790.0,
       "title": "CRETEIL UNIVERSITE - CHAMPEVAL - 4 STUDIOS A LOUER MEUBLéS AVEC",
       "url": "https://www.bienici.com/annonce/netty-instantimmo-appt-10745"
+    },
+    "bienici:netty-instantimmo-appt-10800": {
+      "first_seen": "2026-12-29T02:06:09.156472+00:00",
+      "rent": 690.0,
+      "title": "Appartement à louer Saint-Mandé",
+      "url": "https://www.bienici.com/annonce/netty-instantimmo-appt-10800"
     },
     "bienici:netty-lereseauimmo-appt-3137": {
       "first_seen": "2026-12-24T16:45:30.437694+00:00",

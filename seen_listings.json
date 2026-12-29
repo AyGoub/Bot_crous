@@ -5,6 +5,12 @@
     "crous"
   ],
   "listings": {
+    "arpej:jacques-henri-lartigue-residence-etudiante-courbevoie": {
+      "first_seen": "2026-12-29T09:39:17.863525+00:00",
+      "rent": 532.0,
+      "title": "Résidence étudiante Jacques-Henri Lartigue — 1 logement disponible",
+      "url": "https://www.arpej.fr/fr/residence/jacques-henri-lartigue-residence-etudiante-courbevoie/"
+    },
     "arpej:pierre-gilles-de-gennes-residence-etudiante-villejuif": {
       "first_seen": "2026-11-25T16:31:14.784662+00:00",
       "rent": 610.0,
@@ -569,12 +575,6 @@
       "title": "T1-22.16m2-VITRY-SUR-SEINE",
       "url": "https://www.bienici.com/annonce/ag943069-564390815"
     },
-    "bienici:apimo-83479161": {
-      "first_seen": "2026-12-16T03:13:46.279234+00:00",
-      "rent": 733.0,
-      "title": "CHATILLON CENTRE :",
-      "url": "https://www.bienici.com/annonce/apimo-83479161"
-    },
     "bienici:apimo-84881068": {
       "first_seen": "2026-11-16T15:58:45.673943+00:00",
       "rent": 595.0,
@@ -904,6 +904,12 @@
       "rent": 569.0,
       "title": "STUDIO",
       "url": "https://www.bienici.com/annonce/gedeon-34303336"
+    },
+    "bienici:gedeon-34336008": {
+      "first_seen": "2026-12-29T09:38:49.782172+00:00",
+      "rent": 685.0,
+      "title": "À LOUER – STUDIO DE 20,79 m² – PARIS 13ᵉ – AVENUE D’ITALIE",
+      "url": "https://www.bienici.com/annonce/gedeon-34336008"
     },
     "bienici:gedeon-34347423": {
       "first_seen": "2026-12-12T01:38:47.106757+00:00",

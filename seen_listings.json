@@ -41,12 +41,6 @@
       "title": "Studio / 17m² / Champigny (RER A)",
       "url": "https://www.bienici.com/annonce/ag750135-543384125"
     },
-    "bienici:ag750135-554400452": {
-      "first_seen": "2026-11-16T15:58:45.673808+00:00",
-      "rent": 700.0,
-      "title": "Studio / 15m² / Bobigny Pablo Picasso (Ligne 5)",
-      "url": "https://www.bienici.com/annonce/ag750135-554400452"
-    },
     "bienici:ag750135-562198499": {
       "first_seen": "2026-11-23T23:46:07.888076+00:00",
       "rent": 785.0,
@@ -124,12 +118,6 @@
       "rent": 620.0,
       "title": "Studio / 22m² / Pont de Rungis (RER C)",
       "url": "https://www.bienici.com/annonce/ag752485-555266840"
-    },
-    "bienici:ag752485-562598738": {
-      "first_seen": "2026-11-25T13:31:40.404600+00:00",
-      "rent": 740.0,
-      "title": "Studio / 13m² / Porte de Versailles (Ligne 12)",
-      "url": "https://www.bienici.com/annonce/ag752485-562598738"
     },
     "bienici:ag752485-565798016": {
       "first_seen": "2026-12-09T00:15:13.746303+00:00",
@@ -251,6 +239,12 @@
       "title": "T1",
       "url": "https://www.bienici.com/annonce/ag752861-559557857"
     },
+    "bienici:ag753199-570301895": {
+      "first_seen": "2026-12-30T18:28:45.156718+00:00",
+      "rent": 684.0,
+      "title": "Joli 20m² limite Montreuil-Paris",
+      "url": "https://www.bienici.com/annonce/ag753199-570301895"
+    },
     "bienici:ag753240-562436885": {
       "first_seen": "2026-12-08T02:02:29.506448+00:00",
       "rent": 800.0,
@@ -317,12 +311,6 @@
       "title": "Studio / 27m² / Sevran - Livry (RER B)",
       "url": "https://www.bienici.com/annonce/ag754125-566266133"
     },
-    "bienici:ag754125-568641773": {
-      "first_seen": "2026-12-21T22:43:55.939341+00:00",
-      "rent": 800.0,
-      "title": "Studio / 19m² / Rosny-sous-Bois (RER E)",
-      "url": "https://www.bienici.com/annonce/ag754125-568641773"
-    },
     "bienici:ag755211-567288536": {
       "first_seen": "2026-12-16T03:13:32.747269+00:00",
       "rent": 575.0,
@@ -377,17 +365,23 @@
       "title": "Co-location à Chevilly-Larue (94550)",
       "url": "https://www.bienici.com/annonce/ag755239-471811730"
     },
+    "bienici:ag755239-505502426": {
+      "first_seen": "2026-12-30T18:28:51.172934+00:00",
+      "rent": 765.0,
+      "title": "Co-location à Rosny-sous-Bois (93110)",
+      "url": "https://www.bienici.com/annonce/ag755239-505502426"
+    },
     "bienici:ag755239-521259038": {
       "first_seen": "2026-12-28T18:44:07.806091+00:00",
       "rent": 635.0,
       "title": "Co-location à Vitry-sur-Seine (94400)",
       "url": "https://www.bienici.com/annonce/ag755239-521259038"
     },
-    "bienici:ag755239-549355553": {
-      "first_seen": "2026-12-03T13:28:52.159284+00:00",
-      "rent": 570.0,
-      "title": "Co-location à Vitry-sur-Seine (94400)",
-      "url": "https://www.bienici.com/annonce/ag755239-549355553"
+    "bienici:ag755239-548207288": {
+      "first_seen": "2026-12-30T18:28:47.530478+00:00",
+      "rent": 720.0,
+      "title": "Co-location à Villiers-sur-Marne (94350)",
+      "url": "https://www.bienici.com/annonce/ag755239-548207288"
     },
     "bienici:ag755239-551412851": {
       "first_seen": "2026-11-27T15:28:45.939285+00:00",
@@ -413,6 +407,12 @@
       "title": "Co-location à Vitry-sur-Seine (94400)",
       "url": "https://www.bienici.com/annonce/ag755239-559166411"
     },
+    "bienici:ag755239-561573974": {
+      "first_seen": "2026-12-30T18:28:46.360655+00:00",
+      "rent": 690.0,
+      "title": "Co-location à La Courneuve (93120)",
+      "url": "https://www.bienici.com/annonce/ag755239-561573974"
+    },
     "bienici:ag755239-562142054": {
       "first_seen": "2026-12-22T10:50:12.434733+00:00",
       "rent": 690.0,
@@ -436,18 +436,6 @@
       "rent": 800.0,
       "title": "Appartement À Louer",
       "url": "https://www.bienici.com/annonce/ag756444-438400910"
-    },
-    "bienici:ag756444-465371867": {
-      "first_seen": "2026-12-22T10:50:14.072119+00:00",
-      "rent": 790.0,
-      "title": "Appartement À Louer",
-      "url": "https://www.bienici.com/annonce/ag756444-465371867"
-    },
-    "bienici:ag756444-481790777": {
-      "first_seen": "2026-12-28T18:44:10.316264+00:00",
-      "rent": 730.0,
-      "title": "Appartement À Louer",
-      "url": "https://www.bienici.com/annonce/ag756444-481790777"
     },
     "bienici:ag757287-566457644": {
       "first_seen": "2026-12-12T01:39:01.990889+00:00",
@@ -563,6 +551,12 @@
       "title": "T1-22.16m2-VITRY-SUR-SEINE",
       "url": "https://www.bienici.com/annonce/ag943069-564390815"
     },
+    "bienici:ag943069-564417572": {
+      "first_seen": "2026-12-30T18:28:52.341230+00:00",
+      "rent": 770.0,
+      "title": "T1-VITRY-SUR-SEINE-23.09m2",
+      "url": "https://www.bienici.com/annonce/ag943069-564417572"
+    },
     "bienici:apimo-84881068": {
       "first_seen": "2026-11-16T15:58:45.673943+00:00",
       "rent": 595.0,
@@ -628,6 +622,12 @@
       "rent": 700.0,
       "title": "T1 16.01 m² — Châtenay-Malabry",
       "url": "https://www.bienici.com/annonce/apimo-87749491"
+    },
+    "bienici:apimo-87764982": {
+      "first_seen": "2026-12-30T18:28:48.757306+00:00",
+      "rent": 729.5,
+      "title": "LA VARENNE CENTRE",
+      "url": "https://www.bienici.com/annonce/apimo-87764982"
     },
     "bienici:century-21-202_1113_27899": {
       "first_seen": "2026-11-16T15:58:45.673840+00:00",
@@ -803,6 +803,12 @@
       "title": "T1 26.06 m² — La Varenne-Saint-Hilaire",
       "url": "https://www.bienici.com/annonce/citya-immobilier-5054-GES10140033-208"
     },
+    "bienici:citya-immobilier-5054-GES11780012-208": {
+      "first_seen": "2026-12-30T18:28:53.624489+00:00",
+      "rent": 774.79,
+      "title": "T1 26.06 m² — Le Perreux-sur-Marne",
+      "url": "https://www.bienici.com/annonce/citya-immobilier-5054-GES11780012-208"
+    },
     "bienici:citya-immobilier-5056-GES00450124-207": {
       "first_seen": "2026-12-12T01:38:48.313826+00:00",
       "rent": 667.0,
@@ -820,6 +826,12 @@
       "rent": 767.72,
       "title": "T1 16.76 m² — Saint-Maur-des-Fossés",
       "url": "https://www.bienici.com/annonce/citya-immobilier-749865-GES06280004-478"
+    },
+    "bienici:citya-immobilier-749865-GES06320005-478": {
+      "first_seen": "2026-12-30T18:28:42.520844+00:00",
+      "rent": 678.27,
+      "title": "T1 18.91 m² — Le Perreux-sur-Marne",
+      "url": "https://www.bienici.com/annonce/citya-immobilier-749865-GES06320005-478"
     },
     "bienici:dauchez-23582": {
       "first_seen": "2026-11-27T23:40:47.117417+00:00",
@@ -845,12 +857,6 @@
       "title": "Studio dans résidence neuve avec parking",
       "url": "https://www.bienici.com/annonce/flatbay-113466"
     },
-    "bienici:flatbay-113550": {
-      "first_seen": "2026-12-21T22:43:50.947359+00:00",
-      "rent": 664.0,
-      "title": "Studio 27,28 m² – Proximité Plessis Robinson",
-      "url": "https://www.bienici.com/annonce/flatbay-113550"
-    },
     "bienici:flatbay-18061": {
       "first_seen": "2026-12-23T17:19:58.901670+00:00",
       "rent": 708.0,
@@ -874,12 +880,6 @@
       "rent": 799.0,
       "title": "RUE CONDORCET",
       "url": "https://www.bienici.com/annonce/gedeon-34142362"
-    },
-    "bienici:gedeon-34259353": {
-      "first_seen": "2026-12-16T03:13:51.076423+00:00",
-      "rent": 756.0,
-      "title": "Studio Courbevoie",
-      "url": "https://www.bienici.com/annonce/gedeon-34259353"
     },
     "bienici:gedeon-34303336": {
       "first_seen": "2026-12-03T13:28:50.966951+00:00",
@@ -922,6 +922,12 @@
       "rent": 757.0,
       "title": "STUDIO 26m2 PROCHE GARE",
       "url": "https://www.bienici.com/annonce/guy-hoquet-18-GT0423-2723"
+    },
+    "bienici:guy-hoquet-18-GT0423-8449": {
+      "first_seen": "2026-12-30T18:28:43.982328+00:00",
+      "rent": 682.0,
+      "title": "Appartement à louer de 1 pièce de 26.3 m²",
+      "url": "https://www.bienici.com/annonce/guy-hoquet-18-GT0423-8449"
     },
     "bienici:guy-hoquet-18-GT0932-1441": {
       "first_seen": "2026-12-03T13:29:00.340343+00:00",
@@ -1139,12 +1145,6 @@
       "title": "RUEIL-MALMAISON",
       "url": "https://www.bienici.com/annonce/immo-facile-61788848"
     },
-    "bienici:immo-facile-61829203": {
-      "first_seen": "2026-12-21T22:43:52.154166+00:00",
-      "rent": 764.23,
-      "title": "Appartement Paris 1 pièce(s) 19 m2",
-      "url": "https://www.bienici.com/annonce/immo-facile-61829203"
-    },
     "bienici:immo-facile-61866792": {
       "first_seen": "2026-12-12T01:38:53.040817+00:00",
       "rent": 742.12,
@@ -1174,6 +1174,12 @@
       "rent": 800.0,
       "title": "Alfortville Nord - Appartement studio meublé 18.46m2 - 27m2 au sol",
       "url": "https://www.bienici.com/annonce/immo-facile-61902012"
+    },
+    "bienici:immo-facile-61916867": {
+      "first_seen": "2026-12-30T18:28:49.968889+00:00",
+      "rent": 750.0,
+      "title": "Studio à louer",
+      "url": "https://www.bienici.com/annonce/immo-facile-61916867"
     },
     "bienici:ladresse-1-adresse-13264379": {
       "first_seen": "2026-11-16T15:58:45.673925+00:00",
@@ -1247,12 +1253,6 @@
       "title": "Appartement Saint Denis 1 pièce(s) 26.62 m2",
       "url": "https://www.bienici.com/annonce/laforet-immo-facile-53057126"
     },
-    "bienici:laforet-immo-facile-53060158": {
-      "first_seen": "2026-12-10T16:32:32.017969+00:00",
-      "rent": 775.0,
-      "title": "Appartement Vitry Sur Seine 1 pièce 29.88 m2",
-      "url": "https://www.bienici.com/annonce/laforet-immo-facile-53060158"
-    },
     "bienici:laforet-immo-facile-53065974": {
       "first_seen": "2026-12-21T15:28:12.854815+00:00",
       "rent": 670.0,
@@ -1318,6 +1318,12 @@
       "rent": 756.0,
       "title": "STUDETTE MEUBLÉE RAFRAICHI – PARIS 16e (BOULEVARD MURAT / MÉ",
       "url": "https://www.bienici.com/annonce/netty-company37845uhu-appt-2760"
+    },
+    "bienici:netty-company51181gwz-appt-3814": {
+      "first_seen": "2026-12-30T18:28:41.284998+00:00",
+      "rent": 495.0,
+      "title": "Appartement",
+      "url": "https://www.bienici.com/annonce/netty-company51181gwz-appt-3814"
     },
     "bienici:netty-company55484kyn-appt-25730": {
       "first_seen": "2026-12-29T22:51:51.573198+00:00",

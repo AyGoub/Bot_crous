@@ -11,12 +11,6 @@
       "title": "Résidence étudiante Pierre-gilles De Gennes – Villejuif — 1 logement disponible",
       "url": "https://www.arpej.fr/fr/residence/pierre-gilles-de-gennes-residence-etudiante-villejuif/"
     },
-    "arpej:pierrefitte-sur-seine": {
-      "first_seen": "2026-12-29T17:34:40.639322+00:00",
-      "rent": 445.0,
-      "title": "Résidence Julie Potier — 1 logement disponible",
-      "url": "https://www.arpej.fr/fr/residence/pierrefitte-sur-seine/"
-    },
     "arpej:residence-etudiante-georges-melies-montreuil": {
       "first_seen": "2026-12-28T18:44:44.777103+00:00",
       "rent": 529.0,
@@ -467,12 +461,6 @@
       "title": "Studio - 36 boulevard Maxime Gorki",
       "url": "https://www.bienici.com/annonce/ag757288-563830538"
     },
-    "bienici:ag757447-564384566": {
-      "first_seen": "2026-12-17T15:40:16.898880+00:00",
-      "rent": 800.0,
-      "title": "LOCATION STUDIO MEUBLE EN RDC SUR RUE",
-      "url": "https://www.bienici.com/annonce/ag757447-564384566"
-    },
     "bienici:ag757447-570153824": {
       "first_seen": "2026-12-29T17:34:07.761246+00:00",
       "rent": 754.0,
@@ -616,6 +604,12 @@
       "rent": 720.0,
       "title": "Studio à louer sortie de métro Les lilas",
       "url": "https://www.bienici.com/annonce/apimo-87668247"
+    },
+    "bienici:apimo-87679614": {
+      "first_seen": "2026-12-30T11:07:52.657253+00:00",
+      "rent": 748.0,
+      "title": "ISSY LES MOULINEAUX - A LOUER VIDE - BEAU STUDIO DE 25M2",
+      "url": "https://www.bienici.com/annonce/apimo-87679614"
     },
     "bienici:apimo-87687274": {
       "first_seen": "2026-12-10T01:46:21.502598+00:00",
@@ -917,12 +911,6 @@
       "title": "Studio meublé – Sèvres",
       "url": "https://www.bienici.com/annonce/gedeon-34377020"
     },
-    "bienici:guy-hoquet-18-GT0054-8825": {
-      "first_seen": "2026-12-29T17:34:08.933718+00:00",
-      "rent": 790.0,
-      "title": "Appartement à louer de 1 pièce de 31 m²",
-      "url": "https://www.bienici.com/annonce/guy-hoquet-18-GT0054-8825"
-    },
     "bienici:guy-hoquet-18-GT0418-MARTI1": {
       "first_seen": "2026-12-09T00:15:17.400190+00:00",
       "rent": 729.65,
@@ -1090,12 +1078,6 @@
       "rent": 750.0,
       "title": "Location Appartement 1 pièce",
       "url": "https://www.bienici.com/annonce/iad-france-2167586"
-    },
-    "bienici:iad-france-2180268": {
-      "first_seen": "2026-12-17T08:54:36.980952+00:00",
-      "rent": 750.0,
-      "title": "Location Appartement 1 pièce",
-      "url": "https://www.bienici.com/annonce/iad-france-2180268"
     },
     "bienici:iad-france-2180913": {
       "first_seen": "2026-12-18T23:50:04.254583+00:00",
@@ -1276,12 +1258,6 @@
       "rent": 670.0,
       "title": "MEUDON 8 RUE DES BIGOTS",
       "url": "https://www.bienici.com/annonce/laforet-immo-facile-53065974"
-    },
-    "bienici:laforet-immo-facile-53070349": {
-      "first_seen": "2026-12-16T14:33:37.291196+00:00",
-      "rent": 752.0,
-      "title": "Appartement Aulnay Sous Bois 1 pièce(s) 38.56 m2",
-      "url": "https://www.bienici.com/annonce/laforet-immo-facile-53070349"
     },
     "bienici:mgc-ancien-648C121-8371-37126": {
       "first_seen": "2026-12-22T17:52:52.831874+00:00",

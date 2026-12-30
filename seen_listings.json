@@ -53,6 +53,12 @@
       "title": "Studio / 16m² / Villeneuve le Roi (RER C)",
       "url": "https://www.bienici.com/annonce/ag750135-565798145"
     },
+    "bienici:ag751903-570406805": {
+      "first_seen": "2026-12-30T23:56:45.700205+00:00",
+      "rent": 640.0,
+      "title": "Studio - PARIS XVII",
+      "url": "https://www.bienici.com/annonce/ag751903-570406805"
+    },
     "bienici:ag752345-556282274": {
       "first_seen": "2026-11-16T15:58:45.673774+00:00",
       "rent": 775.13,
@@ -83,11 +89,11 @@
       "title": "Créteil",
       "url": "https://www.bienici.com/annonce/ag752345-570043016"
     },
-    "bienici:ag752345-570223616": {
-      "first_seen": "2026-12-29T22:51:50.447982+00:00",
+    "bienici:ag752345-570402530": {
+      "first_seen": "2026-12-30T23:56:47.144233+00:00",
       "rent": 700.0,
       "title": "Paris",
-      "url": "https://www.bienici.com/annonce/ag752345-570223616"
+      "url": "https://www.bienici.com/annonce/ag752345-570402530"
     },
     "bienici:ag752352-565867889": {
       "first_seen": "2026-12-09T00:15:18.692982+00:00",
@@ -442,12 +448,6 @@
       "rent": 790.0,
       "title": "Studio à louer vide 3 rue Marguerite Chapon",
       "url": "https://www.bienici.com/annonce/ag757287-566457644"
-    },
-    "bienici:ag757288-563830538": {
-      "first_seen": "2026-12-22T22:50:37.921720+00:00",
-      "rent": 799.0,
-      "title": "Studio - 36 boulevard Maxime Gorki",
-      "url": "https://www.bienici.com/annonce/ag757288-563830538"
     },
     "bienici:ag757447-570153824": {
       "first_seen": "2026-12-29T17:34:07.761246+00:00",
@@ -1192,12 +1192,6 @@
       "rent": 700.0,
       "title": "Appartement Le Blanc Mesnil 1 pièce(s) 20.99 m2",
       "url": "https://www.bienici.com/annonce/ladresse-1-adresse-14737179"
-    },
-    "bienici:laforet-immo-facile-20800135": {
-      "first_seen": "2026-12-18T20:23:23.036748+00:00",
-      "rent": 700.0,
-      "title": "Appartement Courbevoie 1 pièce 13 m2",
-      "url": "https://www.bienici.com/annonce/laforet-immo-facile-20800135"
     },
     "bienici:laforet-immo-facile-21837657": {
       "first_seen": "2026-11-16T15:58:45.673952+00:00",

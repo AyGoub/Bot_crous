@@ -83,6 +83,12 @@
       "title": "Paris",
       "url": "https://www.bienici.com/annonce/ag752345-570402530"
     },
+    "bienici:ag752345-570600158": {
+      "first_seen": "2026-12-31T20:56:03.162703+00:00",
+      "rent": 721.0,
+      "title": "Studio meublé - 6 bis, Passage du Monténégro, 75019, Paris, France",
+      "url": "https://www.bienici.com/annonce/ag752345-570600158"
+    },
     "bienici:ag752352-565867889": {
       "first_seen": "2026-12-09T00:15:18.692982+00:00",
       "rent": 750.0,
@@ -1066,12 +1072,6 @@
       "rent": 756.0,
       "title": "Location Studio 1 pièce",
       "url": "https://www.bienici.com/annonce/iad-france-2161763"
-    },
-    "bienici:iad-france-2167586": {
-      "first_seen": "2026-12-22T22:50:36.485509+00:00",
-      "rent": 750.0,
-      "title": "Location Appartement 1 pièce",
-      "url": "https://www.bienici.com/annonce/iad-france-2167586"
     },
     "bienici:iad-france-2180913": {
       "first_seen": "2026-12-18T23:50:04.254583+00:00",

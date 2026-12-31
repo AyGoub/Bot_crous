@@ -47,18 +47,6 @@
       "title": "Studio / 11m² / Avron (Ligne 2)",
       "url": "https://www.bienici.com/annonce/ag750135-562198499"
     },
-    "bienici:ag750135-565798145": {
-      "first_seen": "2026-12-09T00:15:12.351411+00:00",
-      "rent": 650.0,
-      "title": "Studio / 16m² / Villeneuve le Roi (RER C)",
-      "url": "https://www.bienici.com/annonce/ag750135-565798145"
-    },
-    "bienici:ag751903-570406805": {
-      "first_seen": "2026-12-30T23:56:45.700205+00:00",
-      "rent": 640.0,
-      "title": "Studio - PARIS XVII",
-      "url": "https://www.bienici.com/annonce/ag751903-570406805"
-    },
     "bienici:ag752345-556282274": {
       "first_seen": "2026-11-16T15:58:45.673774+00:00",
       "rent": 775.13,
@@ -317,12 +305,6 @@
       "title": "Studio / 18m² / Clamart (Ligne N)",
       "url": "https://www.bienici.com/annonce/ag754125-559365263"
     },
-    "bienici:ag754125-566266133": {
-      "first_seen": "2026-12-10T16:32:33.206681+00:00",
-      "rent": 780.0,
-      "title": "Studio / 27m² / Sevran - Livry (RER B)",
-      "url": "https://www.bienici.com/annonce/ag754125-566266133"
-    },
     "bienici:ag755211-567288536": {
       "first_seen": "2026-12-16T03:13:32.747269+00:00",
       "rent": 575.0,
@@ -503,6 +485,12 @@
       "title": "Agréable Studio de 19 m2  dans résidence au calme",
       "url": "https://www.bienici.com/annonce/ag922805-570134402"
     },
+    "bienici:ag922805-570514949": {
+      "first_seen": "2026-12-31T14:01:42.536054+00:00",
+      "rent": 650.0,
+      "title": "Studette Meublée de 13 m2 a louer Centre Ville de Sèvres",
+      "url": "https://www.bienici.com/annonce/ag922805-570514949"
+    },
     "bienici:ag923443-568856270": {
       "first_seen": "2026-12-22T17:52:50.255186+00:00",
       "rent": 705.0,
@@ -563,17 +551,17 @@
       "title": "T1-VITRY-SUR-SEINE-23.09m2",
       "url": "https://www.bienici.com/annonce/ag943069-564417572"
     },
+    "bienici:ag943069-570537728": {
+      "first_seen": "2026-12-31T14:01:46.419528+00:00",
+      "rent": 800.0,
+      "title": "Appartement 1 pièce — Vitry-sur-Seine",
+      "url": "https://www.bienici.com/annonce/ag943069-570537728"
+    },
     "bienici:apimo-84881068": {
       "first_seen": "2026-11-16T15:58:45.673943+00:00",
       "rent": 595.0,
       "title": "M° PIERRE ET MARIE CURIE",
       "url": "https://www.bienici.com/annonce/apimo-84881068"
-    },
-    "bienici:apimo-85796549": {
-      "first_seen": "2026-12-18T15:54:53.928177+00:00",
-      "rent": 750.0,
-      "title": "STUDIO VIDE -  LE PRE SAINT GERVAIS",
-      "url": "https://www.bienici.com/annonce/apimo-85796549"
     },
     "bienici:apimo-86005468": {
       "first_seen": "2026-12-21T15:28:10.084043+00:00",
@@ -893,18 +881,6 @@
       "title": "STUDIO",
       "url": "https://www.bienici.com/annonce/gedeon-34303336"
     },
-    "bienici:gedeon-34347423": {
-      "first_seen": "2026-12-12T01:38:47.106757+00:00",
-      "rent": 666.0,
-      "title": "T1 de 25,89 m² en rez-de-chaussée",
-      "url": "https://www.bienici.com/annonce/gedeon-34347423"
-    },
-    "bienici:gedeon-34369288": {
-      "first_seen": "2026-12-16T22:23:04.460496+00:00",
-      "rent": 616.0,
-      "title": "F1 de 23,18 m² en rez-de-chaussée – Villemomble",
-      "url": "https://www.bienici.com/annonce/gedeon-34369288"
-    },
     "bienici:gedeon-34373625": {
       "first_seen": "2026-12-17T19:59:47.951334+00:00",
       "rent": 710.0,
@@ -917,6 +893,18 @@
       "title": "Studio meublé – Sèvres",
       "url": "https://www.bienici.com/annonce/gedeon-34377020"
     },
+    "bienici:gedeon-34419027": {
+      "first_seen": "2026-12-31T14:01:43.915679+00:00",
+      "rent": 666.0,
+      "title": "T1 de 25,89 m² en rez-de-chaussée",
+      "url": "https://www.bienici.com/annonce/gedeon-34419027"
+    },
+    "bienici:gedeon-34419029": {
+      "first_seen": "2026-12-31T14:01:41.285555+00:00",
+      "rent": 616.0,
+      "title": "F1 de 23,18 m² en rez-de-chaussée – Villemomble",
+      "url": "https://www.bienici.com/annonce/gedeon-34419029"
+    },
     "bienici:guy-hoquet-18-GT0418-MARTI1": {
       "first_seen": "2026-12-09T00:15:17.400190+00:00",
       "rent": 729.65,
@@ -928,12 +916,6 @@
       "rent": 757.0,
       "title": "STUDIO 26m2 PROCHE GARE",
       "url": "https://www.bienici.com/annonce/guy-hoquet-18-GT0423-2723"
-    },
-    "bienici:guy-hoquet-18-GT0423-8449": {
-      "first_seen": "2026-12-30T18:28:43.982328+00:00",
-      "rent": 682.0,
-      "title": "Appartement à louer de 1 pièce de 26.3 m²",
-      "url": "https://www.bienici.com/annonce/guy-hoquet-18-GT0423-8449"
     },
     "bienici:guy-hoquet-18-GT0932-1441": {
       "first_seen": "2026-12-03T13:29:00.340343+00:00",
@@ -953,17 +935,17 @@
       "title": "F1 Meublé - Saint-Denis",
       "url": "https://www.bienici.com/annonce/guy-hoquet-immo-facile-5563534"
     },
+    "bienici:guy-hoquet-immo-facile-6417799": {
+      "first_seen": "2026-12-31T14:01:45.192069+00:00",
+      "rent": 750.0,
+      "title": "Studio vide  centre ville",
+      "url": "https://www.bienici.com/annonce/guy-hoquet-immo-facile-6417799"
+    },
     "bienici:guy-hoquet-immo-facile-7854838": {
       "first_seen": "2026-12-18T15:54:55.131012+00:00",
       "rent": 780.0,
       "title": "MAISONS ALFORT - 2P MEUBLE",
       "url": "https://www.bienici.com/annonce/guy-hoquet-immo-facile-7854838"
-    },
-    "bienici:guy-hoquet-immo-facile-7862991": {
-      "first_seen": "2026-12-26T19:08:18.945342+00:00",
-      "rent": 750.0,
-      "title": "Centre ville",
-      "url": "https://www.bienici.com/annonce/guy-hoquet-immo-facile-7862991"
     },
     "bienici:hektor-CABINETGUERIN-2482": {
       "first_seen": "2026-12-16T03:13:54.858547+00:00",
@@ -1253,12 +1235,6 @@
       "title": "Appartement Saint Denis 1 pièce(s) 26.62 m2",
       "url": "https://www.bienici.com/annonce/laforet-immo-facile-53057126"
     },
-    "bienici:laforet-immo-facile-53065974": {
-      "first_seen": "2026-12-21T15:28:12.854815+00:00",
-      "rent": 670.0,
-      "title": "MEUDON 8 RUE DES BIGOTS",
-      "url": "https://www.bienici.com/annonce/laforet-immo-facile-53065974"
-    },
     "bienici:mgc-ancien-648C121-8371-37126": {
       "first_seen": "2026-12-22T17:52:52.831874+00:00",
       "rent": 769.33,
@@ -1288,12 +1264,6 @@
       "rent": 666.0,
       "title": "Appartement à louer Bourg-la-reine",
       "url": "https://www.bienici.com/annonce/netty-company36905zuv-appt-11313"
-    },
-    "bienici:netty-company36905zuv-appt-12791": {
-      "first_seen": "2026-12-10T01:46:22.667938+00:00",
-      "rent": 737.0,
-      "title": "Appartement à louer Sceaux",
-      "url": "https://www.bienici.com/annonce/netty-company36905zuv-appt-12791"
     },
     "bienici:netty-company36905zuv-appt-13426": {
       "first_seen": "2026-12-15T07:33:19.930379+00:00",

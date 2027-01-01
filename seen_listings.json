@@ -5,23 +5,11 @@
     "crous"
   ],
   "listings": {
-    "arpej:pierre-gilles-de-gennes-residence-etudiante-villejuif": {
-      "first_seen": "2026-11-25T16:31:14.784662+00:00",
-      "rent": 610.0,
-      "title": "Résidence étudiante Pierre-gilles De Gennes – Villejuif — 1 logement disponible",
-      "url": "https://www.arpej.fr/fr/residence/pierre-gilles-de-gennes-residence-etudiante-villejuif/"
-    },
     "arpej:residence-etudiante-georges-melies-montreuil": {
       "first_seen": "2026-12-28T18:44:44.777103+00:00",
       "rent": 529.0,
       "title": "Résidence étudiante Georges Méliès — 2 logements disponibles",
       "url": "https://www.arpej.fr/fr/residence/residence-etudiante-georges-melies-montreuil/"
-    },
-    "arpej:residence-etudiante-larose-gennevilliers": {
-      "first_seen": "2026-12-16T14:34:09.822589+00:00",
-      "rent": 570.0,
-      "title": "Résidence étudiante Larose — 1 logement disponible",
-      "url": "https://www.arpej.fr/fr/residence/residence-etudiante-larose-gennevilliers/"
     },
     "bienici:ag313862-553823012": {
       "first_seen": "2026-11-24T20:05:06.111673+00:00",
@@ -1006,6 +994,12 @@
       "rent": 670.0,
       "title": "F1 ANTONY",
       "url": "https://www.bienici.com/annonce/hektor-alvimmo_91-2211"
+    },
+    "bienici:hektor-axihome-478": {
+      "first_seen": "2027-01-01T17:39:59.501627+00:00",
+      "rent": 595.0,
+      "title": "Studio lumineux sous les toits   Rue Lecourbe, Paris 15e Qua",
+      "url": "https://www.bienici.com/annonce/hektor-axihome-478"
     },
     "bienici:hektor-creteilvajou-2089": {
       "first_seen": "2026-12-21T15:28:14.087788+00:00",
